@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-11-27",
+ "generated_on": "2026-11-28",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5454,7 +5454,7 @@
     "to": "2027-03-21",
     "approximate": false
    },
-   "verified_on": "2026-11-13"
+   "verified_on": "2026-11-28"
   },
   {
    "festival": "american-black",
@@ -5804,7 +5804,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-11-13"
+   "verified_on": "2026-11-28"
   },
   {
    "festival": "flatpack",
@@ -5942,6 +5942,11 @@
    "verified_on": "2026-11-25"
   },
   {
+   "festival": "iff-art-film",
+   "cycle": 2027,
+   "verified_on": "2026-11-28"
+  },
+  {
    "festival": "iff-boston",
    "cycle": 2027,
    "verified_on": "2026-11-27"
@@ -5973,7 +5978,7 @@
   {
    "festival": "indielisboa",
    "cycle": 2027,
-   "verified_on": "2026-11-13"
+   "verified_on": "2026-11-28"
   },
   {
    "festival": "indy-presented-by",
@@ -6278,7 +6283,7 @@
   {
    "festival": "sedona",
    "cycle": 2027,
-   "verified_on": "2026-11-14"
+   "verified_on": "2026-11-28"
   },
   {
    "festival": "sffilm",
@@ -6417,20 +6422,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "mammoth-lakes",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-28",
-    "to": "2026-10-28",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Early Bird Deadline"
-  },
   {
    "festival": "hot-docs-canadian",
    "cycle": 2027,
@@ -13692,6 +13683,19 @@
    "note": "International Short Film Late Deadline"
   },
   {
+   "festival": "iff-art-film",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-04-14",
+    "to": "2027-04-14",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Film submission deadline"
+  },
+  {
    "festival": "golden-apricot",
    "cycle": 2027,
    "categories": [],
@@ -18138,19 +18142,6 @@
    },
    "fee_unknown": false,
    "note": "Final deadline for films"
-  },
-  {
-   "festival": "iff-art-film",
-   "cycle": 2026,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-04-10",
-    "to": "2026-04-10",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Film submission deadline"
   },
   {
    "festival": "iffi-goa",
