@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-11-28",
+ "generated_on": "2026-11-29",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -6071,7 +6071,7 @@
   {
    "festival": "manchester-film-festival",
    "cycle": 2027,
-   "verified_on": "2026-11-19"
+   "verified_on": "2026-11-29"
   },
   {
    "festival": "media-city",
@@ -6422,50 +6422,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "hot-docs-canadian",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "feature",
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-29",
-    "to": "2026-10-29",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "CAD",
-    "note": "plus 13% HST within Canada"
-   },
-   "fee_unknown": false,
-   "note": "Early Deadline (mid-length, feature and episodic series)"
-  },
-  {
-   "festival": "hot-docs-canadian",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "short",
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-29",
-    "to": "2026-10-29",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "CAD",
-    "note": "plus 13% HST within Canada"
-   },
-   "fee_unknown": false,
-   "note": "Early Deadline"
-  },
   {
    "festival": "academy-canadian-cinema",
    "cycle": 2027,
