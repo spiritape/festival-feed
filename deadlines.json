@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-02",
+ "generated_on": "2026-12-03",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5717,7 +5717,7 @@
   {
    "festival": "angeles-latino",
    "cycle": 2027,
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "anifilm-animated",
@@ -5852,7 +5852,7 @@
     "to": "2027-02-28",
     "approximate": false
    },
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "bfi-flare",
@@ -6025,7 +6025,7 @@
     "to": "2027-04-25",
     "approximate": false
    },
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "exit-6",
@@ -6259,7 +6259,7 @@
     "to": "2027-07-10",
     "approximate": false
    },
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "kurzfilm-hamburg",
@@ -6359,7 +6359,7 @@
   {
    "festival": "mountainfilm",
    "cycle": 2027,
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "mpumalanga",
@@ -6370,7 +6370,7 @@
     "to": "2027-08-10",
     "approximate": false
    },
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "new-media",
@@ -6524,7 +6524,7 @@
     "to": "2027-02-13",
     "approximate": false
    },
-   "verified_on": "2026-11-20"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "santa-fe",
@@ -6551,7 +6551,7 @@
     "to": "2027-05-23",
     "approximate": false
    },
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-03"
   },
   {
    "festival": "sffilm",
@@ -6685,124 +6685,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "malaga",
-   "cycle": 2027,
-   "ordinal": 30,
-   "tier": "early",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-02",
-    "to": "2026-11-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 40,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Tarifa Early: fiction features"
-  },
-  {
-   "festival": "milwaukee",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-02",
-    "to": "2026-11-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Earlybird Deadline: Short Films"
-  },
-  {
-   "festival": "milwaukee",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-02",
-    "to": "2026-11-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 60,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Earlybird Deadline: Narrative Feature Films, Documentary Feature Films"
-  },
-  {
-   "festival": "riverrun",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-02",
-    "to": "2026-11-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 65,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature, Documentary Feature"
-  },
-  {
-   "festival": "riverrun",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-02",
-    "to": "2026-11-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 50,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short, Documentary Short, Animated Short"
-  },
-  {
-   "festival": "visions-reel",
-   "cycle": 2027,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-02",
-    "to": "2026-11-02",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Première deadline"
-  },
   {
    "festival": "cph-dox",
    "cycle": 2027,
