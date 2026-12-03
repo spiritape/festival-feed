@@ -31,6 +31,16 @@
    "logo": "https://www.academy.ca/wp-content/uploads/2019/02/academy-sharing-image.jpg"
   },
   {
+   "id": "acid-cannes",
+   "name": "ACID Cannes",
+   "entry": "open",
+   "page": "https://www.lacid.org",
+   "website": "https://www.lacid.org",
+   "portal": "own",
+   "city": "Cannes",
+   "country": "France"
+  },
+  {
    "id": "adelaide",
    "name": "Adelaide Film Festival",
    "entry": "open",
@@ -585,6 +595,17 @@
    "country": "United Kingdom",
    "bafta": true,
    "logo": "https://belfastfilmfestival.org/favicon.ico"
+  },
+  {
+   "id": "bendfilm",
+   "name": "BendFilm Festival",
+   "entry": "open",
+   "page": "https://bendfilm.org",
+   "website": "https://bendfilm.org",
+   "portal": "filmfreeway",
+   "city": "Bend",
+   "region": "Oregon",
+   "country": "United States"
   },
   {
    "id": "bengaluru",
@@ -1163,6 +1184,18 @@
    "logo": "https://cinanima.pt/wp-content/uploads/2024/03/golfinho25-04-1-300x298.png"
   },
   {
+   "id": "cinema-columbus",
+   "name": "Cinema Columbus Film Festival",
+   "entry": "open",
+   "page": "https://filmfreeway.com/cinemacolumbus",
+   "submit": "https://filmfreeway.com/cinemacolumbus",
+   "website": "https://www.cinemacolumbus.com",
+   "portal": "filmfreeway",
+   "city": "Columbus",
+   "region": "Ohio",
+   "country": "United States"
+  },
+  {
    "id": "cinema-jove",
    "name": "Cinema Jove International Film Festival",
    "entry": "open",
@@ -1331,6 +1364,16 @@
    },
    "bafta": true,
    "logo": "https://cdn.bndlyr.com/ng7qnspwq2/_assets/curtas_2024-05-24_thumbnail.png"
+  },
+  {
+   "id": "da-barcelona",
+   "name": "D'A Film Festival Barcelona",
+   "entry": "open",
+   "page": "https://dafilmfestival.com",
+   "website": "https://dafilmfestival.com",
+   "portal": "own",
+   "city": "Barcelona",
+   "country": "Spain"
   },
   {
    "id": "dallas",
@@ -1828,6 +1871,17 @@
    "logo": "https://www.fantoche.ch/static/images/favicon/android-icon-192x192.png"
   },
   {
+   "id": "fargo",
+   "name": "Fargo Film Festival",
+   "entry": "open",
+   "page": "https://fargofilmfestival.org",
+   "website": "https://fargofilmfestival.org",
+   "portal": "filmfreeway",
+   "city": "Fargo",
+   "region": "North Dakota",
+   "country": "United States"
+  },
+  {
    "id": "fespaco-pan-african",
    "name": "Fespaco - Pan African Film and Television Festival of Ouagadougou",
    "entry": "open",
@@ -1934,6 +1988,17 @@
    "logo": "https://www.gijon.es/favicon.ico"
   },
   {
+   "id": "fid-marseille",
+   "name": "FIDMarseille",
+   "entry": "open",
+   "page": "https://vp.eventival.com/fidmarseille",
+   "submit": "https://vp.eventival.com/fidmarseille",
+   "website": "https://www.fidmarseille.org",
+   "portal": "eventival",
+   "city": "Marseille",
+   "country": "France"
+  },
+  {
    "id": "film-fest-knox",
    "name": "Film Fest Knox",
    "entry": "open",
@@ -1965,6 +2030,18 @@
    "city": "Munich",
    "country": "Germany",
    "logo": "https://www.filmfest-muenchen.de/assets/images/favicon.ico"
+  },
+  {
+   "id": "filmfort",
+   "name": "Filmfort",
+   "entry": "open",
+   "page": "https://filmfreeway.com/filmfortfest",
+   "submit": "https://filmfreeway.com/filmfortfest",
+   "website": "https://treefortmusicfest.com/fort/filmfort/",
+   "portal": "filmfreeway",
+   "city": "Boise",
+   "region": "Idaho",
+   "country": "United States"
   },
   {
    "id": "filmquest",
@@ -2175,6 +2252,27 @@
    "logo": "https://deutscher-kurzfilmpreis.de/_assets/6666cd76f96956469e7be39d750cc7d9/Favicons/apple-touch-icon-1024x1024.png"
   },
   {
+   "id": "giornate-autori",
+   "name": "Giornate degli Autori",
+   "entry": "open",
+   "page": "https://www.giornatedegliautori.com",
+   "website": "https://www.giornatedegliautori.com",
+   "portal": "own",
+   "city": "Venice",
+   "country": "Italy"
+  },
+  {
+   "id": "glasgow",
+   "name": "Glasgow Film Festival",
+   "entry": "open",
+   "page": "https://filmfreeway.com/GlasgowFilmFestival",
+   "submit": "https://filmfreeway.com/GlasgowFilmFestival",
+   "website": "https://www.glasgowfilmfest.org",
+   "portal": "filmfreeway",
+   "city": "Glasgow",
+   "country": "United Kingdom"
+  },
+  {
    "id": "glasgow-short",
    "name": "Glasgow Short Film Festival",
    "entry": "open",
@@ -2376,6 +2474,17 @@
    "country": "United States",
    "moviemaker_year": 2026,
    "logo": "https://heartlandfilm.org/img/asset/dXBsb2Fkcy9pY29uLnBuZw/icon.png?w=100&h=100&s=5888fb3b389fd99b76c5c426e142bfce"
+  },
+  {
+   "id": "hells-half-mile",
+   "name": "Hell's Half Mile Film & Music Festival",
+   "entry": "open",
+   "page": "https://hhmfest.com",
+   "website": "https://hhmfest.com",
+   "portal": "filmfreeway",
+   "city": "Bay City",
+   "region": "Michigan",
+   "country": "United States"
   },
   {
    "id": "helsinki-love-anarchy",
@@ -2836,6 +2945,17 @@
    "logo": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=192,h=192,fit=crop,f=png/YanJQwg4BBiNWPEP/logo-Yg2yoGrLWnup1jrM.png"
   },
   {
+   "id": "jeonju",
+   "name": "Jeonju International Film Festival",
+   "entry": "open",
+   "page": "https://filmfreeway.com/JEONJUInternationalFilmFestival-1",
+   "submit": "https://filmfreeway.com/JEONJUInternationalFilmFestival-1",
+   "website": "https://www.jeonjufest.kr",
+   "portal": "filmfreeway",
+   "city": "Jeonju",
+   "country": "South Korea"
+  },
+  {
    "id": "jerusalem",
    "name": "Jerusalem Film Festival",
    "entry": "open",
@@ -2868,6 +2988,18 @@
     "year": 2027
    },
    "logo": "https://www.joseignaciofilmfestival.com/apple-touch-icon.png?v=23797202645458787"
+  },
+  {
+   "id": "jim-thorpe",
+   "name": "Jim Thorpe Independent Film Festival",
+   "entry": "open",
+   "page": "https://filmfreeway.com/JimThorpeIndependentFilmFestival",
+   "submit": "https://filmfreeway.com/JimThorpeIndependentFilmFestival",
+   "website": "https://jimthorpeindiefilmfest.com",
+   "portal": "filmfreeway",
+   "city": "Jim Thorpe",
+   "region": "Pennsylvania",
+   "country": "United States"
   },
   {
    "id": "kaboom-animation",
@@ -2987,6 +3119,16 @@
    },
    "bafta": true,
    "logo": "https://static.parastorage.com/client/pfavico.ico"
+  },
+  {
+   "id": "laceno-doro",
+   "name": "Laceno d'Oro International Film Festival",
+   "entry": "open",
+   "page": "https://www.lacenodoro.it",
+   "website": "https://www.lacenodoro.it",
+   "portal": "filmfreeway",
+   "city": "Avellino",
+   "country": "Italy"
   },
   {
    "id": "lalternativa-barcelona",
@@ -3159,6 +3301,17 @@
    "logo": "https://prizefest.com/wp-content/uploads/2025/01/cropped-favico.webp"
   },
   {
+   "id": "lower-east-side",
+   "name": "Lower East Side Film Festival",
+   "entry": "open",
+   "page": "https://www.lesfilmfestival.com",
+   "website": "https://www.lesfilmfestival.com",
+   "portal": "filmfreeway",
+   "city": "New York",
+   "region": "New York",
+   "country": "United States"
+  },
+  {
    "id": "malaga",
    "name": "Festival de Malaga",
    "entry": "open",
@@ -3244,6 +3397,17 @@
    "logo": "https://mardelplatafilmfest.com/41/wp-content/uploads/2026/03/cropped-icono_web_mdqff41_35x35-02-180x180.png"
   },
   {
+   "id": "maryland",
+   "name": "Maryland Film Festival",
+   "entry": "open",
+   "page": "https://snfparkway.org/mdff/",
+   "website": "https://snfparkway.org/mdff/",
+   "portal": "filmfreeway",
+   "city": "Baltimore",
+   "region": "Maryland",
+   "country": "United States"
+  },
+  {
    "id": "mcminnville-short",
    "name": "McMinnville Short Film Festival",
    "entry": "open",
@@ -3284,6 +3448,18 @@
    },
    "bafta": true,
    "logo": "https://miff.com.au/storage/assets/2023/page-image.jpg"
+  },
+  {
+   "id": "miami",
+   "name": "Miami Film Festival",
+   "entry": "open",
+   "page": "https://filmfreeway.com/MiamiFilmFestival",
+   "submit": "https://filmfreeway.com/MiamiFilmFestival",
+   "website": "https://miamifilmfestival.com",
+   "portal": "filmfreeway",
+   "city": "Miami",
+   "region": "Florida",
+   "country": "United States"
   },
   {
    "id": "midnight-sun",
@@ -3640,6 +3816,16 @@
    "logo": "https://norwichfilmfestival.co.uk/wp-content/uploads/2025/05/cropped-Icon-on-White-100-192x192.jpg"
   },
   {
+   "id": "not-film-fest",
+   "name": "Nòt Film Fest",
+   "entry": "open",
+   "page": "https://www.notfilmfest.com",
+   "website": "https://www.notfilmfest.com",
+   "portal": "filmfreeway",
+   "city": "Santarcangelo di Romagna",
+   "country": "Italy"
+  },
+  {
    "id": "nouveau-cinema",
    "name": "Festival du Nouveau Cinéma",
    "entry": "open",
@@ -3740,6 +3926,16 @@
    "region": "CA",
    "country": "United States",
    "logo": "https://ojaifilmfestival.com/wp-content/uploads/2025/09/favicon88.png"
+  },
+  {
+   "id": "oldenburg",
+   "name": "Internationales Filmfest Oldenburg",
+   "entry": "open",
+   "page": "https://www.filmfest-oldenburg.de/en/",
+   "website": "https://www.filmfest-oldenburg.de/en/",
+   "portal": "own",
+   "city": "Oldenburg",
+   "country": "Germany"
   },
   {
    "id": "omaha",
@@ -4047,6 +4243,16 @@
    "logo": "https://www.puntodevistafestival.com/images/apple-touch-icon-180x180.png"
   },
   {
+   "id": "quinzaine",
+   "name": "Quinzaine des cinéastes",
+   "entry": "open",
+   "page": "https://www.quinzaine-cineastes.fr",
+   "website": "https://www.quinzaine-cineastes.fr",
+   "portal": "own",
+   "city": "Cannes",
+   "country": "France"
+  },
+  {
    "id": "raindance",
    "name": "Raindance Film Festival",
    "entry": "open",
@@ -4113,6 +4319,16 @@
    "logo": "https://www.festivalregard.com/assets/favicon-3bcf693f6214d778c4a781e910b7d69f5c6f1295c1fd6003a671a7156a4e3f58.png?v=2"
   },
   {
+   "id": "rencontres-paris-berlin",
+   "name": "Rencontres Internationales Paris/Berlin",
+   "entry": "open",
+   "page": "https://art-action.org",
+   "website": "https://art-action.org",
+   "portal": "own",
+   "city": "Paris",
+   "country": "France"
+  },
+  {
    "id": "rhode-island",
    "name": "Flickers' Rhode Island International Film Festival",
    "entry": "open",
@@ -4123,6 +4339,16 @@
    "country": "United States",
    "bafta": true,
    "logo": "https://film-festival.org/wp-content/uploads/2026/04/cropped-cropped-cropped-Flickers-Logo-192x192.png"
+  },
+  {
+   "id": "riff-reykjavik",
+   "name": "Reykjavík International Film Festival",
+   "entry": "open",
+   "page": "https://riff.is/en/",
+   "website": "https://riff.is/en/",
+   "portal": "filmfreeway",
+   "city": "Reykjavík",
+   "country": "Iceland"
   },
   {
    "id": "riga",
@@ -4240,6 +4466,17 @@
    "country": "United States",
    "moviemaker_year": 2026,
    "logo": "https://static.wixstatic.com/media/556b28_2a7b091aca414a73982b68e7a440440b%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/556b28_2a7b091aca414a73982b68e7a440440b%7Emv2.png"
+  },
+  {
+   "id": "san-diego",
+   "name": "San Diego International Film Festival",
+   "entry": "open",
+   "page": "https://sdfilmfest.com",
+   "website": "https://sdfilmfest.com",
+   "portal": "filmfreeway",
+   "city": "San Diego",
+   "region": "California",
+   "country": "United States"
   },
   {
    "id": "san-francisco-jewish",
@@ -4551,6 +4788,16 @@
    },
    "bafta": true,
    "logo": "https://images.squarespace-cdn.com/content/v1/668dd36a7730f76abd4ab1ec/461fb96c-0bd2-4626-85c8-efee82d211d6/favicon.ico?format=100w"
+  },
+  {
+   "id": "sic-venezia",
+   "name": "Settimana Internazionale della Critica",
+   "entry": "open",
+   "page": "https://www.sicvenezia.it",
+   "website": "https://www.sicvenezia.it",
+   "portal": "own",
+   "city": "Venice",
+   "country": "Italy"
   },
   {
    "id": "sidewalk",
@@ -4880,6 +5127,17 @@
     "year": 2027
    },
    "logo": "https://www.goldenhorse.org.tw/favicon.ico"
+  },
+  {
+   "id": "tallgrass",
+   "name": "Tallgrass Film Festival",
+   "entry": "open",
+   "page": "https://tallgrassfilm.org",
+   "website": "https://tallgrassfilm.org",
+   "portal": "filmfreeway",
+   "city": "Wichita",
+   "region": "Kansas",
+   "country": "United States"
   },
   {
    "id": "tampere",
@@ -5570,6 +5828,17 @@
    "verified_on": "2026-10-11"
   },
   {
+   "festival": "bendfilm",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-06",
+    "to": "2027-10-10",
+    "approximate": false
+   },
+   "verified_on": "2026-12-02"
+  },
+  {
    "festival": "berlin-independent",
    "cycle": 2027,
    "verified_on": "2026-11-22"
@@ -5693,6 +5962,17 @@
    "verified_on": "2026-10-30"
   },
   {
+   "festival": "da-barcelona",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-01",
+    "to": "2027-04-11",
+    "approximate": false
+   },
+   "verified_on": "2026-12-02"
+  },
+  {
    "festival": "deadcenter",
    "cycle": 2027,
    "runs": {
@@ -5767,6 +6047,17 @@
     "approximate": false
    },
    "verified_on": "2026-11-28"
+  },
+  {
+   "festival": "fid-marseille",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-06",
+    "to": "2027-07-11",
+    "approximate": false
+   },
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "flatpack",
@@ -5997,6 +6288,11 @@
    "verified_on": "2026-10-20"
   },
   {
+   "festival": "lower-east-side",
+   "cycle": 2027,
+   "verified_on": "2026-12-02"
+  },
+  {
    "festival": "malaga",
    "cycle": 2027,
    "ordinal": 30,
@@ -6022,6 +6318,11 @@
    "festival": "manchester-film-festival",
    "cycle": 2027,
    "verified_on": "2026-11-29"
+  },
+  {
+   "festival": "maryland",
+   "cycle": 2027,
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "media-city",
@@ -6154,6 +6455,28 @@
    "festival": "premi-david-donatello",
    "cycle": 2027,
    "verified_on": "2026-11-18"
+  },
+  {
+   "festival": "quinzaine",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-11",
+    "to": "2027-05-22",
+    "approximate": false
+   },
+   "verified_on": "2026-12-02"
+  },
+  {
+   "festival": "riff-reykjavik",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-30",
+    "to": "2027-10-10",
+    "approximate": false
+   },
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "riverrun",
@@ -9108,6 +9431,20 @@
    "note": "Early deadline, films of 60 minutes or more"
   },
   {
+   "festival": "lower-east-side",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-15",
+    "to": "2026-12-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular"
+  },
+  {
    "festival": "mpumalanga",
    "cycle": 2027,
    "tier": "regular",
@@ -9212,6 +9549,19 @@
    },
    "fee_unknown": false,
    "note": "Application deadline, foreign and Argentine films (free)"
+  },
+  {
+   "festival": "da-barcelona",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-18",
+    "to": "2026-12-18",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Call for entries deadline"
   },
   {
    "festival": "indielisboa",
@@ -10153,6 +10503,20 @@
    "note": "Late: Shorts (40 minutes or less). Hard close: submissions must be uploaded by Jan 7."
   },
   {
+   "festival": "maryland",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-08",
+    "to": "2027-01-08",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late"
+  },
+  {
    "festival": "amdocs-american-documentary",
    "cycle": 2027,
    "tier": "extended",
@@ -10607,6 +10971,20 @@
    "note": "Regular Deadline"
   },
   {
+   "festival": "lower-east-side",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-15",
+    "to": "2027-01-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late"
+  },
+  {
    "festival": "stuttgart-animated",
    "cycle": 2027,
    "categories": [
@@ -10773,6 +11151,20 @@
    },
    "fee_unknown": false,
    "note": "Late Deadline: Short Films"
+  },
+  {
+   "festival": "bendfilm",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-22",
+    "to": "2027-01-22",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early Bird"
   },
   {
    "festival": "la-shorts-internatio",
@@ -11021,6 +11413,19 @@
    },
    "fee_unknown": false,
    "note": "Extended Deadline: International Feature Documentary: non-world premiere, International Feature Documentary: available for world premiere"
+  },
+  {
+   "festival": "fid-marseille",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-31",
+    "to": "2027-01-31",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Films produced in 2026"
   },
   {
    "festival": "kurzfilm-hamburg",
@@ -11440,6 +11845,34 @@
    },
    "fee_unknown": true,
    "note": "Shorts & Music Videos Extended Deadline"
+  },
+  {
+   "festival": "lower-east-side",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-04",
+    "to": "2027-02-04",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended"
+  },
+  {
+   "festival": "maryland",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-05",
+    "to": "2027-02-05",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended"
   },
   {
    "festival": "deadcenter",
@@ -12115,6 +12548,20 @@
    "note": "MuVi (music videos)"
   },
   {
+   "festival": "lower-east-side",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-24",
+    "to": "2027-02-24",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Last Minute"
+  },
+  {
    "festival": "brooklyn",
    "cycle": 2027,
    "tier": "late",
@@ -12383,6 +12830,21 @@
    "note": "Final Deadline"
   },
   {
+   "festival": "quinzaine",
+   "cycle": 2027,
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-05",
+    "to": "2027-03-05",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Short and medium-length films"
+  },
+  {
    "festival": "deadcenter",
    "cycle": 2027,
    "categories": [
@@ -12523,6 +12985,21 @@
    },
    "fee_unknown": false,
    "note": "Short Film Regular"
+  },
+  {
+   "festival": "quinzaine",
+   "cycle": 2027,
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-12",
+    "to": "2027-03-12",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Feature films"
   },
   {
    "festival": "brooklyn",
@@ -12671,6 +13148,19 @@
    },
    "fee_unknown": false,
    "note": "Feature films and immersive works"
+  },
+  {
+   "festival": "fid-marseille",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-15",
+    "to": "2027-03-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Films produced in 2027"
   },
   {
    "festival": "galway-fleadh",
@@ -12845,6 +13335,34 @@
    },
    "fee_unknown": true,
    "note": "Submissions close"
+  },
+  {
+   "festival": "riff-reykjavik",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-31",
+    "to": "2027-03-31",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early bird"
+  },
+  {
+   "festival": "bendfilm",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-04-02",
+    "to": "2027-04-02",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular"
   },
   {
    "festival": "bronzelens",
@@ -13177,6 +13695,20 @@
    "note": "Regular deadline"
   },
   {
+   "festival": "bendfilm",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-04-30",
+    "to": "2027-04-30",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late"
+  },
+  {
    "festival": "curtas-vila-doconde",
    "cycle": 2027,
    "tier": "final",
@@ -13379,6 +13911,20 @@
    },
    "fee_unknown": false,
    "note": "Submission deadline"
+  },
+  {
+   "festival": "bendfilm",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-05-21",
+    "to": "2027-05-21",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended"
   },
   {
    "festival": "sidewalk",
@@ -13623,6 +14169,20 @@
    },
    "fee_unknown": true,
    "note": "Inscription en ligne des courts métrages"
+  },
+  {
+   "festival": "riff-reykjavik",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-07-15",
+    "to": "2027-07-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Final"
   },
   {
    "festival": "manchester-animation",
@@ -17138,6 +17698,19 @@
    "note": "Bewerbungsfrist (application deadline) via the Bundesportal"
   },
   {
+   "festival": "giornate-autori",
+   "cycle": 2026,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-06-15",
+    "to": "2026-06-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Submission deadline"
+  },
+  {
    "festival": "glasgow-short",
    "cycle": 2027,
    "tier": "early",
@@ -18302,6 +18875,19 @@
    "note": "Deadline"
   },
   {
+   "festival": "laceno-doro",
+   "cycle": 2026,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-31",
+    "to": "2026-08-31",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Submission deadline"
+  },
+  {
    "festival": "leuven",
    "cycle": 2026,
    "tier": "early",
@@ -19408,6 +19994,48 @@
    },
    "fee_unknown": false,
    "note": "Extended Deadline: Narrative Feature, Documentary Feature"
+  },
+  {
+   "festival": "oldenburg",
+   "cycle": 2026,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-03-27",
+    "to": "2026-03-27",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early bird"
+  },
+  {
+   "festival": "oldenburg",
+   "cycle": 2026,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-05-22",
+    "to": "2026-05-22",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular"
+  },
+  {
+   "festival": "oldenburg",
+   "cycle": 2026,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-06-12",
+    "to": "2026-06-12",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late"
   },
   {
    "festival": "oregon-independent",
@@ -21176,6 +21804,62 @@
    },
    "fee_unknown": true,
    "note": "Submission deadline"
+  },
+  {
+   "festival": "san-diego",
+   "cycle": 2026,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-02-15",
+    "to": "2026-02-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early bird"
+  },
+  {
+   "festival": "san-diego",
+   "cycle": 2026,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-04-01",
+    "to": "2026-04-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular"
+  },
+  {
+   "festival": "san-diego",
+   "cycle": 2026,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-06-01",
+    "to": "2026-06-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late"
+  },
+  {
+   "festival": "san-diego",
+   "cycle": 2026,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-05",
+    "to": "2026-07-05",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended"
   },
   {
    "festival": "san-jose",
@@ -24620,6 +25304,16 @@
    }
   },
   {
+   "festival": "lower-east-side",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-04-30",
+    "to": "2026-05-04",
+    "approximate": false
+   }
+  },
+  {
    "festival": "chilemonos-animation",
    "cycle": 2026,
    "runs": {
@@ -25112,6 +25806,16 @@
    }
   },
   {
+   "festival": "not-film-fest",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-08-26",
+    "to": "2026-08-30",
+    "approximate": false
+   }
+  },
+  {
    "festival": "fantoche-animation",
    "cycle": 2026,
    "ordinal": 24,
@@ -25119,6 +25823,26 @@
     "precision": "day",
     "from": "2026-09-01",
     "to": "2026-09-06",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "giornate-autori",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-09-02",
+    "to": "2026-09-12",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "sic-venezia",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-09-02",
+    "to": "2026-09-12",
     "approximate": false
    }
   },
@@ -25165,12 +25889,32 @@
    }
   },
   {
+   "festival": "cinema-columbus",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-09-10",
+    "to": "2026-09-13",
+    "approximate": false
+   }
+  },
+  {
    "festival": "tiff",
    "cycle": 2026,
    "ordinal": 51,
    "runs": {
     "precision": "day",
     "from": "2026-09-10",
+    "to": "2026-09-20",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "oldenburg",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-09-16",
     "to": "2026-09-20",
     "approximate": false
    }
@@ -25222,6 +25966,26 @@
     "precision": "day",
     "from": "2026-09-24",
     "to": "2026-10-03",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "hells-half-mile",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-09-24",
+    "to": "2026-09-27",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "riff-reykjavik",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-09-24",
+    "to": "2026-10-04",
     "approximate": false
    }
   },
@@ -25342,6 +26106,16 @@
    }
   },
   {
+   "festival": "bendfilm",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-10-07",
+    "to": "2026-10-11",
+    "approximate": false
+   }
+  },
+  {
    "festival": "bfi-london",
    "cycle": 2026,
    "ordinal": 70,
@@ -25395,6 +26169,16 @@
    }
   },
   {
+   "festival": "san-diego",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-10-13",
+    "to": "2026-10-18",
+    "approximate": false
+   }
+  },
+  {
    "festival": "chicago",
    "cycle": 2026,
    "runs": {
@@ -25433,6 +26217,16 @@
     "precision": "day",
     "from": "2026-10-15",
     "to": "2026-10-29",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "tallgrass",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-10-15",
+    "to": "2026-10-18",
     "approximate": false
    }
   },
@@ -25715,6 +26509,16 @@
    }
   },
   {
+   "festival": "laceno-doro",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-12-05",
+    "to": "2026-12-13",
+    "approximate": false
+   }
+  },
+  {
    "festival": "voyage-in-time-paris",
    "cycle": 2026,
    "runs": {
@@ -25891,6 +26695,16 @@
    }
   },
   {
+   "festival": "glasgow",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-02-24",
+    "to": "2027-03-07",
+    "approximate": false
+   }
+  },
+  {
    "festival": "malaga",
    "cycle": 2027,
    "ordinal": 30,
@@ -25966,6 +26780,16 @@
    }
   },
   {
+   "festival": "fargo",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-03-16",
+    "to": "2027-03-20",
+    "approximate": false
+   }
+  },
+  {
    "festival": "hong-kong",
    "cycle": 2027,
    "ordinal": 51,
@@ -26024,6 +26848,26 @@
     "precision": "day",
     "from": "2027-04-01",
     "to": "2027-04-30",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "da-barcelona",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-01",
+    "to": "2027-04-11",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "filmfort",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-01",
+    "to": "2027-04-03",
     "approximate": false
    }
   },
@@ -26223,6 +27067,16 @@
    }
   },
   {
+   "festival": "jim-thorpe",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-29",
+    "to": "2027-05-02",
+    "approximate": false
+   }
+  },
+  {
    "festival": "milwaukee",
    "cycle": 2027,
    "runs": {
@@ -26250,6 +27104,16 @@
     "precision": "day",
     "from": "2027-05-05",
     "to": "2027-05-08",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "quinzaine",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-11",
+    "to": "2027-05-22",
     "approximate": false
    }
   },
@@ -26441,6 +27305,16 @@
    }
   },
   {
+   "festival": "fid-marseille",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-06",
+    "to": "2027-07-11",
+    "approximate": false
+   }
+  },
+  {
    "festival": "galway-fleadh",
    "cycle": 2027,
    "runs": {
@@ -26592,6 +27466,26 @@
     "precision": "day",
     "from": "2027-09-30",
     "to": "2027-10-09",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "riff-reykjavik",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-30",
+    "to": "2027-10-10",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "bendfilm",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-06",
+    "to": "2027-10-10",
     "approximate": false
    }
   },
