@@ -5983,7 +5983,7 @@
   {
    "festival": "locarno",
    "cycle": 2027,
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "london-independent",
@@ -6287,7 +6287,7 @@
     "approximate": true,
     "label": "~June 2027"
    },
-   "verified_on": "2026-11-20"
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "vienna",
@@ -8291,6 +8291,22 @@
    },
    "fee_unknown": false,
    "note": "FINAL - Feature, Mid-Length, Youth: features only, no shorts"
+  },
+  {
+   "festival": "tribeca",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-02",
+    "to": "2026-12-02",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Shorts & Music Videos Official Deadline"
   },
   {
    "festival": "london-independent",
@@ -11410,6 +11426,22 @@
    "note": "Extended Deadline"
   },
   {
+   "festival": "tribeca",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-03",
+    "to": "2027-02-03",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Shorts & Music Videos Extended Deadline"
+  },
+  {
    "festival": "deadcenter",
    "cycle": 2027,
    "tier": "final",
@@ -11985,6 +12017,20 @@
    },
    "fee_unknown": true,
    "note": "Round 5 (February)"
+  },
+  {
+   "festival": "locarno",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-18",
+    "to": "2027-02-18",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early"
   },
   {
    "festival": "documentary-sheffield",
@@ -12900,6 +12946,20 @@
    },
    "fee_unknown": true,
    "note": "Final"
+  },
+  {
+   "festival": "locarno",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-04-08",
+    "to": "2027-04-08",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular"
   },
   {
    "festival": "media-city",
