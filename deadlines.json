@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-11-29",
+ "generated_on": "2026-12-02",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5431,19 +5431,9 @@
  ],
  "editions": [
   {
-   "festival": "academy-canadian-cinema",
-   "cycle": 2027,
-   "verified_on": "2026-11-27"
-  },
-  {
    "festival": "aesthetica",
    "cycle": 2027,
    "verified_on": "2026-11-14"
-  },
-  {
-   "festival": "alchemy",
-   "cycle": 2027,
-   "verified_on": "2026-10-21"
   },
   {
    "festival": "amdocs-american-documentary",
@@ -5474,7 +5464,7 @@
   {
    "festival": "anifilm-animated",
    "cycle": 2027,
-   "verified_on": "2026-10-05"
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "animation-dingle",
@@ -5580,18 +5570,6 @@
    "verified_on": "2026-10-11"
   },
   {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "runs": {
-    "precision": "day",
-    "from": "2027-01-24",
-    "to": "2027-01-24",
-    "approximate": false
-   },
-   "verified_on": "2026-10-13"
-  },
-  {
    "festival": "berlin-independent",
    "cycle": 2027,
    "verified_on": "2026-11-22"
@@ -5632,7 +5610,7 @@
     "to": "2027-08-29",
     "approximate": false
    },
-   "verified_on": "2026-10-20"
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "brooklyn",
@@ -5689,17 +5667,6 @@
    "verified_on": "2026-10-11"
   },
   {
-   "festival": "cinequest",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-03-09",
-    "to": "2027-03-21",
-    "approximate": false
-   },
-   "verified_on": "2026-10-11"
-  },
-  {
    "festival": "cleveland",
    "cycle": 2027,
    "runs": {
@@ -5724,11 +5691,6 @@
    "festival": "curtas-vila-doconde",
    "cycle": 2027,
    "verified_on": "2026-10-30"
-  },
-  {
-   "festival": "dances-with-films-ny",
-   "cycle": 2027,
-   "verified_on": "2026-11-10"
   },
   {
    "festival": "deadcenter",
@@ -5859,7 +5821,7 @@
     "to": "2027-04-04",
     "approximate": false
    },
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "galway-fleadh",
@@ -5888,18 +5850,6 @@
     "approximate": false
    },
    "verified_on": "2026-11-19"
-  },
-  {
-   "festival": "guadalajara",
-   "cycle": 2027,
-   "ordinal": 42,
-   "runs": {
-    "precision": "day",
-    "from": "2027-03-06",
-    "to": "2027-03-13",
-    "approximate": false
-   },
-   "verified_on": "2026-11-24"
   },
   {
    "festival": "heartland",
@@ -6281,11 +6231,6 @@
    "verified_on": "2026-11-18"
   },
   {
-   "festival": "sedona",
-   "cycle": 2027,
-   "verified_on": "2026-11-28"
-  },
-  {
    "festival": "sffilm",
    "cycle": 2027,
    "runs": {
@@ -6308,14 +6253,9 @@
    "verified_on": "2026-10-20"
   },
   {
-   "festival": "sofia",
-   "cycle": 2027,
-   "verified_on": "2026-10-21"
-  },
-  {
    "festival": "st-kilda",
    "cycle": 2027,
-   "verified_on": "2026-10-05"
+   "verified_on": "2026-12-02"
   },
   {
    "festival": "stuttgart-animated",
@@ -6422,648 +6362,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "academy-canadian-cinema",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Final Deadline for Entries and Video Content (extended)"
-  },
-  {
-   "festival": "alchemy",
-   "cycle": 2027,
-   "categories": [
-    "experimental"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Call for Entries"
-  },
-  {
-   "festival": "dances-with-films-ny",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 105,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Final deadline: narrative features and docs over 40 minutes"
-  },
-  {
-   "festival": "dances-with-films-ny",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 85,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Final deadline: narrative shorts and docs under 40 minutes"
-  },
-  {
-   "festival": "iff-boston",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular Deadline"
-  },
-  {
-   "festival": "overlook",
-   "cycle": 2027,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Halloween (Un)Deadline"
-  },
-  {
-   "festival": "santa-barbara",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Short: Fiction, Short: Documentary, Short: Animation, Short: Nature, Short: Santa Barbara Filmmaker"
-  },
-  {
-   "festival": "santa-barbara",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "animation",
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-30",
-    "to": "2026-10-30",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 115,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Feature: Fiction, Feature: Documentary, Feature: Animation, Feature: Santa Barbara Filmmaker"
-  },
-  {
-   "festival": "curtas-vila-doconde",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Early deadline"
-  },
-  {
-   "festival": "ficci-cartagena",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "16% fee discount if submitted by this date"
-  },
-  {
-   "festival": "friss-hus-budapest",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 17,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: LGBTQ Shorts, Horror Shorts"
-  },
-  {
-   "festival": "friss-hus-budapest",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 34,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: Hungarian Competition - ANIMATION, International Competition - DOCUMENTARY, Hungarian Competition - DOCUMENTARY"
-  },
-  {
-   "festival": "friss-hus-budapest",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "animation",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 27,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: International Competition - ANIMATION"
-  },
-  {
-   "festival": "guadalajara",
-   "cycle": 2027,
-   "ordinal": 42,
-   "tier": "regular",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 400,
-    "currency": "MXN"
-   },
-   "fee_unknown": false,
-   "note": "Largometrajes (60 minutes or more): call closes 31 October 2026, central Mexico time (GMT-6)"
-  },
-  {
-   "festival": "melbourne",
-   "cycle": 2027,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Round 1 (October)"
-  },
-  {
-   "festival": "mpumalanga",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Early Bird. FilmFreeway fees range USD 10-20 by category and tier"
-  },
-  {
-   "festival": "san-luis-obispo",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular"
-  },
-  {
-   "festival": "sidewalk",
-   "cycle": 2027,
-   "categories": [
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 20,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Magic Deadline: K-12 Student Short"
-  },
-  {
-   "festival": "sidewalk",
-   "cycle": 2027,
-   "categories": [
-    "animation",
-    "documentary",
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 25,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Magic Deadline: Narrative Short, Documentary Short, Animated Short, Collegiate+ Student Short"
-  },
-  {
-   "festival": "sidewalk",
-   "cycle": 2027,
-   "categories": [
-    "animation",
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Magic Deadline: Narrative Feature, Documentary Feature, Animated Feature"
-  },
-  {
-   "festival": "sofia",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "🔸 Regular Deadline for Foreign Entries >"
-  },
-  {
-   "festival": "tirana",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Earlybird deadline"
-  },
-  {
-   "festival": "voyage-in-time-paris",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-31",
-    "to": "2026-10-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late Deadline"
-  },
-  {
-   "festival": "bali",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 10,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Early Bird: Indonesian (WNI) Feature Film"
-  },
-  {
-   "festival": "bali",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 3,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Early Bird: Indonesian (WNI) Short Film"
-  },
-  {
-   "festival": "bali",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 40,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Early Bird: Narrative Feature, Documentary Feature"
-  },
-  {
-   "festival": "bali",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 25,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Early Bird: Short Narrative, Short Documentary, Short Animation"
-  },
-  {
-   "festival": "bali",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "animation",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Early Bird: First Feature, Animated Feature (Non Competition)"
-  },
-  {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
-  },
-  {
-   "festival": "cinequest",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 60,
-    "currency": "USD",
-    "note": "college students; high school students $50"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: College Student Shorts and High School Student Shorts"
-  },
-  {
-   "festival": "cinequest",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 80,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
-  },
-  {
-   "festival": "cinequest",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 65,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
-  },
-  {
-   "festival": "flatpack",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Earlybird deadline is 11:59pm"
-  },
-  {
-   "festival": "palm-springs-shortfest",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Earlybird Deadline"
-  },
-  {
-   "festival": "sedona",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late Deadline"
-  },
-  {
-   "festival": "sofia",
-   "cycle": 2027,
-   "categories": [
-    "feature",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Deadline for Bulgarian Feature and Short Films >"
-  },
   {
    "festival": "malaga",
    "cycle": 2027,
@@ -14310,6 +13608,34 @@
  ],
  "previous": [
   {
+   "festival": "academy-canadian-cinema",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-09",
+    "to": "2026-10-09",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early Bird Deadline for Entries"
+  },
+  {
+   "festival": "academy-canadian-cinema",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-30",
+    "to": "2026-10-30",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Final Deadline for Entries and Video Content (extended)"
+  },
+  {
    "festival": "afi",
    "cycle": 2026,
    "tier": "early",
@@ -14322,6 +13648,21 @@
    },
    "fee_unknown": true,
    "note": "Early Deadline"
+  },
+  {
+   "festival": "alchemy",
+   "cycle": 2027,
+   "categories": [
+    "experimental"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-30",
+    "to": "2026-10-30",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Call for Entries"
   },
   {
    "festival": "alcine-cine-alcala",
@@ -15463,6 +14804,66 @@
    "note": "Extended Deadline: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
   },
   {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-15",
+    "to": "2026-08-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Super Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-12",
+    "to": "2026-09-12",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-05",
+    "to": "2026-10-05",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-01",
+    "to": "2026-11-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
    "festival": "big-sky-documentary",
    "cycle": 2027,
    "tier": "early",
@@ -15786,6 +15187,266 @@
    },
    "fee_unknown": false,
    "note": "Deadline: INTERNATIONAL COMPETITION - Short Films, INTERNATIONAL COMPETITION - Feature Films"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-10",
+    "to": "2026-08-10",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 35,
+    "currency": "USD",
+    "note": "college students; high school students $25"
+   },
+   "fee_unknown": false,
+   "note": "Earlybird Deadline: College Student Shorts and High School Student Shorts"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-10",
+    "to": "2026-08-10",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Earlybird Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-10",
+    "to": "2026-08-10",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Earlybird Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-12",
+    "to": "2026-10-12",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD",
+    "note": "college students; high school students $35"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: College Student Shorts and High School Student Shorts"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-12",
+    "to": "2026-10-12",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-12",
+    "to": "2026-10-12",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 50,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-23",
+    "to": "2026-10-23",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-23",
+    "to": "2026-10-23",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 50,
+    "currency": "USD",
+    "note": "college students; high school students $40"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: College Student Shorts and High School Student Shorts"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-23",
+    "to": "2026-10-23",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-01",
+    "to": "2026-11-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD",
+    "note": "college students; high school students $50"
+   },
+   "fee_unknown": false,
+   "note": "Extended Deadline: College Student Shorts and High School Student Shorts"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-01",
+    "to": "2026-11-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 80,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Extended Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+  },
+  {
+   "festival": "cinequest",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-01",
+    "to": "2026-11-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Extended Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
   },
   {
    "festival": "clermont-ferrand",
@@ -16307,6 +15968,166 @@
    },
    "fee_unknown": false,
    "note": "Extended Deadline: Narrative Features"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-31",
+    "to": "2026-07-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early deadline: narrative features and docs over 40 minutes"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-31",
+    "to": "2026-07-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 50,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early deadline: narrative shorts and docs under 40 minutes"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-04",
+    "to": "2026-09-04",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 75,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Standard deadline: narrative features and docs over 40 minutes"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-04",
+    "to": "2026-09-04",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Standard deadline: narrative shorts and docs under 40 minutes"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-09",
+    "to": "2026-10-09",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 85,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late deadline: narrative features and docs over 40 minutes"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-09",
+    "to": "2026-10-09",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late deadline: narrative shorts and docs under 40 minutes"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-30",
+    "to": "2026-10-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 105,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Final deadline: narrative features and docs over 40 minutes"
+  },
+  {
+   "festival": "dances-with-films-ny",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-30",
+    "to": "2026-10-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 85,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Final deadline: narrative shorts and docs under 40 minutes"
   },
   {
    "festival": "deauville-green-awards",
@@ -17352,6 +17173,92 @@
    },
    "fee_unknown": true,
    "note": "Cortometrajes (ficción, documental, animación); Spanish shorts with a qualifying festival award or selection"
+  },
+  {
+   "festival": "guadalajara",
+   "cycle": 2027,
+   "ordinal": 42,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-20",
+    "to": "2026-08-20",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 0,
+    "currency": "MXN"
+   },
+   "fee_unknown": false,
+   "note": "Free registration period (20 July to 20 August 2026); MXN 200 after"
+  },
+  {
+   "festival": "guadalajara",
+   "cycle": 2027,
+   "ordinal": 42,
+   "tier": "early",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-20",
+    "to": "2026-08-20",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 0,
+    "currency": "MXN"
+   },
+   "fee_unknown": false,
+   "note": "Free registration period (20 July to 20 August 2026); MXN 400 after"
+  },
+  {
+   "festival": "guadalajara",
+   "cycle": 2027,
+   "ordinal": 42,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-16",
+    "to": "2026-10-16",
+    "approximate": false,
+    "time": "18:00:00",
+    "tz": "GMT-6"
+   },
+   "fee": {
+    "amount": 200,
+    "currency": "MXN"
+   },
+   "fee_unknown": false,
+   "note": "Cortometrajes (up to 30 minutes): call closes 16 October 2026 at 18:00 central Mexico time"
+  },
+  {
+   "festival": "guadalajara",
+   "cycle": 2027,
+   "ordinal": 42,
+   "tier": "regular",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 400,
+    "currency": "MXN"
+   },
+   "fee_unknown": false,
+   "note": "Largometrajes (60 minutes or more): call closes 31 October 2026, central Mexico time (GMT-6)"
   },
   {
    "festival": "guanajuato",
@@ -21562,6 +21469,48 @@
    "note": "Late Deadline: Documentary Feature"
   },
   {
+   "festival": "sedona",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-15",
+    "to": "2026-08-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Earlybird Deadline"
+  },
+  {
+   "festival": "sedona",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-20",
+    "to": "2026-09-20",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Deadline"
+  },
+  {
+   "festival": "sedona",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-01",
+    "to": "2026-11-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Deadline"
+  },
+  {
    "festival": "semaine-critique",
    "cycle": 2026,
    "categories": [
@@ -21924,6 +21873,50 @@
    },
    "fee_unknown": false,
    "note": "Extended Deadline: Narrative Shorts, Documentary Shorts, Animation Shorts, Experimental Shorts, Unstoppable Shorts"
+  },
+  {
+   "festival": "sofia",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-15",
+    "to": "2026-10-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "🔹 Early Bird Deadline for Foreign Entries >"
+  },
+  {
+   "festival": "sofia",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "🔸 Regular Deadline for Foreign Entries >"
+  },
+  {
+   "festival": "sofia",
+   "cycle": 2027,
+   "categories": [
+    "feature",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-01",
+    "to": "2026-11-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Deadline for Bulgarian Feature and Short Films >"
   },
   {
    "festival": "spark-animation",
