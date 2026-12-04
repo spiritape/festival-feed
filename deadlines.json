@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-03",
+ "generated_on": "2026-12-04",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5952,11 +5952,6 @@
    "verified_on": "2026-11-23"
   },
   {
-   "festival": "cph-dox",
-   "cycle": 2027,
-   "verified_on": "2026-11-27"
-  },
-  {
    "festival": "curtas-vila-doconde",
    "cycle": 2027,
    "verified_on": "2026-10-30"
@@ -6074,7 +6069,7 @@
     "to": "2027-01-31",
     "approximate": false
    },
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-04"
   },
   {
    "festival": "florida",
@@ -6140,7 +6135,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-11-19"
+   "verified_on": "2026-12-04"
   },
   {
    "festival": "heartland",
@@ -6214,7 +6209,7 @@
     "to": "2027-06-06",
     "approximate": false
    },
-   "verified_on": "2026-10-26"
+   "verified_on": "2026-12-04"
   },
   {
    "festival": "indielisboa",
@@ -6685,114 +6680,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "cph-dox",
-   "cycle": 2027,
-   "categories": [
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-03",
-    "to": "2026-11-03",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "FILMS: Submission deadline"
-  },
-  {
-   "festival": "hong-kong",
-   "cycle": 2027,
-   "ordinal": 51,
-   "tier": "early",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-03",
-    "to": "2026-11-03",
-    "approximate": false,
-    "time": "23:59:00",
-    "tz": "HKT"
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD",
-    "note": "non-local; local entries waived"
-   },
-   "fee_unknown": false,
-   "note": "Early-bird Entries, online before 24:00 Hong Kong time (recorded as 23:59), or postmarked"
-  },
-  {
-   "festival": "hong-kong",
-   "cycle": 2027,
-   "ordinal": 51,
-   "tier": "early",
-   "categories": [
-    "feature",
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-03",
-    "to": "2026-11-03",
-    "approximate": false,
-    "time": "23:59:00",
-    "tz": "HKT"
-   },
-   "fee_unknown": true,
-   "note": "Documentary features (60 minutes or more), early-bird"
-  },
-  {
-   "festival": "hong-kong",
-   "cycle": 2027,
-   "ordinal": 51,
-   "tier": "early",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-03",
-    "to": "2026-11-03",
-    "approximate": false,
-    "time": "23:59:00",
-    "tz": "HKT"
-   },
-   "fee": {
-    "amount": 40,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Short Film Competition (under 20 minutes), early-bird"
-  },
-  {
-   "festival": "tampere",
-   "cycle": 2027,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-03",
-    "to": "2026-11-03",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "International Competition"
-  },
-  {
-   "festival": "tampere",
-   "cycle": 2027,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-03",
-    "to": "2026-11-03",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Genre Competition"
-  },
   {
    "festival": "animation-dingle",
    "cycle": 2027,
@@ -16304,6 +16191,21 @@
    },
    "fee_unknown": false,
    "note": "Irish Shorts Late Deadline: Cork Shorts, Cork Shorts - Documentary"
+  },
+  {
+   "festival": "cph-dox",
+   "cycle": 2027,
+   "categories": [
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-03",
+    "to": "2026-11-03",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "FILMS: Submission deadline"
   },
   {
    "festival": "cucalorus",
