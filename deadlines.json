@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-05",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5844,17 +5844,6 @@
    "verified_on": "2026-11-22"
   },
   {
-   "festival": "berlinale",
-   "cycle": 2027,
-   "runs": {
-    "precision": "month",
-    "from": "2027-02-01",
-    "to": "2027-02-28",
-    "approximate": false
-   },
-   "verified_on": "2026-12-03"
-  },
-  {
    "festival": "bfi-flare",
    "cycle": 2027,
    "runs": {
@@ -6041,7 +6030,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-11-28"
+   "verified_on": "2026-12-05"
   },
   {
    "festival": "fid-marseille",
@@ -6264,7 +6253,7 @@
   {
    "festival": "la-shorts-internatio",
    "cycle": 2027,
-   "verified_on": "2026-11-20"
+   "verified_on": "2026-12-05"
   },
   {
    "festival": "locarno",
@@ -6411,7 +6400,7 @@
   {
    "festival": "overlook",
    "cycle": 2027,
-   "verified_on": "2026-11-20"
+   "verified_on": "2026-12-05"
   },
   {
    "festival": "palm-springs-shortfest",
@@ -6680,111 +6669,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "animation-dingle",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-04",
-    "to": "2026-11-04",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 45,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: Irish Professional Short Film, International Professional Short Film"
-  },
-  {
-   "festival": "animation-dingle",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "animation",
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-04",
-    "to": "2026-11-04",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: Animation Irish Student Short Film, Animation International Student Short Film"
-  },
-  {
-   "festival": "berlinale",
-   "cycle": 2027,
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-04",
-    "to": "2026-11-04",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 75,
-    "currency": "EUR"
-   },
-   "fee_unknown": false
-  },
-  {
-   "festival": "portland",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-04",
-    "to": "2026-11-04",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 75,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
-  },
-  {
-   "festival": "portland",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [
-    "animation",
-    "documentary",
-    "feature",
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-04",
-    "to": "2026-11-04",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 80,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
-  },
   {
    "festival": "london-independent",
    "cycle": 2027,
@@ -15251,6 +15135,42 @@
    },
    "fee_unknown": true,
    "note": "Late Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlinale",
+   "cycle": 2027,
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-21",
+    "to": "2026-10-21",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 175,
+    "currency": "EUR"
+   },
+   "fee_unknown": false
+  },
+  {
+   "festival": "berlinale",
+   "cycle": 2027,
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-04",
+    "to": "2026-11-04",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 75,
+    "currency": "EUR"
+   },
+   "fee_unknown": false
   },
   {
    "festival": "big-sky-documentary",
