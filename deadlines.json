@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-06",
+ "generated_on": "2026-12-07",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5841,7 +5841,7 @@
   {
    "festival": "berlin-independent",
    "cycle": 2027,
-   "verified_on": "2026-11-22"
+   "verified_on": "2026-12-07"
   },
   {
    "festival": "bfi-flare",
@@ -6107,7 +6107,7 @@
     "to": "2027-07-11",
     "approximate": false
    },
-   "verified_on": "2026-11-22"
+   "verified_on": "2026-12-07"
   },
   {
    "festival": "golden-apricot",
@@ -6364,7 +6364,7 @@
   {
    "festival": "new-york-childrens",
    "cycle": 2027,
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-07"
   },
   {
    "festival": "new-york-screening",
@@ -6497,7 +6497,7 @@
   {
    "festival": "san-luis-obispo",
    "cycle": 2027,
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-07"
   },
   {
    "festival": "santa-barbara",
@@ -6669,51 +6669,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "florida",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "animation",
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-06",
-    "to": "2026-11-06",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Features, Documentary Features, International Features, Animation Features"
-  },
-  {
-   "festival": "florida",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "animation",
-    "documentary",
-    "experimental",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-06",
-    "to": "2026-11-06",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 50,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Shorts, Documentary Shorts, International Shorts, Animation Shorts, Experimental Shorts"
-  },
   {
    "festival": "voyage-in-time-andong",
    "cycle": 2026,
