@@ -6229,6 +6229,18 @@
    "verified_on": "2026-11-10"
   },
   {
+   "festival": "its-all-true",
+   "cycle": 2027,
+   "ordinal": 32,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-08",
+    "to": "2027-04-18",
+    "approximate": false
+   },
+   "verified_on": "2026-12-07"
+  },
+  {
    "festival": "jiiff-jose-ignacio",
    "cycle": 2027,
    "verified_on": "2026-11-23"
@@ -6246,6 +6258,18 @@
    "verified_on": "2026-12-03"
   },
   {
+   "festival": "krakow",
+   "cycle": 2027,
+   "ordinal": 67,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-30",
+    "to": "2027-06-06",
+    "approximate": false
+   },
+   "verified_on": "2026-12-07"
+  },
+  {
    "festival": "kurzfilm-hamburg",
    "cycle": 2027,
    "verified_on": "2026-10-20"
@@ -6254,6 +6278,18 @@
    "festival": "la-shorts-internatio",
    "cycle": 2027,
    "verified_on": "2026-12-05"
+  },
+  {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-28",
+    "to": "2027-11-14",
+    "approximate": false
+   },
+   "verified_on": "2026-12-07"
   },
   {
    "festival": "locarno",
@@ -6378,9 +6414,36 @@
    "verified_on": "2026-10-13"
   },
   {
+   "festival": "nordisk-panorama",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-16",
+    "to": "2027-09-21",
+    "approximate": false
+   },
+   "verified_on": "2026-12-07"
+  },
+  {
+   "festival": "norwegian",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-09",
+    "to": "2027-06-13",
+    "approximate": false
+   },
+   "verified_on": "2026-12-07"
+  },
+  {
    "festival": "oberhausen",
    "cycle": 2027,
    "verified_on": "2026-10-31"
+  },
+  {
+   "festival": "off-odense",
+   "cycle": 2027,
+   "verified_on": "2026-12-07"
   },
   {
    "festival": "omaha",
@@ -7568,6 +7631,24 @@
    "note": "Late Deadline"
   },
   {
+   "festival": "its-all-true",
+   "cycle": 2027,
+   "ordinal": 32,
+   "categories": [
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-30",
+    "to": "2026-11-30",
+    "approximate": false,
+    "time": "23:59:00",
+    "tz": "BRT"
+   },
+   "fee_unknown": false,
+   "note": "Encerramento das Inscrições (horário de Brasília)"
+  },
+  {
    "festival": "jiiff-jose-ignacio",
    "cycle": 2027,
    "categories": [],
@@ -7579,6 +7660,49 @@
    },
    "fee_unknown": true,
    "note": "Cierre de convocatoria"
+  },
+  {
+   "festival": "krakow",
+   "cycle": 2027,
+   "ordinal": 67,
+   "tier": "regular",
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-30",
+    "to": "2026-11-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 33,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "For films made prior to 31 October 2026"
+  },
+  {
+   "festival": "krakow",
+   "cycle": 2027,
+   "ordinal": 67,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-30",
+    "to": "2026-11-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 18,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "For films made prior to 31 October 2026"
   },
   {
    "festival": "melbourne",
@@ -9407,6 +9531,26 @@
    "note": "Regular: First Feature, Animated Feature (Non Competition)"
   },
   {
+   "festival": "off-odense",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-01",
+    "to": "2027-01-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 12,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Super-earlybird deadline"
+  },
+  {
    "festival": "deadcenter",
    "cycle": 2027,
    "tier": "regular",
@@ -10311,6 +10455,21 @@
    "note": "Regular Deadline"
   },
   {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-15",
+    "to": "2027-01-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Super Earlybird Deadline"
+  },
+  {
    "festival": "lower-east-side",
    "cycle": 2027,
    "tier": "late",
@@ -10768,6 +10927,49 @@
    "note": "Films produced in 2026"
   },
   {
+   "festival": "krakow",
+   "cycle": 2027,
+   "ordinal": 67,
+   "tier": "final",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-31",
+    "to": "2027-01-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 18,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "For international films made after 31 October 2026"
+  },
+  {
+   "festival": "krakow",
+   "cycle": 2027,
+   "ordinal": 67,
+   "tier": "final",
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-31",
+    "to": "2027-01-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 33,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "For international films made after 31 October 2026"
+  },
+  {
    "festival": "kurzfilm-hamburg",
    "cycle": 2027,
    "categories": [],
@@ -11141,6 +11343,67 @@
    },
    "fee_unknown": false,
    "note": "Last Call!: Short Films"
+  },
+  {
+   "festival": "norwegian",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-01",
+    "to": "2027-02-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 210,
+    "currency": "NOK"
+   },
+   "fee_unknown": false,
+   "note": "International Short Film: Deadline"
+  },
+  {
+   "festival": "norwegian",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-01",
+    "to": "2027-02-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 210,
+    "currency": "NOK"
+   },
+   "fee_unknown": false,
+   "note": "International Short Documentary: Deadline"
+  },
+  {
+   "festival": "off-odense",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-01",
+    "to": "2027-02-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 15,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Earlybird deadline"
   },
   {
    "festival": "calgary-underground",
@@ -11779,6 +12042,53 @@
    "note": "Regular deadline, films of 60 minutes or more"
   },
   {
+   "festival": "nordisk-panorama",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-15",
+    "to": "2027-02-15",
+    "approximate": false
+   },
+   "fee_unknown": false,
+   "note": "Deadline for films completed in 2026"
+  },
+  {
+   "festival": "norwegian",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-15",
+    "to": "2027-02-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "International Short Film: late deadline"
+  },
+  {
+   "festival": "norwegian",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-15",
+    "to": "2027-02-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "International Short Documentary: late deadline"
+  },
+  {
    "festival": "melbourne",
    "cycle": 2027,
    "categories": [],
@@ -12143,6 +12453,26 @@
    "note": "Compétition Nationale"
   },
   {
+   "festival": "off-odense",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-01",
+    "to": "2027-03-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 20,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Regular deadline"
+  },
+  {
    "festival": "carmarthen-bay",
    "cycle": 2027,
    "categories": [],
@@ -12325,6 +12655,21 @@
    },
    "fee_unknown": false,
    "note": "Short Film Regular"
+  },
+  {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-12",
+    "to": "2027-03-12",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Earlybird Deadline"
   },
   {
    "festival": "quinzaine",
@@ -12607,6 +12952,26 @@
    "note": "Regular Deadline: Short Film, Short Documentary"
   },
   {
+   "festival": "off-odense",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-18",
+    "to": "2027-03-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 25,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Late deadline"
+  },
+  {
    "festival": "cannes",
    "cycle": 2027,
    "categories": [
@@ -12879,6 +13244,20 @@
    },
    "fee_unknown": true,
    "note": "The deadline for preselection submission"
+  },
+  {
+   "festival": "nordisk-panorama",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-04-15",
+    "to": "2027-04-15",
+    "approximate": false
+   },
+   "fee_unknown": false,
+   "note": "Deadline for films completed in 2027"
   },
   {
    "festival": "run-shoot-filmworks",
@@ -13470,6 +13849,21 @@
    "note": "Feature submissions close"
   },
   {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-06-24",
+    "to": "2027-06-24",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Deadline"
+  },
+  {
    "festival": "new-york-screening",
    "cycle": 2027,
    "tier": "final",
@@ -13523,6 +13917,21 @@
    },
    "fee_unknown": true,
    "note": "Final"
+  },
+  {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-07-30",
+    "to": "2027-07-30",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Final Deadline"
   },
   {
    "festival": "manchester-animation",
@@ -25371,6 +25780,17 @@
    }
   },
   {
+   "festival": "nashville",
+   "cycle": 2026,
+   "ordinal": 57,
+   "runs": {
+    "precision": "day",
+    "from": "2026-09-24",
+    "to": "2026-09-30",
+    "approximate": false
+   }
+  },
+  {
    "festival": "riff-reykjavik",
    "cycle": 2026,
    "runs": {
@@ -25649,6 +26069,17 @@
     "precision": "day",
     "from": "2026-10-22",
     "to": "2026-10-27",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "leipzig-documentary-animated",
+   "cycle": 2026,
+   "ordinal": 69,
+   "runs": {
+    "precision": "day",
+    "from": "2026-10-26",
+    "to": "2026-11-01",
     "approximate": false
    }
   },
@@ -26347,6 +26778,17 @@
    }
   },
   {
+   "festival": "its-all-true",
+   "cycle": 2027,
+   "ordinal": 32,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-08",
+    "to": "2027-04-18",
+    "approximate": false
+   }
+  },
+  {
    "festival": "florida",
    "cycle": 2027,
    "runs": {
@@ -26560,6 +27002,17 @@
    }
   },
   {
+   "festival": "krakow",
+   "cycle": 2027,
+   "ordinal": 67,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-30",
+    "to": "2027-06-06",
+    "approximate": false
+   }
+  },
+  {
    "festival": "bali",
    "cycle": 2027,
    "runs": {
@@ -26635,6 +27088,16 @@
   },
   {
    "festival": "deadcenter",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-09",
+    "to": "2027-06-13",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "norwegian",
    "cycle": 2027,
    "runs": {
     "precision": "day",
@@ -26841,12 +27304,33 @@
    }
   },
   {
+   "festival": "nordisk-panorama",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-16",
+    "to": "2027-09-21",
+    "approximate": false
+   }
+  },
+  {
    "festival": "voyage-in-time-kyoto",
    "cycle": 2027,
    "runs": {
     "precision": "day",
     "from": "2027-09-16",
     "to": "2027-09-17",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "nashville",
+   "cycle": 2027,
+   "ordinal": 58,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-23",
+    "to": "2027-09-29",
     "approximate": false
    }
   },
@@ -26898,6 +27382,37 @@
     "precision": "day",
     "from": "2027-10-11",
     "to": "2027-10-17",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "leipzig-documentary-animated",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-25",
+    "to": "2027-10-31",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-28",
+    "to": "2027-11-14",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "kurzfilmtage-winterthur",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-11-09",
+    "to": "2027-11-14",
     "approximate": false
    }
   },
