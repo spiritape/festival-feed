@@ -672,8 +672,8 @@
    "id": "bfi-flare",
    "name": "BFI Flare: London LGBTQIA+ Film Festival",
    "entry": "open",
-   "page": "https://bfifestivals.fillout.com/t/pa2Y53A9Ljus",
-   "submit": "https://bfifestivals.fillout.com/t/pa2Y53A9Ljus",
+   "page": "https://www.bfi.org.uk/explore-our-festivals/submissions-2027-edition-bfi-flare-london-lgbtqia-film-festival",
+   "submit": "https://www.bfi.org.uk/explore-our-festivals/submissions-2027-edition-bfi-flare-london-lgbtqia-film-festival",
    "website": "https://www.bfi.org.uk/flare",
    "portal": "own",
    "city": "London",
@@ -5815,7 +5815,7 @@
     "to": "2027-04-18",
     "approximate": false
    },
-   "verified_on": "2026-11-10"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "bali",
@@ -5840,6 +5840,18 @@
    "verified_on": "2026-12-02"
   },
   {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "runs": {
+    "precision": "day",
+    "from": "2027-01-24",
+    "to": "2027-01-24",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
+  },
+  {
    "festival": "berlin-independent",
    "cycle": 2027,
    "verified_on": "2026-12-07"
@@ -5848,17 +5860,23 @@
    "festival": "bfi-flare",
    "cycle": 2027,
    "runs": {
-    "precision": "month",
-    "from": "2027-03-01",
-    "to": "2027-03-31",
+    "precision": "day",
+    "from": "2027-03-17",
+    "to": "2027-03-28",
     "approximate": false
    },
-   "verified_on": "2026-11-10"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "bolton",
    "cycle": 2027,
-   "verified_on": "2026-10-20"
+   "runs": {
+    "precision": "month",
+    "from": "2027-10-01",
+    "to": "2027-10-31",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "bronzelens",
@@ -5902,17 +5920,23 @@
    "festival": "cannes",
    "cycle": 2027,
    "runs": {
-    "precision": "month",
-    "from": "2027-05-01",
-    "to": "2027-05-31",
+    "precision": "day",
+    "from": "2027-05-11",
+    "to": "2027-05-22",
     "approximate": false
    },
-   "verified_on": "2026-09-03"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "carmarthen-bay",
    "cycle": 2027,
-   "verified_on": "2026-10-20"
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-17",
+    "to": "2027-05-20",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "chicago-underground",
@@ -6015,12 +6039,25 @@
   {
    "festival": "exit-6",
    "cycle": 2027,
-   "verified_on": "2026-10-20"
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-18",
+    "to": "2027-09-18",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "fest-new-directors-new-films",
    "cycle": 2027,
-   "verified_on": "2026-10-05"
+   "ordinal": 23,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-19",
+    "to": "2027-06-27",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "ficci-cartagena",
@@ -6047,7 +6084,13 @@
   {
    "festival": "flatpack",
    "cycle": 2027,
-   "verified_on": "2026-10-20"
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-04",
+    "to": "2027-05-09",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "flickerfest",
@@ -6075,7 +6118,7 @@
   {
    "festival": "french-academy-cinema",
    "cycle": 2028,
-   "verified_on": "2026-10-21"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "friss-hus-budapest",
@@ -6215,7 +6258,7 @@
     "to": "2027-07-25",
     "approximate": false
    },
-   "verified_on": "2026-10-11"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "istanbul",
@@ -6244,7 +6287,13 @@
   {
    "festival": "jiiff-jose-ignacio",
    "cycle": 2027,
-   "verified_on": "2026-11-23"
+   "runs": {
+    "precision": "month",
+    "from": "2027-01-01",
+    "to": "2027-01-31",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "karlovy-vary",
@@ -6273,7 +6322,13 @@
   {
    "festival": "kurzfilm-hamburg",
    "cycle": 2027,
-   "verified_on": "2026-10-20"
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-01",
+    "to": "2027-06-06",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "la-shorts-internatio",
@@ -6459,7 +6514,7 @@
   {
    "festival": "oska-bright",
    "cycle": 2028,
-   "verified_on": "2026-10-20"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "overlook",
@@ -6542,11 +6597,11 @@
    "cycle": 2027,
    "runs": {
     "precision": "day",
-    "from": "2027-04-16",
-    "to": "2027-04-24",
+    "from": "2027-04-21",
+    "to": "2027-04-25",
     "approximate": false
    },
-   "verified_on": "2026-10-11"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "run-shoot-filmworks",
@@ -6647,12 +6702,18 @@
   {
    "festival": "sydney",
    "cycle": 2027,
-   "verified_on": "2026-10-05"
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "tampere",
    "cycle": 2027,
-   "verified_on": "2026-11-26"
+   "runs": {
+    "precision": "day",
+    "from": "2027-03-10",
+    "to": "2027-03-14",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
   },
   {
    "festival": "tirana",
@@ -7356,6 +7417,21 @@
    },
    "fee_unknown": true,
    "note": "Regular Deadline"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-21",
+    "to": "2026-11-21",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Registration closes: last day to register films, screenplays and stage plays on FilmFreeway or Festhome (bgiff.com/key-dates)"
   },
   {
    "festival": "ashland-independent",
@@ -10546,14 +10622,21 @@
    "festival": "flatpack",
    "cycle": 2027,
    "tier": "final",
-   "categories": [],
+   "categories": [
+    "short"
+   ],
    "closes": {
     "precision": "day",
     "from": "2027-01-17",
     "to": "2027-01-17",
     "approximate": false
    },
-   "fee_unknown": true,
+   "fee": {
+    "amount": 38,
+    "currency": "USD",
+    "note": "films 5-20 min; Short Short (under 5 min) $13 early, $20 after"
+   },
+   "fee_unknown": false,
    "note": "and the final deadline is 11:59pm"
   },
   {
@@ -10762,16 +10845,48 @@
   {
    "festival": "fest-new-directors-new-films",
    "cycle": 2027,
-   "tier": "extended",
-   "categories": [],
+   "ordinal": 23,
+   "tier": "regular",
+   "categories": [
+    "feature"
+   ],
    "closes": {
     "precision": "day",
-    "from": "2027-01-27",
-    "to": "2027-01-27",
-    "approximate": false
+    "from": "2027-01-26",
+    "to": "2027-01-26",
+    "approximate": false,
+    "time": "23:59:00",
+    "tz": "GMT"
    },
-   "fee_unknown": true,
-   "note": "Extended Deadline"
+   "fee": {
+    "amount": 20,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline (Feature Films)"
+  },
+  {
+   "festival": "fest-new-directors-new-films",
+   "cycle": 2027,
+   "ordinal": 23,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-26",
+    "to": "2027-01-26",
+    "approximate": false,
+    "time": "23:59:00",
+    "tz": "GMT"
+   },
+   "fee": {
+    "amount": 14,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline (Short Films)"
   },
   {
    "festival": "documentary-sheffield",
@@ -12046,6 +12161,22 @@
    "note": "Short films, graduation films, TV and commissioned films"
   },
   {
+   "festival": "cannes",
+   "cycle": 2027,
+   "categories": [
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-15",
+    "to": "2027-02-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "La Cinef selection (film-school short and medium-length films) application deadline"
+  },
+  {
    "festival": "galway-fleadh",
    "cycle": 2027,
    "tier": "regular",
@@ -12242,6 +12373,52 @@
    },
    "fee_unknown": true,
    "note": "MuVi (music videos)"
+  },
+  {
+   "festival": "fest-new-directors-new-films",
+   "cycle": 2027,
+   "ordinal": 23,
+   "tier": "extended",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-24",
+    "to": "2027-02-24",
+    "approximate": false,
+    "time": "23:59:00",
+    "tz": "GMT"
+   },
+   "fee": {
+    "amount": 20,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Extended Deadline (Short Films)"
+  },
+  {
+   "festival": "fest-new-directors-new-films",
+   "cycle": 2027,
+   "ordinal": 23,
+   "tier": "extended",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-24",
+    "to": "2027-02-24",
+    "approximate": false,
+    "time": "23:59:00",
+    "tz": "GMT"
+   },
+   "fee": {
+    "amount": 30,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Extended Deadline (Feature Films)"
   },
   {
    "festival": "lower-east-side",
@@ -12497,6 +12674,26 @@
    },
    "fee_unknown": true,
    "note": "Compétition Nationale"
+  },
+  {
+   "festival": "cannes",
+   "cycle": 2027,
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-01",
+    "to": "2027-03-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 25,
+    "currency": "EUR",
+    "note": "excl. VAT (€30 incl.)"
+   },
+   "fee_unknown": false,
+   "note": "Short Films in Competition (under 15 min) registration deadline, midnight French time"
   },
   {
    "festival": "off-odense",
@@ -12924,6 +13121,21 @@
    "note": "Feature films and immersive works"
   },
   {
+   "festival": "cannes",
+   "cycle": 2027,
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-15",
+    "to": "2027-03-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Official Selection feature registration deadline, midnight French time; preselection fee by format: video upload €75, DCP sent €300, uploaded DCP €350 (excl. VAT)"
+  },
+  {
    "festival": "fid-marseille",
    "cycle": 2027,
    "categories": [],
@@ -13059,21 +13271,6 @@
    },
    "fee_unknown": false,
    "note": "Late deadline"
-  },
-  {
-   "festival": "cannes",
-   "cycle": 2027,
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "month",
-    "from": "2027-03-10",
-    "to": "2027-03-20",
-    "approximate": true,
-    "label": "~mid-March 2027"
-   },
-   "fee_unknown": false
   },
   {
    "festival": "indy-presented-by",
@@ -14229,6 +14426,92 @@
   {
    "festival": "ann-arbor",
    "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-31",
+    "to": "2026-07-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Off the Screen Feature (Performance and Installation)"
+  },
+  {
+   "festival": "ann-arbor",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "experimental",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-31",
+    "to": "2026-07-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Experimental (Feature), Experimental Narrative (Feature), Experimental Documentary (Feature), Experimental Animation (Feature); early pricing limited to the first 800 submissions"
+  },
+  {
+   "festival": "ann-arbor",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "experimental",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-31",
+    "to": "2026-07-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Experimental (Short), Experimental Narrative (Short), Experimental Documentary (Short), Experimental Animation (Short); early pricing limited to the first 800 submissions"
+  },
+  {
+   "festival": "ann-arbor",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-31",
+    "to": "2026-07-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Off the Screen Short (Performance and Installation)"
+  },
+  {
+   "festival": "ann-arbor",
+   "cycle": 2027,
    "tier": "regular",
    "categories": [
     "animation",
@@ -14263,7 +14546,7 @@
     "approximate": false
    },
    "fee": {
-    "amount": 65,
+    "amount": 80,
     "currency": "USD"
    },
    "fee_unknown": false,
@@ -14283,7 +14566,7 @@
     "approximate": false
    },
    "fee": {
-    "amount": 45,
+    "amount": 60,
     "currency": "USD"
    },
    "fee_unknown": false,
@@ -15260,66 +15543,6 @@
    },
    "fee_unknown": false,
    "note": "Extended Deadline: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
-  },
-  {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-08-15",
-    "to": "2026-08-15",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Super Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
-  },
-  {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-09-12",
-    "to": "2026-09-12",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
-  },
-  {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-10-05",
-    "to": "2026-10-05",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
-  },
-  {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-01",
-    "to": "2026-11-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
   },
   {
    "festival": "berlinale",
@@ -26538,6 +26761,16 @@
    }
   },
   {
+   "festival": "jiiff-jose-ignacio",
+   "cycle": 2027,
+   "runs": {
+    "precision": "month",
+    "from": "2027-01-01",
+    "to": "2027-01-31",
+    "approximate": false
+   }
+  },
+  {
    "festival": "pov",
    "cycle": 2027,
    "runs": {
@@ -26725,16 +26958,6 @@
    }
   },
   {
-   "festival": "bfi-flare",
-   "cycle": 2027,
-   "runs": {
-    "precision": "month",
-    "from": "2027-03-01",
-    "to": "2027-03-31",
-    "approximate": false
-   }
-  },
-  {
    "festival": "george-lindsey-una",
    "cycle": 2027,
    "ordinal": 30,
@@ -26779,6 +27002,16 @@
    }
   },
   {
+   "festival": "tampere",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-03-10",
+    "to": "2027-03-14",
+    "approximate": false
+   }
+  },
+  {
    "festival": "sxsw",
    "cycle": 2027,
    "runs": {
@@ -26816,6 +27049,16 @@
     "precision": "day",
     "from": "2027-03-17",
     "to": "2027-03-21",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "bfi-flare",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-03-17",
+    "to": "2027-03-28",
     "approximate": false
    }
   },
@@ -27037,17 +27280,17 @@
    }
   },
   {
-   "festival": "riverrun",
+   "festival": "emaf",
    "cycle": 2027,
    "runs": {
     "precision": "day",
-    "from": "2027-04-16",
-    "to": "2027-04-24",
+    "from": "2027-04-21",
+    "to": "2027-04-25",
     "approximate": false
    }
   },
   {
-   "festival": "emaf",
+   "festival": "riverrun",
    "cycle": 2027,
    "runs": {
     "precision": "day",
@@ -27107,12 +27350,12 @@
    }
   },
   {
-   "festival": "cannes",
+   "festival": "flatpack",
    "cycle": 2027,
    "runs": {
-    "precision": "month",
-    "from": "2027-05-01",
-    "to": "2027-05-31",
+    "precision": "day",
+    "from": "2027-05-04",
+    "to": "2027-05-09",
     "approximate": false
    }
   },
@@ -27124,6 +27367,16 @@
     "precision": "day",
     "from": "2027-05-05",
     "to": "2027-05-08",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "cannes",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-11",
+    "to": "2027-05-22",
     "approximate": false
    }
   },
@@ -27144,6 +27397,16 @@
     "precision": "day",
     "from": "2027-05-13",
     "to": "2027-05-23",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "carmarthen-bay",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-17",
+    "to": "2027-05-20",
     "approximate": false
    }
   },
@@ -27213,6 +27476,16 @@
    "festival": "imaginenative-media-arts",
    "cycle": 2027,
    "ordinal": 27,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-01",
+    "to": "2027-06-06",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "kurzfilm-hamburg",
+   "cycle": 2027,
    "runs": {
     "precision": "day",
     "from": "2027-06-01",
@@ -27310,6 +27583,17 @@
     "precision": "day",
     "from": "2027-06-16",
     "to": "2027-06-25",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "fest-new-directors-new-films",
+   "cycle": 2027,
+   "ordinal": 23,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-19",
+    "to": "2027-06-27",
     "approximate": false
    }
   },
@@ -27521,6 +27805,16 @@
    }
   },
   {
+   "festival": "exit-6",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-18",
+    "to": "2027-09-18",
+    "approximate": false
+   }
+  },
+  {
    "festival": "nashville",
    "cycle": 2027,
    "ordinal": 58,
@@ -27548,6 +27842,26 @@
     "precision": "day",
     "from": "2027-09-30",
     "to": "2027-10-10",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "bolton",
+   "cycle": 2027,
+   "runs": {
+    "precision": "month",
+    "from": "2027-10-01",
+    "to": "2027-10-31",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "san-jose",
+   "cycle": 2027,
+   "runs": {
+    "precision": "month",
+    "from": "2027-10-01",
+    "to": "2027-10-31",
     "approximate": false
    }
   },
