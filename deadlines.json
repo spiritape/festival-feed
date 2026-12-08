@@ -4256,7 +4256,8 @@
    "id": "raindance",
    "name": "Raindance Film Festival",
    "entry": "open",
-   "page": "https://www.raindance.org",
+   "page": "https://raindance.org/festival/submissions/",
+   "submit": "https://raindance.org/festival/submissions/",
    "website": "https://www.raindance.org",
    "portal": "own",
    "country": "United Kingdom",
@@ -6515,6 +6516,17 @@
    "verified_on": "2026-12-02"
   },
   {
+   "festival": "raindance",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-16",
+    "to": "2027-06-25",
+    "approximate": false
+   },
+   "verified_on": "2026-12-08"
+  },
+  {
    "festival": "riff-reykjavik",
    "cycle": 2027,
    "runs": {
@@ -8254,6 +8266,49 @@
    },
    "fee_unknown": false,
    "note": "Feature Film Early Bird"
+  },
+  {
+   "festival": "raindance",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-07",
+    "to": "2026-12-07",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 59,
+    "currency": "GBP"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Narrative Feature, Documentary Feature, Music Documentary Feature, Queer (Feature)"
+  },
+  {
+   "festival": "raindance",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-07",
+    "to": "2026-12-07",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 38,
+    "currency": "GBP"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Narrative Short, Documentary Short, Animation Short"
   },
   {
    "festival": "riverrun",
@@ -10559,6 +10614,49 @@
    "note": "All competitions"
   },
   {
+   "festival": "raindance",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-18",
+    "to": "2027-01-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 75,
+    "currency": "GBP"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: Narrative Feature, Documentary Feature, Music Documentary Feature, Queer (Feature)"
+  },
+  {
+   "festival": "raindance",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-18",
+    "to": "2027-01-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 49,
+    "currency": "GBP"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: Narrative Short, Documentary Short, Animation Short"
+  },
+  {
    "festival": "milwaukee",
    "cycle": 2027,
    "tier": "late",
@@ -12603,6 +12701,49 @@
    },
    "fee_unknown": false,
    "note": "Short Film Regular"
+  },
+  {
+   "festival": "raindance",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-08",
+    "to": "2027-03-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 66,
+    "currency": "GBP"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: Narrative Short, Documentary Short, Animation Short"
+  },
+  {
+   "festival": "raindance",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-08",
+    "to": "2027-03-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 93,
+    "currency": "GBP"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: Narrative Feature, Documentary Feature, Music Documentary Feature, Queer (Feature)"
   },
   {
    "festival": "leeds",
@@ -25397,6 +25538,16 @@
    }
   },
   {
+   "festival": "raindance",
+   "cycle": 2026,
+   "runs": {
+    "precision": "day",
+    "from": "2026-06-17",
+    "to": "2026-06-26",
+    "approximate": false
+   }
+  },
+  {
    "festival": "dances-with-films",
    "cycle": 2026,
    "runs": {
@@ -27149,6 +27300,16 @@
     "precision": "day",
     "from": "2027-06-13",
     "to": "2027-06-19",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "raindance",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-16",
+    "to": "2027-06-25",
     "approximate": false
    }
   },
