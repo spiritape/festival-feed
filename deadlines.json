@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-08",
+ "generated_on": "2026-12-09",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -6140,7 +6140,7 @@
     "to": "2027-04-04",
     "approximate": false
    },
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-09"
   },
   {
    "festival": "galway-fleadh",
@@ -6218,7 +6218,7 @@
   {
    "festival": "iff-boston",
    "cycle": 2027,
-   "verified_on": "2026-11-27"
+   "verified_on": "2026-12-09"
   },
   {
    "festival": "imaginaria",
@@ -6283,6 +6283,11 @@
     "approximate": false
    },
    "verified_on": "2026-12-07"
+  },
+  {
+   "festival": "jeonju",
+   "cycle": 2027,
+   "verified_on": "2026-12-09"
   },
   {
    "festival": "jiiff-jose-ignacio",
@@ -6794,91 +6799,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "busan-10",
-   "cycle": 2027,
-   "ordinal": 44,
-   "tier": "early",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-08",
-    "to": "2026-11-08",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 11,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Early bird: International Competition and AI Competition"
-  },
-  {
-   "festival": "busan-10",
-   "cycle": 2027,
-   "ordinal": 44,
-   "tier": "early",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-08",
-    "to": "2026-11-08",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 9,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Early bird: Korean Competition"
-  },
-  {
-   "festival": "malaga",
-   "cycle": 2027,
-   "ordinal": 30,
-   "tier": "regular",
-   "categories": [
-    "feature",
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-08",
-    "to": "2026-11-08",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 40,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Tarifa Regular/Late: documentary features"
-  },
-  {
-   "festival": "malaga",
-   "cycle": 2027,
-   "ordinal": 30,
-   "tier": "regular",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-08",
-    "to": "2026-11-08",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 30,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Tarifa Regular/Late: fiction, animation and documentary shorts"
-  },
   {
    "festival": "jiiff-jose-ignacio",
    "cycle": 2027,
@@ -9422,6 +9342,20 @@
    "note": "Short Film Competition (under 20 minutes), late entries"
   },
   {
+   "festival": "iff-boston",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-31",
+    "to": "2026-12-31",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended Deadline"
+  },
+  {
    "festival": "melbourne",
    "cycle": 2027,
    "categories": [],
@@ -9844,6 +9778,36 @@
    "note": "Late Deadline"
   },
   {
+   "festival": "jeonju",
+   "cycle": 2027,
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-04",
+    "to": "2027-01-04",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Korean Short Competition"
+  },
+  {
+   "festival": "jeonju",
+   "cycle": 2027,
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-04",
+    "to": "2027-01-04",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regional call - shorts"
+  },
+  {
    "festival": "milwaukee",
    "cycle": 2027,
    "tier": "regular",
@@ -10200,6 +10164,47 @@
    },
    "fee_unknown": false,
    "note": "Final deadline: Korean Competition"
+  },
+  {
+   "festival": "jeonju",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-11",
+    "to": "2027-01-11",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Korean Competition"
+  },
+  {
+   "festival": "jeonju",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-11",
+    "to": "2027-01-11",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Non-competition"
+  },
+  {
+   "festival": "jeonju",
+   "cycle": 2027,
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-11",
+    "to": "2027-01-11",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regional call - features"
   },
   {
    "festival": "animator-animated",
