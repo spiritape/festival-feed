@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-09",
+ "generated_on": "2026-12-10",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -6129,7 +6129,7 @@
     "to": "2027-06-02",
     "approximate": false
    },
-   "verified_on": "2026-11-25"
+   "verified_on": "2026-12-10"
   },
   {
    "festival": "full-frame-documentary",
@@ -6208,7 +6208,7 @@
     "to": "2027-05-02",
     "approximate": false
    },
-   "verified_on": "2026-11-25"
+   "verified_on": "2026-12-10"
   },
   {
    "festival": "iff-art-film",
@@ -6507,11 +6507,6 @@
    "verified_on": "2026-12-07"
   },
   {
-   "festival": "omaha",
-   "cycle": 2027,
-   "verified_on": "2026-11-08"
-  },
-  {
    "festival": "open-city-docs",
    "cycle": 2026,
    "verified_on": "2026-11-19"
@@ -6546,7 +6541,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-11-25"
+   "verified_on": "2026-12-10"
   },
   {
    "festival": "portland",
@@ -6643,7 +6638,7 @@
     "to": "2027-02-13",
     "approximate": false
    },
-   "verified_on": "2026-12-03"
+   "verified_on": "2026-12-10"
   },
   {
    "festival": "santa-fe",
@@ -6799,52 +6794,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "jiiff-jose-ignacio",
-   "cycle": 2027,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-09",
-    "to": "2026-11-09",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Cierre de convocatoria (Competencia de Cortometrajes)"
-  },
-  {
-   "festival": "omaha",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-09",
-    "to": "2026-11-09",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Feature & Documentary Films – Late Deadline"
-  },
-  {
-   "festival": "omaha",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-09",
-    "to": "2026-11-09",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Short Films – Late Deadline"
-  },
   {
    "festival": "sffilm",
    "cycle": 2027,
@@ -20153,6 +20102,105 @@
    },
    "fee_unknown": true,
    "note": "Late"
+  },
+  {
+   "festival": "omaha",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-06",
+    "to": "2026-07-06",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Short Films – Early Deadline"
+  },
+  {
+   "festival": "omaha",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-06",
+    "to": "2026-07-06",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Feature & Documentary Films – Early Deadline"
+  },
+  {
+   "festival": "omaha",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-07",
+    "to": "2026-09-07",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Short Films – Regular Deadline"
+  },
+  {
+   "festival": "omaha",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-07",
+    "to": "2026-09-07",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Feature & Documentary Films – Regular Deadline"
+  },
+  {
+   "festival": "omaha",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-09",
+    "to": "2026-11-09",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Feature & Documentary Films – Late Deadline"
+  },
+  {
+   "festival": "omaha",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-09",
+    "to": "2026-11-09",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Short Films – Late Deadline"
   },
   {
    "festival": "oregon-independent",
