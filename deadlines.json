@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-10",
+ "generated_on": "2026-12-11",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5758,7 +5758,7 @@
     "to": "2027-05-08",
     "approximate": false
    },
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-11"
   },
   {
    "festival": "annecy-animation",
@@ -6102,7 +6102,7 @@
     "to": "2027-01-31",
     "approximate": false
    },
-   "verified_on": "2026-12-04"
+   "verified_on": "2026-12-11"
   },
   {
    "festival": "florida",
@@ -6746,7 +6746,7 @@
     "to": "2027-04-18",
     "approximate": false
    },
-   "verified_on": "2026-11-26"
+   "verified_on": "2026-12-11"
   },
   {
    "festival": "voyage-in-time-fest",
