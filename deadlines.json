@@ -4794,7 +4794,8 @@
    "id": "sic-venezia",
    "name": "Settimana Internazionale della Critica",
    "entry": "open",
-   "page": "https://www.sicvenezia.it",
+   "page": "https://sicvenezia.it/en/submit-film/",
+   "submit": "https://sicvenezia.it/en/submit-film/",
    "website": "https://www.sicvenezia.it",
    "portal": "own",
    "city": "Venice",
@@ -6259,7 +6260,7 @@
     "to": "2027-04-18",
     "approximate": false
    },
-   "verified_on": "2026-11-10"
+   "verified_on": "2026-12-14"
   },
   {
    "festival": "its-all-true",
@@ -22597,6 +22598,27 @@
    "note": "Extended Deadline"
   },
   {
+   "festival": "sic-venezia",
+   "cycle": 2026,
+   "ordinal": 41,
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-06-19",
+    "to": "2026-06-19",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Feature submissions deadline (debut features, world premieres)"
+  },
+  {
    "festival": "slamdance",
    "cycle": 2027,
    "tier": "early",
@@ -26091,6 +26113,7 @@
   {
    "festival": "sic-venezia",
    "cycle": 2026,
+   "ordinal": 41,
    "runs": {
     "precision": "day",
     "from": "2026-09-02",
@@ -27935,6 +27958,17 @@
     "precision": "day",
     "from": "2027-10-11",
     "to": "2027-10-17",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "mostra-sao-paulo",
+   "cycle": 2027,
+   "ordinal": 51,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-20",
+    "to": "2027-11-03",
     "approximate": false
    }
   },
