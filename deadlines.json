@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-11",
+ "generated_on": "2026-12-14",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5703,7 +5703,7 @@
     "to": "2027-03-21",
     "approximate": false
    },
-   "verified_on": "2026-11-28"
+   "verified_on": "2026-12-14"
   },
   {
    "festival": "american-black",
@@ -5746,7 +5746,7 @@
     "to": "2027-07-11",
     "approximate": false
    },
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-14"
   },
   {
    "festival": "animayo-summit-animation",
@@ -5782,17 +5782,6 @@
     "approximate": false
    },
    "verified_on": "2026-11-23"
-  },
-  {
-   "festival": "aspen",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-04-06",
-    "to": "2027-04-10",
-    "approximate": false
-   },
-   "verified_on": "2026-10-11"
   },
   {
    "festival": "atlanta",
@@ -6068,7 +6057,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-05"
+   "verified_on": "2026-12-14"
   },
   {
    "festival": "fid-marseille",
@@ -6247,7 +6236,7 @@
   {
    "festival": "indielisboa",
    "cycle": 2027,
-   "verified_on": "2026-11-28"
+   "verified_on": "2026-12-14"
   },
   {
    "festival": "indy-presented-by",
@@ -6388,7 +6377,7 @@
   {
    "festival": "mammoth-lakes",
    "cycle": 2027,
-   "verified_on": "2026-11-27"
+   "verified_on": "2026-12-14"
   },
   {
    "festival": "manchester-animation",
@@ -6794,72 +6783,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "sffilm",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-11",
-    "to": "2026-11-11",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "REGULAR - Last Deadline Shorts: the final date a short can enter"
-  },
-  {
-   "festival": "sffilm",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "animation",
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-11",
-    "to": "2026-11-11",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 85,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "REGULAR - All: features"
-  },
-  {
-   "festival": "aspen",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-13",
-    "to": "2026-11-13",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 95,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Animation, Documentary, Student"
-  },
   {
    "festival": "atlanta",
    "cycle": 2027,
@@ -14640,6 +14563,72 @@
    },
    "fee_unknown": false,
    "note": "Extended Deadline: Experimental (Short), Experimental Narrative (Short), Experimental Documentary (Short), Experimental Animation (Short)"
+  },
+  {
+   "festival": "aspen",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-31",
+    "to": "2026-07-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Earlybird Deadline: Animation, Documentary, Student"
+  },
+  {
+   "festival": "aspen",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "documentary",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-25",
+    "to": "2026-09-25",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 80,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: Animation, Documentary, Student"
+  },
+  {
+   "festival": "aspen",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-13",
+    "to": "2026-11-13",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 95,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: Animation, Documentary, Student"
   },
   {
    "festival": "austin",
