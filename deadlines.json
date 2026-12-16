@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-15",
+ "generated_on": "2026-12-16",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -6002,7 +6002,7 @@
   {
    "festival": "durban",
    "cycle": 2027,
-   "verified_on": "2026-11-18"
+   "verified_on": "2026-12-16"
   },
   {
    "festival": "emaf",
@@ -6109,17 +6109,6 @@
     "approximate": false
    },
    "verified_on": "2026-12-10"
-  },
-  {
-   "festival": "full-frame-documentary",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-04-01",
-    "to": "2027-04-04",
-    "approximate": false
-   },
-   "verified_on": "2026-12-09"
   },
   {
    "festival": "galway-fleadh",
@@ -6676,7 +6665,7 @@
   {
    "festival": "stuttgart-animated",
    "cycle": 2027,
-   "verified_on": "2026-11-08"
+   "verified_on": "2026-12-16"
   },
   {
    "festival": "sydney",
@@ -6736,7 +6725,7 @@
     "to": "2027-02-24",
     "approximate": false
    },
-   "verified_on": "2026-11-19"
+   "verified_on": "2026-12-16"
   },
   {
    "festival": "voyage-in-time-fest-tokyo",
@@ -6773,191 +6762,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "cleveland",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 100,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Final Deadline: Narrative Feature, Documentary Feature"
-  },
-  {
-   "festival": "cleveland",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 80,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Final Deadline: Narrative Short, Documentary Short, Animated Short"
-  },
-  {
-   "festival": "full-frame-documentary",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "feature",
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false,
-    "time": "23:00:00",
-    "tz": "ET"
-   },
-   "fee": {
-    "amount": 90,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Features Deadline (the Final Deadline)"
-  },
-  {
-   "festival": "full-frame-documentary",
-   "cycle": 2027,
-   "categories": [
-    "short",
-    "documentary",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false,
-    "time": "23:00:00",
-    "tz": "ET"
-   },
-   "fee": {
-    "amount": 30,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Student Shorts Deadline (one rate, Aug 1 – Nov 15; current undergraduate or graduate students)"
-  },
-  {
-   "festival": "full-frame-documentary",
-   "cycle": 2027,
-   "categories": [
-    "feature",
-    "documentary",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false,
-    "time": "23:00:00",
-    "tz": "ET"
-   },
-   "fee": {
-    "amount": 50,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Student Features Deadline (one rate, Aug 1 – Nov 15; current undergraduate or graduate students)"
-  },
-  {
-   "festival": "full-frame-documentary",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "short",
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false,
-    "time": "23:00:00",
-    "tz": "ET"
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Shorts Deadline (the Final Deadline)"
-  },
-  {
-   "festival": "goshort-nijmegen",
-   "cycle": 2027,
-   "ordinal": 19,
-   "tier": "regular",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 15,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Reguliere deadline"
-  },
-  {
-   "festival": "new-york-childrens",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late Deadline"
-  },
-  {
-   "festival": "stuttgart-animated",
-   "cycle": 2027,
-   "categories": [
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-15",
-    "to": "2026-11-15",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Kurzfilm-Wettbewerbe (International, Student, Tricks for Kids, Trickstar Nature Award)"
-  },
   {
    "festival": "chicago-underground",
    "cycle": 2027,
@@ -18142,6 +17946,190 @@
    },
    "fee_unknown": true,
    "note": "Light In Motion: Extended deadline"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-31",
+    "to": "2026-08-31",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Shorts Deadline"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-31",
+    "to": "2026-08-31",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Features Deadline"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-30",
+    "to": "2026-09-30",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular Shorts Deadline"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-30",
+    "to": "2026-09-30",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 80,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular Features Deadline"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-15",
+    "to": "2026-11-15",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 90,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late Features Deadline (the Final Deadline)"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "categories": [
+    "short",
+    "documentary",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-15",
+    "to": "2026-11-15",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 30,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Student Shorts Deadline (one rate, Aug 1 – Nov 15; current undergraduate or graduate students)"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "categories": [
+    "feature",
+    "documentary",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-15",
+    "to": "2026-11-15",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 50,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Student Features Deadline (one rate, Aug 1 – Nov 15; current undergraduate or graduate students)"
+  },
+  {
+   "festival": "full-frame-documentary",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-15",
+    "to": "2026-11-15",
+    "approximate": false,
+    "time": "23:00:00",
+    "tz": "ET"
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late Shorts Deadline (the Final Deadline)"
   },
   {
    "festival": "german-award",
