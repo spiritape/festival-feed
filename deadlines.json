@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-16",
+ "generated_on": "2026-12-17",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5724,7 +5724,7 @@
   {
    "festival": "anifilm-animated",
    "cycle": 2027,
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-17"
   },
   {
    "festival": "animation-dingle",
@@ -5866,7 +5866,7 @@
     "to": "2027-08-29",
     "approximate": false
    },
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-17"
   },
   {
    "festival": "brooklyn",
@@ -5958,7 +5958,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-17"
   },
   {
    "festival": "deadcenter",
@@ -6339,7 +6339,7 @@
   {
    "festival": "lower-east-side",
    "cycle": 2027,
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-17"
   },
   {
    "festival": "malaga",
@@ -6371,7 +6371,7 @@
   {
    "festival": "maryland",
    "cycle": 2027,
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-17"
   },
   {
    "festival": "media-city",
@@ -6606,7 +6606,7 @@
     "to": "2027-02-13",
     "approximate": false
    },
-   "verified_on": "2026-12-10"
+   "verified_on": "2026-12-17"
   },
   {
    "festival": "santa-fe",
@@ -6660,7 +6660,7 @@
   {
    "festival": "st-kilda",
    "cycle": 2027,
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-17"
   },
   {
    "festival": "stuttgart-animated",
@@ -6762,51 +6762,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "chicago-underground",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "experimental",
-    "feature",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-16",
-    "to": "2026-11-16",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 45,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Feature, Documentary Feature, Experimental Feature, Animation Feature, Music Film / Visual Album (Feature)"
-  },
-  {
-   "festival": "chicago-underground",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "experimental",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-16",
-    "to": "2026-11-16",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Short, Documentary Short, Experimental Short, Animated Short"
-  },
   {
    "festival": "indielisboa",
    "cycle": 2027,
