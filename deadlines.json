@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-21",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5719,7 +5719,7 @@
   {
    "festival": "angeles-latino",
    "cycle": 2027,
-   "verified_on": "2026-12-03"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "anifilm-animated",
@@ -6210,7 +6210,7 @@
     "to": "2027-06-06",
     "approximate": false
    },
-   "verified_on": "2026-12-04"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "indielisboa",
@@ -6408,7 +6408,7 @@
   {
    "festival": "mountainfilm",
    "cycle": 2027,
-   "verified_on": "2026-12-03"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "mpumalanga",
@@ -6467,7 +6467,7 @@
   {
    "festival": "oberhausen",
    "cycle": 2027,
-   "verified_on": "2026-10-31"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "off-odense",
@@ -6487,7 +6487,7 @@
   {
    "festival": "overlook",
    "cycle": 2027,
-   "verified_on": "2026-12-05"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "palm-springs-shortfest",
@@ -6510,17 +6510,6 @@
     "approximate": false
    },
    "verified_on": "2026-12-10"
-  },
-  {
-   "festival": "portland",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-10-06",
-    "to": "2027-10-10",
-    "approximate": false
-   },
-   "verified_on": "2026-10-07"
   },
   {
    "festival": "premi-david-donatello",
@@ -6633,7 +6622,7 @@
     "to": "2027-05-23",
     "approximate": false
    },
-   "verified_on": "2026-12-03"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "sffilm",
@@ -6703,7 +6692,7 @@
   {
    "festival": "vienna",
    "cycle": 2027,
-   "verified_on": "2026-12-06"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "visions-reel",
@@ -6762,189 +6751,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "indielisboa",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-18",
-    "to": "2026-11-18",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular Deadline"
-  },
-  {
-   "festival": "portland",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-18",
-    "to": "2026-11-18",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 75,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Final Deadline: Narrative Short, Documentary Short"
-  },
-  {
-   "festival": "portland",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "documentary",
-    "feature",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-18",
-    "to": "2026-11-18",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 80,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Final Deadline: Narrative Feature, Documentary Feature, Micro Shorts (1-5m)"
-  },
-  {
-   "festival": "portland",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "animation",
-    "feature",
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-18",
-    "to": "2026-11-18",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 85,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Final Deadline: Animated Feature, Animated Short, Student"
-  },
-  {
-   "festival": "tribeca",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-18",
-    "to": "2026-11-18",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Features Official Deadline"
-  },
-  {
-   "festival": "berlin-independent",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-19",
-    "to": "2026-11-19",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late"
-  },
-  {
-   "festival": "documentary-sheffield",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-20",
-    "to": "2026-11-20",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Early Deadline"
-  },
-  {
-   "festival": "florida",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "animation",
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-20",
-    "to": "2026-11-20",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 90,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Narrative Features, Documentary Features, International Features, Animation Features"
-  },
-  {
-   "festival": "florida",
-   "cycle": 2027,
-   "tier": "late",
-   "categories": [
-    "animation",
-    "documentary",
-    "experimental",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-20",
-    "to": "2026-11-20",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Narrative Shorts, Documentary Shorts, International Shorts, Animation Shorts, Experimental Shorts"
-  },
-  {
-   "festival": "la-shorts-internatio",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-20",
-    "to": "2026-11-20",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular Deadline"
-  },
   {
    "festival": "berlin-gate",
    "cycle": 2027,
@@ -22240,6 +22046,510 @@
    },
    "fee_unknown": false,
    "note": "Final deadline, competitive and non-competitive feature film programmes (USD 120)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-30",
+    "to": "2026-07-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 30,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Starting Deadline: Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-30",
+    "to": "2026-07-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 35,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Starting Deadline: Narrative Short, Documentary Short, Animated Short"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-30",
+    "to": "2026-07-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Starting Deadline: Narrative Feature, Documentary Feature, Animated Feature, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-08",
+    "to": "2026-08-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 35,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-08",
+    "to": "2026-08-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Narrative Short, Documentary Short, Animated Short"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-08",
+    "to": "2026-08-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Deadline: Narrative Feature, Documentary Feature, Animated Feature, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-26",
+    "to": "2026-08-26",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Discount Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-26",
+    "to": "2026-08-26",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 50,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Discount Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-09",
+    "to": "2026-09-09",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 50,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Discount Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-09",
+    "to": "2026-09-09",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Discount Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-16",
+    "to": "2026-09-16",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Bird Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-16",
+    "to": "2026-09-16",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Bird Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-30",
+    "to": "2026-09-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Advance Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-30",
+    "to": "2026-09-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Advance Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-07",
+    "to": "2026-10-07",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-07",
+    "to": "2026-10-07",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-21",
+    "to": "2026-10-21",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-21",
+    "to": "2026-10-21",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 75,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-04",
+    "to": "2026-11-04",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 75,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Extended Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-04",
+    "to": "2026-11-04",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 80,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Extended Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-18",
+    "to": "2026-11-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 75,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Final Deadline: Narrative Short, Documentary Short"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "documentary",
+    "feature",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-18",
+    "to": "2026-11-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 80,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Final Deadline: Narrative Feature, Documentary Feature, Micro Shorts (1-5m)"
+  },
+  {
+   "festival": "portland",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "animation",
+    "feature",
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-18",
+    "to": "2026-11-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 85,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Final Deadline: Animated Feature, Animated Short, Student"
   },
   {
    "festival": "pov",
