@@ -5693,7 +5693,13 @@
   {
    "festival": "aesthetica",
    "cycle": 2027,
-   "verified_on": "2026-11-14"
+   "runs": {
+    "precision": "day",
+    "from": "2027-11-03",
+    "to": "2027-11-07",
+    "approximate": false
+   },
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "amdocs-american-documentary",
@@ -5709,11 +5715,23 @@
   {
    "festival": "american-black",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-20",
+    "to": "2027-05-23",
+    "approximate": false
+   },
    "verified_on": "2026-10-30"
   },
   {
    "festival": "anca-animation",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-29",
+    "to": "2027-07-04",
+    "approximate": false
+   },
    "verified_on": "2026-12-08"
   },
   {
@@ -5724,6 +5742,12 @@
   {
    "festival": "anifilm-animated",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-04",
+    "to": "2027-05-09",
+    "approximate": false
+   },
    "verified_on": "2026-12-17"
   },
   {
@@ -5822,17 +5846,17 @@
    "festival": "berlin-gate",
    "cycle": 2027,
    "ordinal": 1,
-   "runs": {
-    "precision": "day",
-    "from": "2027-01-24",
-    "to": "2027-01-24",
-    "approximate": false
-   },
    "verified_on": "2026-12-08"
   },
   {
    "festival": "berlin-independent",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-02-22",
+    "to": "2027-02-24",
+    "approximate": false
+   },
    "verified_on": "2026-12-07"
   },
   {
@@ -5850,9 +5874,9 @@
    "festival": "bolton",
    "cycle": 2027,
    "runs": {
-    "precision": "month",
-    "from": "2027-10-01",
-    "to": "2027-10-31",
+    "precision": "day",
+    "from": "2027-09-29",
+    "to": "2027-10-03",
     "approximate": false
    },
    "verified_on": "2026-12-08"
@@ -5882,6 +5906,12 @@
   {
    "festival": "brussels",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-22",
+    "to": "2027-05-02",
+    "approximate": false
+   },
    "verified_on": "2026-12-15"
   },
   {
@@ -5893,6 +5923,12 @@
   {
    "festival": "calgary-underground",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-15",
+    "to": "2027-04-25",
+    "approximate": false
+   },
    "verified_on": "2026-11-12"
   },
   {
@@ -5945,8 +5981,8 @@
    "cycle": 2027,
    "runs": {
     "precision": "day",
-    "from": "2027-04-01",
-    "to": "2027-04-30",
+    "from": "2027-04-13",
+    "to": "2027-04-18",
     "approximate": false
    },
    "verified_on": "2026-12-08"
@@ -5959,6 +5995,12 @@
   {
    "festival": "curtas-vila-doconde",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-09",
+    "to": "2027-07-18",
+    "approximate": false
+   },
    "verified_on": "2026-10-30"
   },
   {
@@ -6009,11 +6051,23 @@
   {
    "festival": "documentary-sheffield",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-09",
+    "to": "2027-06-14",
+    "approximate": false
+   },
    "verified_on": "2026-11-20"
   },
   {
    "festival": "durban",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-15",
+    "to": "2027-07-25",
+    "approximate": false
+   },
    "verified_on": "2026-12-16"
   },
   {
@@ -6136,6 +6190,12 @@
   {
    "festival": "golden-apricot",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-11",
+    "to": "2027-07-18",
+    "approximate": false
+   },
    "verified_on": "2026-10-20"
   },
   {
@@ -6154,6 +6214,12 @@
    "festival": "heartland",
    "cycle": 2027,
    "ordinal": 36,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-07",
+    "to": "2027-10-17",
+    "approximate": false
+   },
    "verified_on": "2026-11-19"
   },
   {
@@ -6193,11 +6259,23 @@
   {
    "festival": "iff-art-film",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-18",
+    "to": "2027-06-25",
+    "approximate": false
+   },
    "verified_on": "2026-11-28"
   },
   {
    "festival": "iff-boston",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-28",
+    "to": "2027-05-05",
+    "approximate": false
+   },
    "verified_on": "2026-12-09"
   },
   {
@@ -6267,14 +6345,20 @@
   {
    "festival": "jeonju",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-28",
+    "to": "2027-05-07",
+    "approximate": false
+   },
    "verified_on": "2026-12-09"
   },
   {
    "festival": "jiiff-jose-ignacio",
    "cycle": 2027,
    "runs": {
-    "precision": "month",
-    "from": "2027-01-01",
+    "precision": "day",
+    "from": "2027-01-23",
     "to": "2027-01-31",
     "approximate": false
    },
@@ -6330,7 +6414,7 @@
     "to": "2027-11-14",
     "approximate": false
    },
-   "verified_on": "2026-12-07"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "locarno",
@@ -6342,8 +6426,8 @@
    "cycle": 2027,
    "runs": {
     "precision": "day",
-    "from": "2027-04-09",
-    "to": "2027-04-18",
+    "from": "2027-04-23",
+    "to": "2027-05-02",
     "approximate": false
    },
    "verified_on": "2026-10-20"
@@ -6368,11 +6452,23 @@
   {
    "festival": "mammoth-lakes",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-26",
+    "to": "2027-05-30",
+    "approximate": false
+   },
    "verified_on": "2026-12-14"
   },
   {
    "festival": "manchester-animation",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-11-14",
+    "to": "2027-11-18",
+    "approximate": false
+   },
    "verified_on": "2026-11-07"
   },
   {
@@ -6399,6 +6495,12 @@
   {
    "festival": "melbourne",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-08-05",
+    "to": "2027-08-22",
+    "approximate": false
+   },
    "verified_on": "2026-12-08"
   },
   {
@@ -6420,6 +6522,12 @@
   {
    "festival": "mountainfilm",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-27",
+    "to": "2027-05-31",
+    "approximate": false
+   },
    "verified_on": "2026-12-21"
   },
   {
@@ -6436,6 +6544,12 @@
   {
    "festival": "new-media",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-02",
+    "to": "2027-06-03",
+    "approximate": false
+   },
    "verified_on": "2026-11-22"
   },
   {
@@ -6479,6 +6593,12 @@
   {
    "festival": "oberhausen",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-27",
+    "to": "2027-05-02",
+    "approximate": false
+   },
    "verified_on": "2026-12-21"
   },
   {
@@ -6499,6 +6619,12 @@
   {
    "festival": "overlook",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-15",
+    "to": "2027-04-18",
+    "approximate": false
+   },
    "verified_on": "2026-12-21"
   },
   {
@@ -6573,12 +6699,23 @@
    "verified_on": "2026-12-08"
   },
   {
+   "festival": "rooftop-films",
+   "cycle": 2027,
+   "runs": {
+    "precision": "season",
+    "from": "2027-06-01",
+    "to": "2027-08-31",
+    "approximate": false
+   },
+   "verified_on": "2026-12-21"
+  },
+  {
    "festival": "run-shoot-filmworks",
    "cycle": 2027,
    "runs": {
     "precision": "day",
-    "from": "2027-08-07",
-    "to": "2027-08-15",
+    "from": "2027-07-30",
+    "to": "2027-08-07",
     "approximate": false
    },
    "verified_on": "2026-09-20"
@@ -6586,12 +6723,35 @@
   {
    "festival": "salute-your-shorts",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-08-27",
+    "to": "2027-08-29",
+    "approximate": false
+   },
    "verified_on": "2026-11-14"
   },
   {
    "festival": "san-francisco-jewish",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-15",
+    "to": "2027-08-01",
+    "approximate": false
+   },
    "verified_on": "2026-11-01"
+  },
+  {
+   "festival": "san-jose",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-21",
+    "to": "2027-10-24",
+    "approximate": false
+   },
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "san-luis-obispo",
@@ -6612,7 +6772,13 @@
   {
    "festival": "santa-fe",
    "cycle": 2027,
-   "verified_on": "2026-11-01"
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-13",
+    "to": "2027-10-18",
+    "approximate": false
+   },
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "sarasota",
@@ -6673,11 +6839,23 @@
   {
    "festival": "st-kilda",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-03",
+    "to": "2027-06-13",
+    "approximate": false
+   },
    "verified_on": "2026-12-17"
   },
   {
    "festival": "stuttgart-animated",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-27",
+    "to": "2027-05-02",
+    "approximate": false
+   },
    "verified_on": "2026-12-16"
   },
   {
@@ -6699,23 +6877,34 @@
   {
    "festival": "tirana",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-22",
+    "to": "2027-09-28",
+    "approximate": false
+   },
    "verified_on": "2026-11-11"
   },
   {
    "festival": "tribeca",
    "cycle": 2027,
    "runs": {
-    "precision": "month",
-    "from": "2027-06-01",
-    "to": "2027-06-30",
-    "approximate": true,
-    "label": "~June 2027"
+    "precision": "day",
+    "from": "2027-06-03",
+    "to": "2027-06-12",
+    "approximate": false
    },
    "verified_on": "2026-12-02"
   },
   {
    "festival": "vienna",
    "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-25",
+    "to": "2027-05-30",
+    "approximate": false
+   },
    "verified_on": "2026-12-21"
   },
   {
@@ -6757,7 +6946,7 @@
    "runs": {
     "precision": "day",
     "from": "2027-09-16",
-    "to": "2027-09-17",
+    "to": "2027-09-18",
     "approximate": false
    },
    "verified_on": "2026-11-20"
@@ -8357,6 +8546,46 @@
    },
    "fee_unknown": true,
    "note": "Regular. FilmFreeway fees range USD 10-20 by category and tier"
+  },
+  {
+   "festival": "rooftop-films",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-15",
+    "to": "2026-12-15",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 25,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular: shorts"
+  },
+  {
+   "festival": "rooftop-films",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-15",
+    "to": "2026-12-15",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 30,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular: features"
   },
   {
    "festival": "visions-reel",
@@ -9976,21 +10205,6 @@
    "note": "Regular Deadline"
   },
   {
-   "festival": "leeds",
-   "cycle": 2027,
-   "ordinal": 41,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2027-01-15",
-    "to": "2027-01-15",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Super Earlybird Deadline"
-  },
-  {
    "festival": "lower-east-side",
    "cycle": 2027,
    "tier": "late",
@@ -10223,6 +10437,46 @@
    "note": "Late Deadline: Short Films"
   },
   {
+   "festival": "rooftop-films",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-19",
+    "to": "2027-01-19",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late: features"
+  },
+  {
+   "festival": "rooftop-films",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-19",
+    "to": "2027-01-19",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 35,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late: shorts"
+  },
+  {
    "festival": "bendfilm",
    "cycle": 2027,
    "tier": "early",
@@ -10365,6 +10619,21 @@
    },
    "fee_unknown": false,
    "note": "Early Bird Deadline: Short Live Action, Animation, Documentary, Student, Bollywood Shorts"
+  },
+  {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-29",
+    "to": "2027-01-29",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Super Earlybird Deadline"
   },
   {
    "festival": "overlook",
@@ -11252,6 +11521,46 @@
    "note": "Late Deadline"
   },
   {
+   "festival": "rooftop-films",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-09",
+    "to": "2027-02-09",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Extended Late: shorts"
+  },
+  {
+   "festival": "rooftop-films",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-09",
+    "to": "2027-02-09",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Extended Late: features"
+  },
+  {
    "festival": "brooklyn",
    "cycle": 2027,
    "tier": "late",
@@ -11436,6 +11745,26 @@
    },
    "fee_unknown": false,
    "note": "Final Deadline: Animated Short (under 50 min)"
+  },
+  {
+   "festival": "san-jose",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-12",
+    "to": "2027-02-12",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Earlybird"
   },
   {
    "festival": "deadcenter",
@@ -12274,6 +12603,20 @@
    "note": "Final Deadline"
   },
   {
+   "festival": "santa-fe",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-04",
+    "to": "2027-03-04",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Earlybird Deadline"
+  },
+  {
    "festival": "quinzaine",
    "cycle": 2027,
    "categories": [
@@ -12472,21 +12815,6 @@
    },
    "fee_unknown": false,
    "note": "Late Deadline: Narrative Feature, Documentary Feature, Music Documentary Feature, Queer (Feature)"
-  },
-  {
-   "festival": "leeds",
-   "cycle": 2027,
-   "ordinal": 41,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2027-03-12",
-    "to": "2027-03-12",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Earlybird Deadline"
   },
   {
    "festival": "quinzaine",
@@ -12930,6 +13258,21 @@
    "note": "Submissions close"
   },
   {
+   "festival": "leeds",
+   "cycle": 2027,
+   "ordinal": 41,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-29",
+    "to": "2027-03-29",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Earlybird Deadline"
+  },
+  {
    "festival": "riff-reykjavik",
    "cycle": 2027,
    "tier": "early",
@@ -13330,6 +13673,26 @@
    "note": "Final deadline"
   },
   {
+   "festival": "san-jose",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-04-30",
+    "to": "2027-04-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular"
+  },
+  {
    "festival": "sidewalk",
    "cycle": 2027,
    "tier": "extended",
@@ -13665,6 +14028,26 @@
    "note": "Extended Deadline: Short Live Action, Animation, Documentary, Student, Bollywood Shorts"
   },
   {
+   "festival": "san-jose",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-06-01",
+    "to": "2027-06-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late"
+  },
+  {
    "festival": "santa-fe",
    "cycle": 2027,
    "tier": "late",
@@ -13685,8 +14068,8 @@
    "categories": [],
    "closes": {
     "precision": "day",
-    "from": "2027-06-07",
-    "to": "2027-06-07",
+    "from": "2027-06-06",
+    "to": "2027-06-06",
     "approximate": false
    },
    "fee_unknown": true,
@@ -13737,6 +14120,26 @@
    "note": "Feature submissions close"
   },
   {
+   "festival": "san-jose",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-06-21",
+    "to": "2027-06-21",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 65,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Extended"
+  },
+  {
    "festival": "leeds",
    "cycle": 2027,
    "ordinal": 41,
@@ -13744,8 +14147,8 @@
    "categories": [],
    "closes": {
     "precision": "day",
-    "from": "2027-06-24",
-    "to": "2027-06-24",
+    "from": "2027-06-25",
+    "to": "2027-06-25",
     "approximate": false
    },
    "fee_unknown": true,
@@ -22913,62 +23316,6 @@
    "note": "Extended"
   },
   {
-   "festival": "san-jose",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-01",
-    "to": "2026-03-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Earlybird Deadline"
-  },
-  {
-   "festival": "san-jose",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-01",
-    "to": "2026-06-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular Deadline"
-  },
-  {
-   "festival": "san-jose",
-   "cycle": 2026,
-   "tier": "extended",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-07-20",
-    "to": "2026-07-20",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Extended Deadline"
-  },
-  {
-   "festival": "san-jose",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-07-28",
-    "to": "2026-07-28",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late Deadline"
-  },
-  {
    "festival": "san-sebastian",
    "cycle": 2026,
    "tier": "regular",
@@ -27609,16 +27956,6 @@
    }
   },
   {
-   "festival": "jiiff-jose-ignacio",
-   "cycle": 2027,
-   "runs": {
-    "precision": "month",
-    "from": "2027-01-01",
-    "to": "2027-01-31",
-    "approximate": false
-   }
-  },
-  {
    "festival": "pov",
    "cycle": 2027,
    "runs": {
@@ -27661,13 +27998,12 @@
    }
   },
   {
-   "festival": "berlin-gate",
+   "festival": "jiiff-jose-ignacio",
    "cycle": 2027,
-   "ordinal": 1,
    "runs": {
     "precision": "day",
-    "from": "2027-01-24",
-    "to": "2027-01-24",
+    "from": "2027-01-23",
+    "to": "2027-01-31",
     "approximate": false
    }
   },
@@ -27771,6 +28107,16 @@
     "precision": "day",
     "from": "2027-02-19",
     "to": "2027-02-28",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "berlin-independent",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-02-22",
+    "to": "2027-02-24",
     "approximate": false
    }
   },
@@ -27942,16 +28288,6 @@
    }
   },
   {
-   "festival": "cleveland",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-04-01",
-    "to": "2027-04-30",
-    "approximate": false
-   }
-  },
-  {
    "festival": "da-barcelona",
    "cycle": 2027,
    "runs": {
@@ -28077,16 +28413,6 @@
    }
   },
   {
-   "festival": "london-independent",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-04-09",
-    "to": "2027-04-18",
-    "approximate": false
-   }
-  },
-  {
    "festival": "sarasota",
    "cycle": 2027,
    "runs": {
@@ -28107,9 +28433,39 @@
    }
   },
   {
+   "festival": "cleveland",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-13",
+    "to": "2027-04-18",
+    "approximate": false
+   }
+  },
+  {
    "festival": "ashland-independent",
    "cycle": 2027,
    "ordinal": 26,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-15",
+    "to": "2027-04-18",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "calgary-underground",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-15",
+    "to": "2027-04-25",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "overlook",
+   "cycle": 2027,
    "runs": {
     "precision": "day",
     "from": "2027-04-15",
@@ -28158,6 +28514,16 @@
    }
   },
   {
+   "festival": "brussels",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-22",
+    "to": "2027-05-02",
+    "approximate": false
+   }
+  },
+  {
    "festival": "sffilm",
    "cycle": 2027,
    "runs": {
@@ -28174,6 +28540,56 @@
     "precision": "day",
     "from": "2027-04-23",
     "to": "2027-05-02",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "london-independent",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-23",
+    "to": "2027-05-02",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "oberhausen",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-27",
+    "to": "2027-05-02",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "stuttgart-animated",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-27",
+    "to": "2027-05-02",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "iff-boston",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-28",
+    "to": "2027-05-05",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "jeonju",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-04-28",
+    "to": "2027-05-07",
     "approximate": false
    }
   },
@@ -28205,6 +28621,16 @@
     "precision": "day",
     "from": "2027-05-03",
     "to": "2027-05-30",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "anifilm-animated",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-04",
+    "to": "2027-05-09",
     "approximate": false
    }
   },
@@ -28270,6 +28696,16 @@
    }
   },
   {
+   "festival": "american-black",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-20",
+    "to": "2027-05-23",
+    "approximate": false
+   }
+  },
+  {
    "festival": "brooklyn",
    "cycle": 2027,
    "runs": {
@@ -28280,12 +28716,32 @@
    }
   },
   {
+   "festival": "vienna",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-25",
+    "to": "2027-05-30",
+    "approximate": false
+   }
+  },
+  {
    "festival": "doc-edge",
    "cycle": 2027,
    "runs": {
     "precision": "day",
     "from": "2027-05-26",
     "to": "2027-07-04",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "mammoth-lakes",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-26",
+    "to": "2027-05-30",
     "approximate": false
    }
   },
@@ -28307,6 +28763,16 @@
     "precision": "day",
     "from": "2027-05-27",
     "to": "2027-06-02",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "mountainfilm",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-27",
+    "to": "2027-05-31",
     "approximate": false
    }
   },
@@ -28353,17 +28819,6 @@
    }
   },
   {
-   "festival": "ouray",
-   "cycle": 2027,
-   "runs": {
-    "precision": "month",
-    "from": "2027-06-01",
-    "to": "2027-06-30",
-    "approximate": true,
-    "label": "June 2027 (TBD)"
-   }
-  },
-  {
    "festival": "rooftop-films",
    "cycle": 2027,
    "runs": {
@@ -28385,14 +28840,33 @@
    }
   },
   {
+   "festival": "new-media",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-02",
+    "to": "2027-06-03",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "st-kilda",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-03",
+    "to": "2027-06-13",
+    "approximate": false
+   }
+  },
+  {
    "festival": "tribeca",
    "cycle": 2027,
    "runs": {
-    "precision": "month",
-    "from": "2027-06-01",
-    "to": "2027-06-30",
-    "approximate": true,
-    "label": "~June 2027"
+    "precision": "day",
+    "from": "2027-06-03",
+    "to": "2027-06-12",
+    "approximate": false
    }
   },
   {
@@ -28427,6 +28901,16 @@
    }
   },
   {
+   "festival": "documentary-sheffield",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-09",
+    "to": "2027-06-14",
+    "approximate": false
+   }
+  },
+  {
    "festival": "norwegian",
    "cycle": 2027,
    "runs": {
@@ -28452,6 +28936,26 @@
    "runs": {
     "precision": "day",
     "from": "2027-06-16",
+    "to": "2027-06-25",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "ouray",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-17",
+    "to": "2027-06-20",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "iff-art-film",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-18",
     "to": "2027-06-25",
     "approximate": false
    }
@@ -28483,6 +28987,16 @@
    "runs": {
     "precision": "day",
     "from": "2027-06-25",
+    "to": "2027-07-04",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "anca-animation",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-06-29",
     "to": "2027-07-04",
     "approximate": false
    }
@@ -28530,12 +29044,62 @@
    }
   },
   {
+   "festival": "curtas-vila-doconde",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-09",
+    "to": "2027-07-18",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "golden-apricot",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-11",
+    "to": "2027-07-18",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "durban",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-15",
+    "to": "2027-07-25",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "san-francisco-jewish",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-15",
+    "to": "2027-08-01",
+    "approximate": false
+   }
+  },
+  {
    "festival": "indy-presented-by",
    "cycle": 2027,
    "runs": {
     "precision": "day",
     "from": "2027-07-20",
     "to": "2027-07-25",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "run-shoot-filmworks",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-07-30",
+    "to": "2027-08-07",
     "approximate": false
    }
   },
@@ -28551,18 +29115,6 @@
    }
   },
   {
-   "festival": "venice",
-   "cycle": 2027,
-   "ordinal": 84,
-   "runs": {
-    "precision": "month",
-    "from": "2027-08-01",
-    "to": "2027-09-30",
-    "approximate": true,
-    "label": "~Aug-Sept 2027"
-   }
-  },
-  {
    "festival": "mpumalanga",
    "cycle": 2027,
    "runs": {
@@ -28573,12 +29125,12 @@
    }
   },
   {
-   "festival": "run-shoot-filmworks",
+   "festival": "melbourne",
    "cycle": 2027,
    "runs": {
     "precision": "day",
-    "from": "2027-08-07",
-    "to": "2027-08-15",
+    "from": "2027-08-05",
+    "to": "2027-08-22",
     "approximate": false
    }
   },
@@ -28620,6 +29172,27 @@
     "precision": "day",
     "from": "2027-08-23",
     "to": "2027-08-29",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "salute-your-shorts",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-08-27",
+    "to": "2027-08-29",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "venice",
+   "cycle": 2027,
+   "ordinal": 84,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-01",
+    "to": "2027-09-11",
     "approximate": false
    }
   },
@@ -28670,7 +29243,7 @@
    "runs": {
     "precision": "day",
     "from": "2027-09-16",
-    "to": "2027-09-17",
+    "to": "2027-09-18",
     "approximate": false
    }
   },
@@ -28685,6 +29258,16 @@
    }
   },
   {
+   "festival": "tirana",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-22",
+    "to": "2027-09-28",
+    "approximate": false
+   }
+  },
+  {
    "festival": "nashville",
    "cycle": 2027,
    "ordinal": 58,
@@ -28692,6 +29275,16 @@
     "precision": "day",
     "from": "2027-09-23",
     "to": "2027-09-29",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "bolton",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-09-29",
+    "to": "2027-10-03",
     "approximate": false
    }
   },
@@ -28716,26 +29309,6 @@
    }
   },
   {
-   "festival": "bolton",
-   "cycle": 2027,
-   "runs": {
-    "precision": "month",
-    "from": "2027-10-01",
-    "to": "2027-10-31",
-    "approximate": false
-   }
-  },
-  {
-   "festival": "san-jose",
-   "cycle": 2027,
-   "runs": {
-    "precision": "month",
-    "from": "2027-10-01",
-    "to": "2027-10-31",
-    "approximate": false
-   }
-  },
-  {
    "festival": "bendfilm",
    "cycle": 2027,
    "runs": {
@@ -28756,6 +29329,17 @@
    }
   },
   {
+   "festival": "heartland",
+   "cycle": 2027,
+   "ordinal": 36,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-07",
+    "to": "2027-10-17",
+    "approximate": false
+   }
+  },
+  {
    "festival": "ficvaldivia",
    "cycle": 2027,
    "ordinal": 34,
@@ -28767,6 +29351,16 @@
    }
   },
   {
+   "festival": "santa-fe",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-13",
+    "to": "2027-10-18",
+    "approximate": false
+   }
+  },
+  {
    "festival": "mostra-sao-paulo",
    "cycle": 2027,
    "ordinal": 51,
@@ -28774,6 +29368,16 @@
     "precision": "day",
     "from": "2027-10-20",
     "to": "2027-11-03",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "san-jose",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-10-21",
+    "to": "2027-10-24",
     "approximate": false
    }
   },
@@ -28799,12 +29403,32 @@
    }
   },
   {
+   "festival": "aesthetica",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-11-03",
+    "to": "2027-11-07",
+    "approximate": false
+   }
+  },
+  {
    "festival": "kurzfilmtage-winterthur",
    "cycle": 2027,
    "runs": {
     "precision": "day",
     "from": "2027-11-09",
     "to": "2027-11-14",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "manchester-animation",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-11-14",
+    "to": "2027-11-18",
     "approximate": false
    }
   },
