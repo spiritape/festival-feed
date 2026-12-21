@@ -5929,6 +5929,18 @@
    "verified_on": "2026-10-11"
   },
   {
+   "festival": "chilemonos-animation",
+   "cycle": 2027,
+   "ordinal": 16,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-03",
+    "to": "2027-05-30",
+    "approximate": false
+   },
+   "verified_on": "2026-12-21"
+  },
+  {
    "festival": "cleveland",
    "cycle": 2027,
    "runs": {
@@ -6634,6 +6646,18 @@
     "approximate": false
    },
    "verified_on": "2026-10-11"
+  },
+  {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "runs": {
+    "precision": "month",
+    "from": "2027-06-01",
+    "to": "2027-06-30",
+    "approximate": false
+   },
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "sidewalk",
@@ -10603,6 +10627,27 @@
    "note": "Regular Deadline"
   },
   {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-01-31",
+    "to": "2027-01-31",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 25,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Short Film, Early Bird Deadline"
+  },
+  {
    "festival": "sidewalk",
    "cycle": 2027,
    "tier": "regular",
@@ -11877,6 +11922,53 @@
    "note": "Late Deadline - Shorts: Narrative Feature, Short Narrative, Short Documentary, Experimental, Animation"
   },
   {
+   "festival": "chilemonos-animation",
+   "cycle": 2027,
+   "ordinal": 16,
+   "categories": [
+    "short",
+    "animation"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-26",
+    "to": "2027-02-26",
+    "approximate": false,
+    "time": "23:59:00",
+    "tz": "GMT-3"
+   },
+   "fee": {
+    "amount": 0,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "International, Latin American and Latin American experimental animated short competitions (free)"
+  },
+  {
+   "festival": "chilemonos-animation",
+   "cycle": 2027,
+   "ordinal": 16,
+   "categories": [
+    "short",
+    "animation",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-02-26",
+    "to": "2027-02-26",
+    "approximate": false,
+    "time": "23:59:00",
+    "tz": "GMT-3"
+   },
+   "fee": {
+    "amount": 0,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "International and Latin American school short competitions (free)"
+  },
+  {
    "festival": "sydney",
    "cycle": 2027,
    "categories": [],
@@ -12132,6 +12224,27 @@
    },
    "fee_unknown": false,
    "note": "Regular deadline"
+  },
+  {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-01",
+    "to": "2027-03-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 35,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Short Film, Regular Entry Deadline"
   },
   {
    "festival": "carmarthen-bay",
@@ -12689,6 +12802,77 @@
    },
    "fee_unknown": false,
    "note": "Late deadline"
+  },
+  {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-20",
+    "to": "2027-03-20",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Golden Goblet Main Competition, Asian New Talent and International Panorama"
+  },
+  {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-20",
+    "to": "2027-03-20",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Short Film, Late Deadline"
+  },
+  {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-20",
+    "to": "2027-03-20",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Golden Goblet Documentary competition (70 minutes or more)"
+  },
+  {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "categories": [
+    "feature",
+    "animation"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-20",
+    "to": "2027-03-20",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Golden Goblet Animation competition (60 minutes or more)"
   },
   {
    "festival": "indy-presented-by",
@@ -23141,119 +23325,6 @@
    "note": "Feature films (over 59 minutes); EUR 150 excluding VAT"
   },
   {
-   "festival": "shanghai",
-   "cycle": 2026,
-   "ordinal": 28,
-   "tier": "early",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-01-31",
-    "to": "2026-01-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 25,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Short Film, Early Bird"
-  },
-  {
-   "festival": "shanghai",
-   "cycle": 2026,
-   "ordinal": 28,
-   "tier": "regular",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-10",
-    "to": "2026-03-10",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Short Film, Regular"
-  },
-  {
-   "festival": "shanghai",
-   "cycle": 2026,
-   "ordinal": 28,
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-31",
-    "to": "2026-03-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Golden Goblet Main Competition, Asian New Talent and International Panorama"
-  },
-  {
-   "festival": "shanghai",
-   "cycle": 2026,
-   "ordinal": 28,
-   "categories": [
-    "feature",
-    "documentary"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-31",
-    "to": "2026-03-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Golden Goblet Documentary competition (70 minutes or more)"
-  },
-  {
-   "festival": "shanghai",
-   "cycle": 2026,
-   "ordinal": 28,
-   "categories": [
-    "feature",
-    "animation"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-31",
-    "to": "2026-03-31",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Golden Goblet Animation competition (60 minutes or more)"
-  },
-  {
-   "festival": "shanghai",
-   "cycle": 2026,
-   "ordinal": 28,
-   "tier": "late",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-31",
-    "to": "2026-03-31",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 45,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Short Film, Final"
-  },
-  {
    "festival": "show-me",
    "cycle": 2026,
    "tier": "early",
@@ -28127,6 +28198,17 @@
    }
   },
   {
+   "festival": "chilemonos-animation",
+   "cycle": 2027,
+   "ordinal": 16,
+   "runs": {
+    "precision": "day",
+    "from": "2027-05-03",
+    "to": "2027-05-30",
+    "approximate": false
+   }
+  },
+  {
    "festival": "flatpack",
    "cycle": 2027,
    "runs": {
@@ -28288,6 +28370,17 @@
     "precision": "season",
     "from": "2027-06-01",
     "to": "2027-08-31",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "shanghai",
+   "cycle": 2027,
+   "ordinal": 29,
+   "runs": {
+    "precision": "month",
+    "from": "2027-06-01",
+    "to": "2027-06-30",
     "approximate": false
    }
   },
