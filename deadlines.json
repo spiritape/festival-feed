@@ -6047,7 +6047,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-14"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "fid-marseille",
@@ -6215,7 +6215,7 @@
   {
    "festival": "indielisboa",
    "cycle": 2027,
-   "verified_on": "2026-12-14"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "indy-presented-by",
@@ -6509,7 +6509,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-10"
+   "verified_on": "2026-12-21"
   },
   {
    "festival": "premi-david-donatello",
@@ -16082,6 +16082,32 @@
   {
    "festival": "clermont-ferrand",
    "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-09",
+    "to": "2026-07-09",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Compétition nationale – films terminés entre le 1er octobre et le 31 décembre 2025"
+  },
+  {
+   "festival": "clermont-ferrand",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-07-09",
+    "to": "2026-07-09",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Compétition internationale – films terminés entre le 1er octobre et le 31 décembre 2025"
+  },
+  {
+   "festival": "clermont-ferrand",
+   "cycle": 2027,
    "tier": "regular",
    "categories": [
     "short"
@@ -17089,6 +17115,20 @@
    "note": "International films: €35 under 60 min, €50 over 60 min"
   },
   {
+   "festival": "doclisboa",
+   "cycle": 2026,
+   "ordinal": 24,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-06-30",
+    "to": "2026-06-30",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Green Years – films produced in Portugal"
+  },
+  {
    "festival": "documentaries-bilbao-zinebi",
    "cycle": 2026,
    "categories": [
@@ -17264,6 +17304,20 @@
    },
    "fee_unknown": false,
    "note": "Late Deadline: Feature Films"
+  },
+  {
+   "festival": "drama",
+   "cycle": 2026,
+   "ordinal": 49,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-04-20",
+    "to": "2026-04-20",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Deadline for applications"
   },
   {
    "festival": "drama",
