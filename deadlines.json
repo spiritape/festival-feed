@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5843,12 +5843,6 @@
    "verified_on": "2026-12-02"
   },
   {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "verified_on": "2026-12-08"
-  },
-  {
    "festival": "berlin-independent",
    "cycle": 2027,
    "runs": {
@@ -5857,7 +5851,7 @@
     "to": "2027-02-24",
     "approximate": false
    },
-   "verified_on": "2026-12-07"
+   "verified_on": "2026-12-22"
   },
   {
    "festival": "bfi-flare",
@@ -5986,6 +5980,11 @@
     "approximate": false
    },
    "verified_on": "2026-12-08"
+  },
+  {
+   "festival": "cork",
+   "cycle": 2027,
+   "verified_on": "2026-12-22"
   },
   {
    "festival": "courtisane",
@@ -6147,7 +6146,7 @@
     "to": "2027-01-31",
     "approximate": false
    },
-   "verified_on": "2026-12-11"
+   "verified_on": "2026-12-22"
   },
   {
    "festival": "florida",
@@ -6174,7 +6173,7 @@
     "to": "2027-06-02",
     "approximate": false
    },
-   "verified_on": "2026-12-10"
+   "verified_on": "2026-12-22"
   },
   {
    "festival": "galway-fleadh",
@@ -6208,7 +6207,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-04"
+   "verified_on": "2026-12-22"
   },
   {
    "festival": "heartland",
@@ -6964,21 +6963,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "berlin-gate",
-   "cycle": 2027,
-   "ordinal": 1,
-   "tier": "extended",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-21",
-    "to": "2026-11-21",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Registration closes: last day to register films, screenplays and stage plays on FilmFreeway or Festhome (bgiff.com/key-dates)"
-  },
   {
    "festival": "ashland-independent",
    "cycle": 2027,
@@ -13245,6 +13229,20 @@
    "note": "Extended Deadline: Horror Short, Indiana Spotlight Narrative Short, Indiana Spotlight Documentary Short, Indiana Spotlight Animated Short"
   },
   {
+   "festival": "cork",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-26",
+    "to": "2027-03-26",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early Bird Deadline"
+  },
+  {
    "festival": "oska-bright",
    "cycle": 2028,
    "categories": [],
@@ -13951,6 +13949,20 @@
    "note": "Extended deadline"
   },
   {
+   "festival": "cork",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-05-28",
+    "to": "2027-05-28",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Deadline"
+  },
+  {
    "festival": "aesthetica",
    "cycle": 2027,
    "tier": "regular",
@@ -14210,6 +14222,24 @@
    "note": "Final"
   },
   {
+   "festival": "cork",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "feature",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-07-30",
+    "to": "2027-07-30",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Deadline: Features, Feature Documentaries, International Shorts, International Documentary Shorts"
+  },
+  {
    "festival": "leeds",
    "cycle": 2027,
    "ordinal": 41,
@@ -14236,6 +14266,23 @@
    },
    "fee_unknown": true,
    "note": "Film submission deadline"
+  },
+  {
+   "festival": "cork",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2027-08-06",
+    "to": "2027-08-06",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Deadline: Irish Shorts, Irish Documentary Shorts, Cork Shorts, Cork Documentary Shorts"
   },
   {
    "festival": "voyage-in-time-fest-tokyo",
@@ -16046,6 +16093,81 @@
    "note": "Extended Deadline: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
   },
   {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-15",
+    "to": "2026-08-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Super Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-12",
+    "to": "2026-09-12",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-05",
+    "to": "2026-10-05",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-01",
+    "to": "2026-11-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+  },
+  {
+   "festival": "berlin-gate",
+   "cycle": 2027,
+   "ordinal": 1,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-21",
+    "to": "2026-11-21",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Registration closes: last day to register films, screenplays and stage plays on FilmFreeway or Festhome (bgiff.com/key-dates)"
+  },
+  {
    "festival": "berlinale",
    "cycle": 2027,
    "categories": [
@@ -16731,321 +16853,6 @@
    },
    "fee_unknown": false,
    "note": "National competition (French productions, up to 59 min), films completed in 2026"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-27",
-    "to": "2026-03-27",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 25,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Earlybird Deadline: International Shorts, International Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-27",
-    "to": "2026-03-27",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 20,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Earlybird Deadline: Irish Shorts, Irish Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-27",
-    "to": "2026-03-27",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 15,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Earlybird Deadline: Cork Shorts, Cork Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-27",
-    "to": "2026-03-27",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 45,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Earlybird Deadline: International Features, International Features - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-27",
-    "to": "2026-03-27",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 40,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Earlybird Deadline: Irish Features, Irish Features - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-05",
-    "to": "2026-06-05",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: International Shorts, International Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-05",
-    "to": "2026-06-05",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 30,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: Irish Shorts, Irish Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-05",
-    "to": "2026-06-05",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 25,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: Cork Shorts, Cork Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-05",
-    "to": "2026-06-05",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 55,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: International Features, International Features - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-05",
-    "to": "2026-06-05",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 50,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline: Irish Features, Irish Features - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-08-07",
-    "to": "2026-08-07",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: International Features, International Features - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-08-07",
-    "to": "2026-08-07",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 65,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Irish Features, Irish Features - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-08-07",
-    "to": "2026-08-07",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 45,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: International Shorts, International Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-08-14",
-    "to": "2026-08-14",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 40,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Irish Shorts Late Deadline: Irish Shorts, Irish Shorts - Documentary"
-  },
-  {
-   "festival": "cork",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-08-14",
-    "to": "2026-08-14",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 35,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Irish Shorts Late Deadline: Cork Shorts, Cork Shorts - Documentary"
   },
   {
    "festival": "cph-dox",
