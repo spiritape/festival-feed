@@ -38,7 +38,8 @@
    "website": "https://www.lacid.org",
    "portal": "own",
    "city": "Cannes",
-   "country": "France"
+   "country": "France",
+   "logo": "https://www.lacid.org/favicon.png"
   },
   {
    "id": "adelaide",
@@ -186,7 +187,7 @@
     ],
     "year": 2027
    },
-   "logo": "https://studiotem-space.ams3.cdn.digitaloceanspaces.com/festanca/cropped-favicon-192x192.png"
+   "logo": "https://d3i9l7sj72swdx.cloudfront.net/festanca/cropped-favicon-192x192.png"
   },
   {
    "id": "angeles-asian-pacific",
@@ -605,7 +606,8 @@
    "portal": "filmfreeway",
    "city": "Bend",
    "region": "Oregon",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://bendfilm.org/wp-content/uploads/2023/04/android-icon-192x192-1.png"
   },
   {
    "id": "bengaluru",
@@ -786,7 +788,8 @@
    "portal": "own",
    "city": "Bolton",
    "country": "United Kingdom",
-   "bafta": true
+   "bafta": true,
+   "logo": "https://static.wixstatic.com/media/3b043d_1a0adb428ea34eecb184c3c366c42091~mv2.png/v1/fill/w_84,h_81,al_c,q_85/Bolton%20Logos.png"
   },
   {
    "id": "brest-short",
@@ -1193,7 +1196,8 @@
    "portal": "filmfreeway",
    "city": "Columbus",
    "region": "Ohio",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://cinemacolumbus.com/wp-content/uploads/2022/02/FAV-152.png"
   },
   {
    "id": "cinema-jove",
@@ -1373,7 +1377,8 @@
    "website": "https://dafilmfestival.com",
    "portal": "own",
    "city": "Barcelona",
-   "country": "Spain"
+   "country": "Spain",
+   "logo": "https://dafilmfestival.com/wp-content/uploads/2021/03/cropped-da-favicon-300x300.png"
   },
   {
    "id": "dallas",
@@ -1640,7 +1645,8 @@
    "portal": "filmfreeway",
    "city": "New York",
    "region": "NY",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://www.thedowntownfestival.com/favicon.png"
   },
   {
    "id": "drama",
@@ -1879,7 +1885,8 @@
    "portal": "filmfreeway",
    "city": "Fargo",
    "region": "North Dakota",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://fargofilmfestival.org/wp/wp-content/uploads/2020/08/cropped-FFF-logo-fix-192x192.jpg"
   },
   {
    "id": "fespaco-pan-african",
@@ -1996,7 +2003,8 @@
    "website": "https://www.fidmarseille.org",
    "portal": "eventival",
    "city": "Marseille",
-   "country": "France"
+   "country": "France",
+   "logo": "https://fidmarseille.org/apple-touch-icon.png"
   },
   {
    "id": "film-fest-knox",
@@ -2270,7 +2278,8 @@
    "website": "https://www.glasgowfilmfest.org",
    "portal": "filmfreeway",
    "city": "Glasgow",
-   "country": "United Kingdom"
+   "country": "United Kingdom",
+   "logo": "https://indy-systems.imgix.net/pt2ad86ngj0ufysd59r4enwltqgm?fm=png&w=128&h=128&fit=fill&fill=solid&auto=format,compress"
   },
   {
    "id": "glasgow-short",
@@ -2484,7 +2493,8 @@
    "portal": "filmfreeway",
    "city": "Bay City",
    "region": "Michigan",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://hhmfest.com/wp-content/uploads/2016/08/HHM-Stacked-Log-black.-300x300.png"
   },
   {
    "id": "helsinki-love-anarchy",
@@ -2953,7 +2963,8 @@
    "website": "https://www.jeonjufest.kr",
    "portal": "filmfreeway",
    "city": "Jeonju",
-   "country": "South Korea"
+   "country": "South Korea",
+   "logo": "https://www.jeonjufest.kr/img/27th/favicon.ico"
   },
   {
    "id": "jerusalem",
@@ -2999,7 +3010,8 @@
    "portal": "filmfreeway",
    "city": "Jim Thorpe",
    "region": "Pennsylvania",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://jimthorpeindiefilmfest.com/favicon.ico"
   },
   {
    "id": "kaboom-animation",
@@ -3128,7 +3140,8 @@
    "website": "https://www.lacenodoro.it",
    "portal": "filmfreeway",
    "city": "Avellino",
-   "country": "Italy"
+   "country": "Italy",
+   "logo": "https://www.lacenodoro.it/wp-content/uploads/2021/11/favicon.png"
   },
   {
    "id": "lalternativa-barcelona",
@@ -3309,7 +3322,8 @@
    "portal": "filmfreeway",
    "city": "New York",
    "region": "New York",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://images.squarespace-cdn.com/content/v1/60859780b2a91d46f3d1fc13/9c84a4eb-f3be-4435-a98b-94e2ecd46f9a/favicon.ico?format=100w"
   },
   {
    "id": "malaga",
@@ -3459,7 +3473,8 @@
    "portal": "filmfreeway",
    "city": "Miami",
    "region": "Florida",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://miamifilmfestival.com/wp-content/themes/mff/assets/favicon-alt.png"
   },
   {
    "id": "midnight-sun",
@@ -3565,7 +3580,7 @@
    "portal": "own",
    "city": "Valencia",
    "country": "Spain",
-   "logo": "https://www.google.com/s2/favicons?domain=lamostradevalencia.com&sz=128"
+   "logo": "https://lamostradevalencia.com/wp-content/uploads/2026/06/Logo_Color_ne_250x250.png"
   },
   {
    "id": "motelx-lisbon",
@@ -3823,7 +3838,8 @@
    "website": "https://www.notfilmfest.com",
    "portal": "filmfreeway",
    "city": "Santarcangelo di Romagna",
-   "country": "Italy"
+   "country": "Italy",
+   "logo": "https://www.notfilmfest.com/favicon.ico"
   },
   {
    "id": "nouveau-cinema",
@@ -3935,7 +3951,8 @@
    "website": "https://www.filmfest-oldenburg.de/en/",
    "portal": "own",
    "city": "Oldenburg",
-   "country": "Germany"
+   "country": "Germany",
+   "logo": "https://www.filmfest-oldenburg.de/apple-touch-icon.png"
   },
   {
    "id": "omaha",
@@ -4089,7 +4106,7 @@
     "year": 2027
    },
    "bafta": true,
-   "logo": "https://www.google.com/s2/favicons?domain=www.psfilmfest.org&sz=128"
+   "logo": "https://www.psfilmfest.org/images/palm-logo.png"
   },
   {
    "id": "pan-african-arts",
@@ -4250,7 +4267,8 @@
    "website": "https://www.quinzaine-cineastes.fr",
    "portal": "own",
    "city": "Cannes",
-   "country": "France"
+   "country": "France",
+   "logo": "https://www.quinzaine-cineastes.fr/imgs/favicons_front/android-icon-192x192.png"
   },
   {
    "id": "raindance",
@@ -4282,7 +4300,7 @@
    "city": "New York",
    "country": "United States",
    "bafta": true,
-   "logo": "https://www.google.com/s2/favicons?domain=reelabilities.org&sz=128"
+   "logo": "https://reelabilities.org/favicon.png"
   },
   {
    "id": "reelsisters-diaspora",
@@ -4339,7 +4357,7 @@
    "region": "RI",
    "country": "United States",
    "bafta": true,
-   "logo": "https://film-festival.org/wp-content/uploads/2026/04/cropped-cropped-cropped-Flickers-Logo-192x192.png"
+   "logo": "https://www.film-festival.org/icon.png"
   },
   {
    "id": "riff-reykjavik",
@@ -4349,7 +4367,8 @@
    "website": "https://riff.is/en/",
    "portal": "filmfreeway",
    "city": "Reykjavík",
-   "country": "Iceland"
+   "country": "Iceland",
+   "logo": "https://riff.is/wp-content/uploads/2026/09/cropped-riff-2026_favicon-scaled-1-300x300.png"
   },
   {
    "id": "riga",
@@ -4359,7 +4378,7 @@
    "website": "https://rigaiff.lv/en/",
    "city": "Riga",
    "country": "Latvia",
-   "logo": "https://rigaiff.lv/apple-touch-icon.png"
+   "logo": "https://rigaiff.lv/favicon.ico"
   },
   {
    "id": "rio-janeiro-curta",
@@ -4453,7 +4472,7 @@
     ],
     "year": 2027
    },
-   "logo": "https://www.mvaaff.com/wp-content/uploads/2024/08/cropped-mvaaff-lighthouse-favicon-192x192.png"
+   "logo": "https://www.mvaaff.com/app/content/media/MVAAFF25_icon.png"
   },
   {
    "id": "salute-your-shorts",
@@ -4477,7 +4496,8 @@
    "portal": "filmfreeway",
    "city": "San Diego",
    "region": "California",
-   "country": "United States"
+   "country": "United States",
+   "logo": "https://sdfilmfest.com/wp-content/uploads/2023/06/cropped-SDFF-Logo-300x300.png"
   },
   {
    "id": "san-francisco-jewish",
@@ -4513,7 +4533,7 @@
     ],
     "year": 2027
    },
-   "logo": "https://sjsff.com/wp-content/uploads/2023/07/cropped-SJSFF-bug-192x192.png"
+   "logo": "https://sjsff.com/wp-content/uploads/2026/10/sjsff-site-icon-512-red2026-300x300.png"
   },
   {
    "id": "san-luis-obispo",
@@ -4727,7 +4747,7 @@
    "website": "https://www.siff.com/",
    "city": "Shanghai",
    "country": "China",
-   "logo": "https://www.siff.com/static/siff-new/favicon.ico"
+   "logo": "https://www.siff.com/static/siff-new/images/logo-mini.png"
   },
   {
    "id": "short-com",
@@ -4799,7 +4819,8 @@
    "website": "https://www.sicvenezia.it",
    "portal": "own",
    "city": "Venice",
-   "country": "Italy"
+   "country": "Italy",
+   "logo": "https://sicvenezia.it/wp-content/uploads/2022/03/cropped-favicon-sic-192x192.png"
   },
   {
    "id": "sidewalk",
@@ -4813,7 +4834,7 @@
    "region": "AL",
    "country": "United States",
    "moviemaker_year": 2026,
-   "logo": "https://sidewalkfest.com/wp-content/uploads/2025/12/cropped-4x4-on-yellow-01-180x180.png"
+   "logo": "https://www.sidewalkfest.com/icon.png"
   },
   {
    "id": "siggraph",
@@ -4877,7 +4898,7 @@
    "website": "https://www.skopjefilmfestival.com.mk/",
    "city": "Skopje",
    "country": "North Macedonia",
-   "logo": "https://www.skopjefilmfestival.com.mk/Websites/115/favicon.png"
+   "logo": "https://sff.mk/wp-content/uploads/2026/09/cropped-favicon-192x192.png"
   },
   {
    "id": "slamdance",
@@ -5025,7 +5046,7 @@
    "city": "Sun Valley",
    "region": "ID",
    "country": "United States",
-   "logo": "https://sunvalleyfilmfestival.org/wp-content/uploads/2023/02/svff-favicon.png"
+   "logo": "https://sunvalleyfilmfestival.org/favicon.ico"
   },
   {
    "id": "sundance",
@@ -5282,7 +5303,7 @@
     "year": 2027
    },
    "bafta": true,
-   "logo": "https://www.google.com/s2/favicons?domain=tiff.net&sz=128"
+   "logo": "https://tiff.net/img/apple-touch-icon.png"
   },
   {
    "id": "tirana",
