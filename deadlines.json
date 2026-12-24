@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-23",
+ "generated_on": "2026-12-24",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5800,7 +5800,7 @@
     "to": "2027-10-10",
     "approximate": false
    },
-   "verified_on": "2026-12-02"
+   "verified_on": "2026-12-24"
   },
   {
    "festival": "berlin-independent",
@@ -6097,18 +6097,6 @@
    "verified_on": "2026-12-23"
   },
   {
-   "festival": "flickerfest",
-   "cycle": 2027,
-   "ordinal": 36,
-   "runs": {
-    "precision": "day",
-    "from": "2027-01-22",
-    "to": "2027-01-31",
-    "approximate": false
-   },
-   "verified_on": "2026-12-22"
-  },
-  {
    "festival": "florida",
    "cycle": 2027,
    "runs": {
@@ -6235,7 +6223,7 @@
     "to": "2027-05-05",
     "approximate": false
    },
-   "verified_on": "2026-12-09"
+   "verified_on": "2026-12-24"
   },
   {
    "festival": "imaginaria",
@@ -6310,7 +6298,7 @@
     "to": "2027-05-07",
     "approximate": false
    },
-   "verified_on": "2026-12-09"
+   "verified_on": "2026-12-24"
   },
   {
    "festival": "jiiff-jose-ignacio",
@@ -6361,7 +6349,7 @@
   {
    "festival": "la-shorts-internatio",
    "cycle": 2027,
-   "verified_on": "2026-12-05"
+   "verified_on": "2026-12-24"
   },
   {
    "festival": "leeds",
@@ -6429,11 +6417,6 @@
     "approximate": false
    },
    "verified_on": "2026-11-07"
-  },
-  {
-   "festival": "manchester-film-festival",
-   "cycle": 2027,
-   "verified_on": "2026-11-29"
   },
   {
    "festival": "maryland",
@@ -6633,7 +6616,7 @@
     "to": "2027-06-25",
     "approximate": false
    },
-   "verified_on": "2026-12-08"
+   "verified_on": "2026-12-24"
   },
   {
    "festival": "riff-reykjavik",
@@ -6726,7 +6709,7 @@
     "to": "2027-02-13",
     "approximate": false
    },
-   "verified_on": "2026-12-17"
+   "verified_on": "2026-12-24"
   },
   {
    "festival": "santa-fe",
@@ -6879,99 +6862,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "ashland-independent",
-   "cycle": 2027,
-   "ordinal": 26,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-23",
-    "to": "2026-11-23",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 70,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Documentary (feature length), Narrative (feature length)"
-  },
-  {
-   "festival": "ashland-independent",
-   "cycle": 2027,
-   "ordinal": 26,
-   "tier": "late",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-23",
-    "to": "2026-11-23",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 55,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Late Deadline: Documentary (short subject), Narrative (short subject)"
-  },
-  {
-   "festival": "durban",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-23",
-    "to": "2026-11-23",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Early Bird Deadline"
-  },
-  {
-   "festival": "flickerfest",
-   "cycle": 2027,
-   "ordinal": 36,
-   "categories": [
-    "short",
-    "student"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-23",
-    "to": "2026-11-23",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 17,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "FlickerUp youth competition (Australian secondary students and under-18s, under 25 minutes); the site says \"midnight PST\", 7pm AEDT the next day"
-  },
-  {
-   "festival": "manchester-film-festival",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-23",
-    "to": "2026-11-23",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Final Deadline"
-  },
   {
    "festival": "mountainfilm",
    "cycle": 2027,
@@ -17855,6 +17745,90 @@
    "note": "Shorts, extended period (período ampliado)"
   },
   {
+   "festival": "flickerfest",
+   "cycle": 2027,
+   "ordinal": 36,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-14",
+    "to": "2026-08-14",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 35,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Early Bird"
+  },
+  {
+   "festival": "flickerfest",
+   "cycle": 2027,
+   "ordinal": 36,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-14",
+    "to": "2026-09-14",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Regular"
+  },
+  {
+   "festival": "flickerfest",
+   "cycle": 2027,
+   "ordinal": 36,
+   "tier": "late",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-14",
+    "to": "2026-10-14",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Late"
+  },
+  {
+   "festival": "flickerfest",
+   "cycle": 2027,
+   "ordinal": 36,
+   "categories": [
+    "short",
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-23",
+    "to": "2026-11-23",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 17,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "FlickerUp youth competition (Australian secondary students and under-18s, under 25 minutes); the site says \"midnight PST\", 7pm AEDT the next day"
+  },
+  {
    "festival": "foyle",
    "cycle": 2026,
    "tier": "regular",
@@ -19355,6 +19329,33 @@
    },
    "fee_unknown": false,
    "note": "Late (European) Deadline: European Competition: ANIMATION, European Competition: DOCUMENTARY"
+  },
+  {
+   "festival": "manchester-film-festival",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-26",
+    "to": "2026-10-26",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Next Deadline"
+  },
+  {
+   "festival": "manchester-film-festival",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-23",
+    "to": "2026-11-23",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Final Deadline"
   },
   {
    "festival": "mannheim-heidelberg",
