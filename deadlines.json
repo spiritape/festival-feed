@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5681,7 +5681,7 @@
     "to": "2027-05-23",
     "approximate": false
    },
-   "verified_on": "2026-10-30"
+   "verified_on": "2026-12-25"
   },
   {
    "festival": "anca-animation",
@@ -6201,7 +6201,7 @@
     "to": "2027-05-02",
     "approximate": false
    },
-   "verified_on": "2026-12-10"
+   "verified_on": "2026-12-25"
   },
   {
    "festival": "iff-art-film",
@@ -6862,20 +6862,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "mountainfilm",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-24",
-    "to": "2026-11-24",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Early"
-  },
   {
    "festival": "open-city-docs",
    "cycle": 2026,
