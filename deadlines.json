@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-25",
+ "generated_on": "2026-12-26",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5743,7 +5743,7 @@
     "to": "2027-05-08",
     "approximate": false
    },
-   "verified_on": "2026-12-11"
+   "verified_on": "2026-12-26"
   },
   {
    "festival": "annecy-animation",
