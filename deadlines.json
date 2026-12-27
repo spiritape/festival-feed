@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-26",
+ "generated_on": "2026-12-27",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -6038,7 +6038,7 @@
     "to": "2027-04-25",
     "approximate": false
    },
-   "verified_on": "2026-12-03"
+   "verified_on": "2026-12-27"
   },
   {
    "festival": "exit-6",
@@ -6061,7 +6061,7 @@
     "to": "2027-06-27",
     "approximate": false
    },
-   "verified_on": "2026-12-08"
+   "verified_on": "2026-12-27"
   },
   {
    "festival": "ficci-cartagena",
@@ -6484,6 +6484,11 @@
    "verified_on": "2026-12-03"
   },
   {
+   "festival": "new-hampshire",
+   "cycle": 2027,
+   "verified_on": "2026-12-27"
+  },
+  {
    "festival": "new-media",
    "cycle": 2027,
    "runs": {
@@ -6497,7 +6502,7 @@
   {
    "festival": "new-york-childrens",
    "cycle": 2027,
-   "verified_on": "2026-12-07"
+   "verified_on": "2026-12-27"
   },
   {
    "festival": "new-york-screening",
@@ -6698,7 +6703,7 @@
   {
    "festival": "san-luis-obispo",
    "cycle": 2027,
-   "verified_on": "2026-12-07"
+   "verified_on": "2026-12-27"
   },
   {
    "festival": "santa-barbara",
@@ -6858,7 +6863,7 @@
     "to": "2027-04-18",
     "approximate": false
    },
-   "verified_on": "2026-12-11"
+   "verified_on": "2026-12-27"
   }
  ],
  "deadlines": [
@@ -10253,47 +10258,16 @@
    "festival": "fest-new-directors-new-films",
    "cycle": 2027,
    "ordinal": 23,
-   "tier": "regular",
-   "categories": [
-    "feature"
-   ],
+   "tier": "extended",
+   "categories": [],
    "closes": {
     "precision": "day",
-    "from": "2027-01-26",
-    "to": "2027-01-26",
-    "approximate": false,
-    "time": "23:59:00",
-    "tz": "GMT"
+    "from": "2027-01-27",
+    "to": "2027-01-27",
+    "approximate": false
    },
-   "fee": {
-    "amount": 20,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline (Feature Films)"
-  },
-  {
-   "festival": "fest-new-directors-new-films",
-   "cycle": 2027,
-   "ordinal": 23,
-   "tier": "regular",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2027-01-26",
-    "to": "2027-01-26",
-    "approximate": false,
-    "time": "23:59:00",
-    "tz": "GMT"
-   },
-   "fee": {
-    "amount": 14,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Regular Deadline (Short Films)"
+   "fee_unknown": true,
+   "note": "Extended Deadline"
   },
   {
    "festival": "documentary-sheffield",
@@ -11857,52 +11831,6 @@
    "note": "MuVi (music videos)"
   },
   {
-   "festival": "fest-new-directors-new-films",
-   "cycle": 2027,
-   "ordinal": 23,
-   "tier": "extended",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2027-02-24",
-    "to": "2027-02-24",
-    "approximate": false,
-    "time": "23:59:00",
-    "tz": "GMT"
-   },
-   "fee": {
-    "amount": 20,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline (Short Films)"
-  },
-  {
-   "festival": "fest-new-directors-new-films",
-   "cycle": 2027,
-   "ordinal": 23,
-   "tier": "extended",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2027-02-24",
-    "to": "2027-02-24",
-    "approximate": false,
-    "time": "23:59:00",
-    "tz": "GMT"
-   },
-   "fee": {
-    "amount": 30,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Extended Deadline (Feature Films)"
-  },
-  {
    "festival": "lower-east-side",
    "cycle": 2027,
    "tier": "final",
@@ -13455,6 +13383,20 @@
    "note": "Extended Deadline: Narrative Short, Documentary Short, Animated Short"
   },
   {
+   "festival": "new-hampshire",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-05-01",
+    "to": "2027-05-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early Submission Deadline"
+  },
+  {
    "festival": "galway-fleadh",
    "cycle": 2027,
    "tier": "late",
@@ -13690,6 +13632,20 @@
    "note": "Extended Deadline: Short Live Action, Animation, Documentary, Student, Bollywood Shorts"
   },
   {
+   "festival": "new-hampshire",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-06-01",
+    "to": "2027-06-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Submission Deadline"
+  },
+  {
    "festival": "san-jose",
    "cycle": 2027,
    "tier": "late",
@@ -13817,6 +13773,20 @@
    "note": "Regular Deadline"
   },
   {
+   "festival": "new-hampshire",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-07-01",
+    "to": "2027-07-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Submission Deadline"
+  },
+  {
    "festival": "new-york-screening",
    "cycle": 2027,
    "tier": "final",
@@ -13856,6 +13826,20 @@
    },
    "fee_unknown": true,
    "note": "Inscription en ligne des courts métrages"
+  },
+  {
+   "festival": "new-hampshire",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-07-15",
+    "to": "2027-07-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended Submission Deadline"
   },
   {
    "festival": "riff-reykjavik",
@@ -19423,62 +19407,6 @@
    },
    "fee_unknown": true,
    "note": "Submission deadline (all competitive sections)"
-  },
-  {
-   "festival": "new-hampshire",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-05-01",
-    "to": "2026-05-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Early Submission Deadline"
-  },
-  {
-   "festival": "new-hampshire",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-01",
-    "to": "2026-06-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular Submission Deadline"
-  },
-  {
-   "festival": "new-hampshire",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-07-01",
-    "to": "2026-07-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Late Submission Deadline"
-  },
-  {
-   "festival": "new-hampshire",
-   "cycle": 2026,
-   "tier": "extended",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-07-15",
-    "to": "2026-07-15",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Extended Submission Deadline"
   },
   {
    "festival": "new-next",
