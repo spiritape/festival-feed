@@ -6551,7 +6551,13 @@
   {
    "festival": "off-odense",
    "cycle": 2027,
-   "verified_on": "2026-12-07"
+   "runs": {
+    "precision": "day",
+    "from": "2027-08-30",
+    "to": "2027-09-05",
+    "approximate": false
+   },
+   "verified_on": "2026-12-28"
   },
   {
    "festival": "oska-bright",
@@ -28527,6 +28533,16 @@
     "precision": "day",
     "from": "2027-08-27",
     "to": "2027-08-29",
+    "approximate": false
+   }
+  },
+  {
+   "festival": "off-odense",
+   "cycle": 2027,
+   "runs": {
+    "precision": "day",
+    "from": "2027-08-30",
+    "to": "2027-09-05",
     "approximate": false
    }
   },
