@@ -6901,7 +6901,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "indy-presented-by",
@@ -6922,7 +6922,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Horror Short, Indiana Spotlight Narrative Short, Indiana Spotlight Documentary Short, Indiana Spotlight Animated Short"
+   "note": "For horror shorts, Indiana Spotlight narrative shorts, Indiana Spotlight documentary shorts and Indiana Spotlight animated shorts"
   },
   {
    "festival": "anca-animation",
@@ -6955,7 +6955,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Early-bird Deadline – Narrative Short, Short Doc, Experimental, Animation"
+   "note": "For narrative shorts, short docs, experimental films and animation"
   },
   {
    "festival": "iff-boston",
@@ -7120,7 +7120,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Shorts"
+   "note": "For shorts"
   },
   {
    "festival": "sarasota",
@@ -7141,7 +7141,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Feature, Narrative Feature"
+   "note": "For documentary features and narrative features"
   },
   {
    "festival": "sidewalk",
@@ -7162,7 +7162,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: K-12 Student Short"
+   "note": "For K-12 student shorts"
   },
   {
    "festival": "sidewalk",
@@ -7183,7 +7183,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Collegiate+ Student Short"
+   "note": "For Collegiate+ student shorts"
   },
   {
    "festival": "sidewalk",
@@ -7205,7 +7205,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Feature, Documentary Feature, Animated Feature"
+   "note": "For narrative features, documentary features and animated features"
   },
   {
    "festival": "sidewalk",
@@ -7227,7 +7227,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "ashland-independent",
@@ -7241,7 +7241,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "LOCAL LENS DEADLINE"
+   "note": "The festival calls this its “Local Lens Deadline”"
   },
   {
    "festival": "new-york-childrens",
@@ -7325,7 +7325,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Feature: Fiction, Feature: Documentary, Feature: Animation, Feature: Santa Barbara Filmmaker"
+   "note": "For features (fiction), features (documentary), features (animation) and features (Santa Barbara filmmaker)"
   },
   {
    "festival": "santa-barbara",
@@ -7347,7 +7347,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Short: Fiction, Short: Documentary, Short: Animation, Short: Nature, Short: Santa Barbara Filmmaker"
+   "note": "For shorts (fiction), shorts (documentary), shorts (animation), shorts (nature) and shorts (Santa Barbara filmmaker)"
   },
   {
    "festival": "sffilm",
@@ -7369,7 +7369,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "FINAL - Feature, Mid-Length, Youth: features only, no shorts"
+   "note": "Features only, no shorts; closes the feature, mid-length and youth sections"
   },
   {
    "festival": "tribeca",
@@ -7406,7 +7406,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Feature (over 30 min)"
+   "note": "For documentary features (over 30 min)"
   },
   {
    "festival": "london-independent",
@@ -7426,7 +7426,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Features (no/micro/low budget, UK, sci-fi/horror, LGBT, female director, AI, American Spotlight)"
+   "note": "For features (no/micro/low budget, UK, sci-fi/horror, LGBT, female director, AI, American Spotlight)"
   },
   {
    "festival": "london-independent",
@@ -7446,7 +7446,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Film (under 50 min; also UK, sci-fi/horror, AI, American Spotlight shorts)"
+   "note": "For short films (under 50 min; also UK, sci-fi/horror, AI, American Spotlight shorts)"
   },
   {
    "festival": "london-independent",
@@ -7466,7 +7466,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Short (under 5 min)"
+   "note": "For short shorts (under 5 min)"
   },
   {
    "festival": "london-independent",
@@ -7487,7 +7487,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Experimental Short (under 50 min)"
+   "note": "For experimental shorts (under 50 min)"
   },
   {
    "festival": "london-independent",
@@ -7508,7 +7508,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Documentary (under 30 min)"
+   "note": "For short documentaries (under 30 min)"
   },
   {
    "festival": "london-independent",
@@ -7529,7 +7529,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Animated Short (under 50 min)"
+   "note": "For animated shorts (under 50 min)"
   },
   {
    "festival": "bfi-flare",
@@ -7661,7 +7661,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "riverrun",
@@ -7683,7 +7683,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "animation-dingle",
@@ -7703,7 +7703,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Irish Professional Short Film, International Professional Short Film"
+   "note": "For Irish professional short films and international professional short films"
   },
   {
    "festival": "animation-dingle",
@@ -7725,7 +7725,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Animation Irish Student Short Film, Animation International Student Short Film"
+   "note": "For animation Irish student short films and animation international student short films"
   },
   {
    "festival": "florida",
@@ -7748,7 +7748,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Shorts, Documentary Shorts, International Shorts, Animation Shorts, Experimental Shorts"
+   "note": "For narrative shorts, documentary shorts, international shorts, animation shorts and experimental shorts"
   },
   {
    "festival": "florida",
@@ -7770,7 +7770,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Features, Documentary Features, International Features, Animation Features"
+   "note": "For narrative features, documentary features, international features and animation features"
   },
   {
    "festival": "friss-hus-budapest",
@@ -7790,7 +7790,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: LGBTQ Shorts, Horror Shorts"
+   "note": "For LGBTQ shorts and horror shorts"
   },
   {
    "festival": "friss-hus-budapest",
@@ -7812,7 +7812,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Hungarian Competition - ANIMATION, International Competition - DOCUMENTARY, Hungarian Competition - DOCUMENTARY"
+   "note": "For Hungarian competition (animation), international competition (documentary) and Hungarian competition (documentary)"
   },
   {
    "festival": "friss-hus-budapest",
@@ -7833,7 +7833,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: International Competition - ANIMATION"
+   "note": "For international competition (animation)"
   },
   {
    "festival": "hot-docs-canadian",
@@ -7897,7 +7897,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: College Short Films - US Made"
+   "note": "For college short films (US made)"
   },
   {
    "festival": "phoenix",
@@ -7917,7 +7917,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: African American Directed Shorts - US Made, Asian American Pacific Islander Directed Short Films - US Made, Native American Directed Shorts, Latinx Directed Shorts - US Made, LGBTQIA+ Directed Shorts - US Made, Deaf Filmmaker Directed Shorts"
+   "note": "For African American directed shorts (US made), Asian American Pacific Islander directed short films (US made), Native American directed shorts, Latinx directed shorts (US made), LGBTQIA+ directed shorts (US made) and Deaf filmmaker directed shorts"
   },
   {
    "festival": "phoenix",
@@ -7937,7 +7937,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Medium Length Documentaries - US Made"
+   "note": "For medium length documentaries (US made)"
   },
   {
    "festival": "phoenix",
@@ -7958,7 +7958,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Feature Films - US Made, Documentary Feature - US Made, World Cinema Features - Made Outside US, Arizona Features - Made in Arizona"
+   "note": "For feature films (US made), documentary features (US made), World Cinema features (made outside US) and Arizona features (made in Arizona)"
   },
   {
    "festival": "phoenix",
@@ -7978,7 +7978,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: African American Directed Features - US Made, Asian American Pacific Islander Directed Features - US Made, Native American Directed Features, Latinx Directed Features - US Made, LGBTQIA+ Directed Features - US Made"
+   "note": "For African American directed features (US made), Asian American Pacific Islander directed features (US made), Native American directed features, Latinx directed features (US made) and LGBTQIA+ directed features (US made)"
   },
   {
    "festival": "phoenix",
@@ -8001,7 +8001,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Short Documentary - US Made, World Cinema Shorts - Made Outside US, Live Action Short Films - US Made, Animated Shorts, Experimental Shorts - US Made, Arizona Shorts - Made in Arizona"
+   "note": "For short documentaries (US made), World Cinema shorts (made outside US), live action short films (US made), animated shorts, experimental shorts (US made) and Arizona shorts (made in Arizona)"
   },
   {
    "festival": "angeles-latino",
@@ -8035,7 +8035,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Film Fund"
+   "note": "For documentary film fund"
   },
   {
    "festival": "amdocs-american-documentary",
@@ -8056,7 +8056,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "amdocs-american-documentary",
@@ -8078,7 +8078,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Short, Animated Work"
+   "note": "For documentary shorts and animated works"
   },
   {
    "festival": "docaviv-documentary",
@@ -8143,7 +8143,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "cleveland",
@@ -8165,7 +8165,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "emaf",
@@ -8477,7 +8477,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline - Features: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "courtisane",
@@ -8541,7 +8541,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Feature: Standard, Short Film: Standard, Documentary: Standard, Short Documentary: Standard, International Feature"
+   "note": "For features (standard), short films (standard), documentaries (standard), short documentaries (standard) and international features"
   },
   {
    "festival": "bronzelens",
@@ -8564,7 +8564,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Feature: Georgia Production, Short Film: Georgia Production, Short Film: Student, Documentary: Georgia Production, Short Documentary: Georgia Production"
+   "note": "For features (Georgia production), short films (Georgia production), short films (student), documentaries (Georgia production) and short documentaries (Georgia production)"
   },
   {
    "festival": "doc-edge",
@@ -8585,7 +8585,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: International Feature Documentary: non-world premiere, International Feature Documentary: available for world premiere"
+   "note": "For international feature documentaries (non-world premiere) and international feature documentaries (available for world premiere)"
   },
   {
    "festival": "doc-edge",
@@ -8606,7 +8606,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: New Zealand Short Documentary"
+   "note": "For New Zealand short documentaries"
   },
   {
    "festival": "doc-edge",
@@ -8628,7 +8628,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: International Short Documentary: non-world premiere, International Short Documentary: available for world premiere, New Zealand Feature Documentary"
+   "note": "For international short documentaries (non-world premiere), international short documentaries (available for world premiere) and New Zealand feature documentaries"
   },
   {
    "festival": "doc-edge",
@@ -8649,7 +8649,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: New Zealand Tertiary Student Documentary"
+   "note": "For New Zealand tertiary student documentaries"
   },
   {
    "festival": "hong-kong",
@@ -8758,7 +8758,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Regular Deadline"
+   "note": "Regular entries close"
   },
   {
    "festival": "sarasota",
@@ -8778,7 +8778,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Shorts"
+   "note": "For shorts"
   },
   {
    "festival": "sarasota",
@@ -8799,7 +8799,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature, Narrative Feature"
+   "note": "For documentary features and narrative features"
   },
   {
    "festival": "st-kilda",
@@ -8834,7 +8834,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "bali",
@@ -8854,7 +8854,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular: Indonesian (WNI) Short Film"
+   "note": "For Indonesian (WNI) short films"
   },
   {
    "festival": "bali",
@@ -8874,7 +8874,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular: Indonesian (WNI) Feature Film"
+   "note": "For Indonesian (WNI) feature films"
   },
   {
    "festival": "bali",
@@ -8896,7 +8896,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular: Short Narrative, Short Documentary, Short Animation"
+   "note": "For short narratives, short documentaries and short animation"
   },
   {
    "festival": "bali",
@@ -8917,7 +8917,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular: First Feature, Animated Feature (Non Competition)"
+   "note": "For first features and animated features (non competition)"
   },
   {
    "festival": "off-odense",
@@ -8958,7 +8958,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "deadcenter",
@@ -8979,7 +8979,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Oklahoma Narrative Feature, Oklahoma Documentary Feature"
+   "note": "For Oklahoma narrative features and Oklahoma documentary features"
   },
   {
    "festival": "deadcenter",
@@ -8999,7 +8999,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Oklahoma Short"
+   "note": "For Oklahoma shorts"
   },
   {
    "festival": "deadcenter",
@@ -9020,7 +9020,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: High School Short"
+   "note": "For high school shorts"
   },
   {
    "festival": "deadcenter",
@@ -9043,7 +9043,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Indigenous Feature, Live Action Short, Animated Short, Documentary Short, Indigenous Short"
+   "note": "For Indigenous features, live action shorts, animated shorts, documentary shorts and Indigenous shorts"
   },
   {
    "festival": "imaginenative-media-arts",
@@ -9085,7 +9085,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature, Documentary Feature, Experimental Feature, Animation Feature, Music Film / Visual Album (Feature)"
+   "note": "For narrative features, documentary features, experimental features, animation features and music film / visual album (feature)"
   },
   {
    "festival": "chicago-underground",
@@ -9107,7 +9107,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Short, Documentary Short, Experimental Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts, experimental shorts and animated shorts"
   },
   {
    "festival": "hot-docs-canadian",
@@ -9201,7 +9201,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Films"
+   "note": "For short films"
   },
   {
    "festival": "milwaukee",
@@ -9222,7 +9222,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature Films, Documentary Feature Films"
+   "note": "For narrative feature films and documentary feature films"
   },
   {
    "festival": "overlook",
@@ -9260,7 +9260,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline - Shorts: Narrative Feature, Short Narrative, Short Documentary, Experimental, Animation"
+   "note": "For narrative features, short narratives, short documentaries, experimental films and animation"
   },
   {
    "festival": "cleveland",
@@ -9281,7 +9281,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Late Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features; the festival calls this its “Extended Late Deadline”"
   },
   {
    "festival": "cleveland",
@@ -9303,7 +9303,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Late Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts; the festival calls this its “Extended Late Deadline”"
   },
   {
    "festival": "mammoth-lakes",
@@ -9438,7 +9438,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Documentary Feature, Documentary Film Fund"
+   "note": "For documentary features and documentary film fund"
   },
   {
    "festival": "amdocs-american-documentary",
@@ -9460,7 +9460,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Documentary Short, Animated Work"
+   "note": "For documentary shorts and animated works"
   },
   {
    "festival": "animayo-summit-animation",
@@ -9662,7 +9662,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Documentary (under 30 min)"
+   "note": "For short documentaries (under 30 min)"
   },
   {
    "festival": "london-independent",
@@ -9683,7 +9683,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature (over 30 min)"
+   "note": "For documentary features (over 30 min)"
   },
   {
    "festival": "london-independent",
@@ -9704,7 +9704,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Animated Short (under 50 min)"
+   "note": "For animated shorts (under 50 min)"
   },
   {
    "festival": "london-independent",
@@ -9724,7 +9724,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Features (no/micro/low budget, UK, sci-fi/horror, LGBT, female director, AI, American Spotlight)"
+   "note": "For features (no/micro/low budget, UK, sci-fi/horror, LGBT, female director, AI, American Spotlight)"
   },
   {
    "festival": "london-independent",
@@ -9745,7 +9745,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Experimental Short (under 50 min)"
+   "note": "For experimental shorts (under 50 min)"
   },
   {
    "festival": "london-independent",
@@ -9765,7 +9765,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Film (under 50 min; also UK, sci-fi/horror, AI, American Spotlight shorts)"
+   "note": "For short films (under 50 min; also UK, sci-fi/horror, AI, American Spotlight shorts)"
   },
   {
    "festival": "london-independent",
@@ -9785,7 +9785,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Short (under 5 min)"
+   "note": "For short shorts (under 5 min)"
   },
   {
    "festival": "mountainfilm",
@@ -9835,7 +9835,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: International Short Documentary: non-world premiere, International Short Documentary: available for world premiere, New Zealand Feature Documentary"
+   "note": "For international short documentaries (non-world premiere), international short documentaries (available for world premiere) and New Zealand feature documentaries"
   },
   {
    "festival": "doc-edge",
@@ -9856,7 +9856,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: New Zealand Tertiary Student Documentary"
+   "note": "For New Zealand tertiary student documentaries"
   },
   {
    "festival": "doc-edge",
@@ -9877,7 +9877,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: New Zealand Short Documentary"
+   "note": "For New Zealand short documentaries"
   },
   {
    "festival": "doc-edge",
@@ -9898,7 +9898,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: International Feature Documentary: non-world premiere, International Feature Documentary: available for world premiere"
+   "note": "For international feature documentaries (non-world premiere) and international feature documentaries (available for world premiere)"
   },
   {
    "festival": "durban",
@@ -9961,7 +9961,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Advanced Deadline - Features: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features; the festival calls this its “Advanced Deadline”"
   },
   {
    "festival": "flatpack",
@@ -10103,7 +10103,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature Films, Documentary Feature Films"
+   "note": "For narrative feature films and documentary feature films"
   },
   {
    "festival": "milwaukee",
@@ -10123,7 +10123,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Films"
+   "note": "For short films"
   },
   {
    "festival": "rooftop-films",
@@ -10276,7 +10276,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Short Live Action, Animation, Documentary, Student, Bollywood Shorts"
+   "note": "For short live action, animation, documentaries, student films and Bollywood shorts"
   },
   {
    "festival": "leeds",
@@ -10342,7 +10342,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Advanced Deadline - Shorts: Narrative Feature, Short Narrative, Short Documentary, Experimental, Animation"
+   "note": "For narrative features, short narratives, short documentaries, experimental films and animation; the festival calls this its “Advanced Deadline”"
   },
   {
    "festival": "curtas-vila-doconde",
@@ -10378,7 +10378,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: International Short Documentary: non-world premiere, International Short Documentary: available for world premiere, New Zealand Feature Documentary"
+   "note": "For international short documentaries (non-world premiere), international short documentaries (available for world premiere) and New Zealand feature documentaries"
   },
   {
    "festival": "doc-edge",
@@ -10399,7 +10399,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: New Zealand Tertiary Student Documentary"
+   "note": "For New Zealand tertiary student documentaries"
   },
   {
    "festival": "doc-edge",
@@ -10420,7 +10420,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: New Zealand Short Documentary"
+   "note": "For New Zealand short documentaries"
   },
   {
    "festival": "doc-edge",
@@ -10441,7 +10441,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: International Feature Documentary: non-world premiere, International Feature Documentary: available for world premiere"
+   "note": "For international feature documentaries (non-world premiere) and international feature documentaries (available for world premiere)"
   },
   {
    "festival": "fid-marseille",
@@ -10593,7 +10593,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: K-12 Student Short"
+   "note": "For K-12 student shorts"
   },
   {
    "festival": "sidewalk",
@@ -10614,7 +10614,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Collegiate+ Student Short"
+   "note": "For Collegiate+ student shorts"
   },
   {
    "festival": "sidewalk",
@@ -10636,7 +10636,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature, Documentary Feature, Animated Feature"
+   "note": "For narrative features, documentary features and animated features"
   },
   {
    "festival": "sidewalk",
@@ -10658,7 +10658,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "st-kilda",
@@ -10705,7 +10705,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late: Indonesian (WNI) Feature Film"
+   "note": "For Indonesian (WNI) feature films"
   },
   {
    "festival": "bali",
@@ -10725,7 +10725,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late: Indonesian (WNI) Short Film"
+   "note": "For Indonesian (WNI) short films"
   },
   {
    "festival": "bali",
@@ -10746,7 +10746,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "bali",
@@ -10767,7 +10767,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late: First Feature, Animated Feature (Non Competition)"
+   "note": "For first features and animated features (non competition)"
   },
   {
    "festival": "bali",
@@ -10789,7 +10789,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late: Short Narrative, Short Documentary, Short Animation"
+   "note": "For short narratives, short documentaries and short animation"
   },
   {
    "festival": "chicago-underground",
@@ -10810,7 +10810,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "chicago-underground",
@@ -10831,7 +10831,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Experimental Short"
+   "note": "For experimental shorts"
   },
   {
    "festival": "chicago-underground",
@@ -10854,7 +10854,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature, Documentary Feature, Experimental Feature, Animation Feature, Music Film / Visual Album (Feature)"
+   "note": "For narrative features, documentary features, experimental features, animation features and music film / visual album (feature)"
   },
   {
    "festival": "milwaukee",
@@ -10874,7 +10874,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Last Call!: Narrative Feature Films, Documentary Feature Films"
+   "note": "For narrative feature films and documentary feature films; the festival calls this its “Last Call!”"
   },
   {
    "festival": "milwaukee",
@@ -10893,7 +10893,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Last Call!: Short Films"
+   "note": "For short films; the festival calls this its “Last Call!”"
   },
   {
    "festival": "norwegian",
@@ -11046,7 +11046,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Oklahoma Short"
+   "note": "For Oklahoma shorts"
   },
   {
    "festival": "deadcenter",
@@ -11067,7 +11067,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "deadcenter",
@@ -11088,7 +11088,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Oklahoma Documentary Feature"
+   "note": "For Oklahoma documentary features"
   },
   {
    "festival": "deadcenter",
@@ -11109,7 +11109,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: High School Short"
+   "note": "For high school shorts"
   },
   {
    "festival": "deadcenter",
@@ -11132,7 +11132,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Oklahoma Narrative Feature, Indigenous Feature, Live Action Short, Animated Short, Documentary Short, Indigenous Short"
+   "note": "For Oklahoma narrative features, Indigenous features, live action shorts, animated shorts, documentary shorts and Indigenous shorts"
   },
   {
    "festival": "new-media",
@@ -11176,7 +11176,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Late Deadline"
+   "note": "Late entries close"
   },
   {
    "festival": "rooftop-films",
@@ -11237,7 +11237,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline - Features: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "london-independent",
@@ -11258,7 +11258,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Documentary Feature (over 30 min)"
+   "note": "For documentary features (over 30 min)"
   },
   {
    "festival": "london-independent",
@@ -11278,7 +11278,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Features (no/micro/low budget, UK, sci-fi/horror, LGBT, female director, AI, American Spotlight)"
+   "note": "For features (no/micro/low budget, UK, sci-fi/horror, LGBT, female director, AI, American Spotlight)"
   },
   {
    "festival": "london-independent",
@@ -11299,7 +11299,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Experimental Short (under 50 min)"
+   "note": "For experimental shorts (under 50 min)"
   },
   {
    "festival": "london-independent",
@@ -11319,7 +11319,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Short Film (under 50 min; also UK, sci-fi/horror, AI, American Spotlight shorts)"
+   "note": "For short films (under 50 min; also UK, sci-fi/horror, AI, American Spotlight shorts)"
   },
   {
    "festival": "london-independent",
@@ -11339,7 +11339,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Short Short (under 5 min)"
+   "note": "For short shorts (under 5 min)"
   },
   {
    "festival": "london-independent",
@@ -11360,7 +11360,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Short Documentary (under 30 min)"
+   "note": "For short documentaries (under 30 min)"
   },
   {
    "festival": "london-independent",
@@ -11381,7 +11381,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Animated Short (under 50 min)"
+   "note": "For animated shorts (under 50 min)"
   },
   {
    "festival": "san-jose",
@@ -11421,7 +11421,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Oklahoma Short"
+   "note": "For Oklahoma shorts"
   },
   {
    "festival": "deadcenter",
@@ -11442,7 +11442,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Oklahoma Documentary Feature, Indigenous Feature"
+   "note": "For Oklahoma documentary features and Indigenous features"
   },
   {
    "festival": "deadcenter",
@@ -11463,7 +11463,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: High School Short"
+   "note": "For high school shorts"
   },
   {
    "festival": "deadcenter",
@@ -11486,7 +11486,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature, Oklahoma Narrative Feature, Live Action Short, Animated Short"
+   "note": "For documentary features, Oklahoma narrative features, live action shorts and animated shorts"
   },
   {
    "festival": "deadcenter",
@@ -11506,7 +11506,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature"
+   "note": "For narrative features"
   },
   {
    "festival": "deadcenter",
@@ -11527,7 +11527,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Short, Indigenous Short"
+   "note": "For documentary shorts and Indigenous shorts"
   },
   {
    "festival": "indy-presented-by",
@@ -11548,7 +11548,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "indy-presented-by",
@@ -11569,7 +11569,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Horror Short, Indiana Spotlight Narrative Short, Indiana Spotlight Documentary Short, Indiana Spotlight Animated Short"
+   "note": "For horror shorts, Indiana Spotlight narrative shorts, Indiana Spotlight documentary shorts and Indiana Spotlight animated shorts"
   },
   {
    "festival": "annecy-animation",
@@ -11754,7 +11754,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Documentary Feature, Narrative Feature"
+   "note": "For documentary features and narrative features"
   },
   {
    "festival": "sarasota",
@@ -11774,7 +11774,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Shorts"
+   "note": "For shorts"
   },
   {
    "festival": "mpumalanga",
@@ -11839,7 +11839,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline - Shorts: Narrative Feature, Short Narrative, Short Documentary, Experimental, Animation"
+   "note": "For narrative features, short narratives, short documentaries, experimental films and animation"
   },
   {
    "festival": "chilemonos-animation",
@@ -11922,7 +11922,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Feature, Documentary Feature, Experimental Feature, Animation Feature, Music Film / Visual Album (Feature)"
+   "note": "For narrative features, documentary features, experimental features, animation features and music film / visual album (feature)"
   },
   {
    "festival": "chicago-underground",
@@ -11944,7 +11944,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Short, Documentary Short, Experimental Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts, experimental shorts and animated shorts"
   },
   {
    "festival": "san-francisco-jewish",
@@ -11978,7 +11978,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final: Indonesian (WNI) Short Film"
+   "note": "For Indonesian (WNI) short films"
   },
   {
    "festival": "bali",
@@ -11999,7 +11999,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "bali",
@@ -12019,7 +12019,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final: Indonesian (WNI) Feature Film"
+   "note": "For Indonesian (WNI) feature films"
   },
   {
    "festival": "bali",
@@ -12040,7 +12040,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final: First Feature, Animated Feature (Non Competition)"
+   "note": "For first features and animated features (non competition)"
   },
   {
    "festival": "bali",
@@ -12062,7 +12062,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final: Short Narrative, Short Documentary, Short Animation"
+   "note": "For short narratives, short documentaries and short animation"
   },
   {
    "festival": "brussels",
@@ -12211,7 +12211,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "World Premieres Only Deadline: Narrative Feature"
+   "note": "For narrative features; the festival calls this its “World Premieres Only Deadline”"
   },
   {
    "festival": "deadcenter",
@@ -12230,7 +12230,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "World Premieres Only Deadline: Indigenous Feature"
+   "note": "For Indigenous features; the festival calls this its “World Premieres Only Deadline”"
   },
   {
    "festival": "deadcenter",
@@ -12250,7 +12250,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "World Premieres Only Deadline: Documentary Short, Indigenous Short"
+   "note": "For documentary shorts and Indigenous shorts; the festival calls this its “World Premieres Only Deadline”"
   },
   {
    "festival": "deadcenter",
@@ -12272,7 +12272,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "World Premieres Only Deadline: Documentary Feature, Live Action Short, Animated Short"
+   "note": "For documentary features, live action shorts and animated shorts; the festival calls this its “World Premieres Only Deadline”"
   },
   {
    "festival": "indy-presented-by",
@@ -12293,7 +12293,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "indy-presented-by",
@@ -12314,7 +12314,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Horror Short, Indiana Spotlight Narrative Short, Indiana Spotlight Documentary Short, Indiana Spotlight Animated Short"
+   "note": "For horror shorts, Indiana Spotlight narrative shorts, Indiana Spotlight documentary shorts and Indiana Spotlight animated shorts"
   },
   {
    "festival": "galway-fleadh",
@@ -12415,7 +12415,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Short Narrative, Short Documentary, Experimental, Animation"
+   "note": "For short narratives, short documentaries, experimental films and animation"
   },
   {
    "festival": "brooklyn",
@@ -12436,7 +12436,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "sidewalk",
@@ -12457,7 +12457,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: K-12 Student Short"
+   "note": "For K-12 student shorts"
   },
   {
    "festival": "sidewalk",
@@ -12478,7 +12478,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Collegiate+ Student Short"
+   "note": "For Collegiate+ student shorts"
   },
   {
    "festival": "sidewalk",
@@ -12500,7 +12500,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature, Documentary Feature, Animated Feature"
+   "note": "For narrative features, documentary features and animated features"
   },
   {
    "festival": "sidewalk",
@@ -12522,7 +12522,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "annecy-animation",
@@ -12630,7 +12630,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Feature Film"
+   "note": "For feature films"
   },
   {
    "festival": "run-shoot-filmworks",
@@ -12651,7 +12651,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "run-shoot-filmworks",
@@ -12672,7 +12672,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Film, Short Documentary"
+   "note": "For short films and short documentaries"
   },
   {
    "festival": "off-odense",
@@ -12784,7 +12784,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "indy-presented-by",
@@ -12805,7 +12805,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Horror Short, Indiana Spotlight Narrative Short, Indiana Spotlight Documentary Short, Indiana Spotlight Animated Short"
+   "note": "For horror shorts, Indiana Spotlight narrative shorts, Indiana Spotlight documentary shorts and Indiana Spotlight animated shorts"
   },
   {
    "festival": "cork",
@@ -12897,7 +12897,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Feature: Standard, Short Film: Standard, Documentary: Standard, Short Documentary: Standard, International Feature"
+   "note": "For features (standard), short films (standard), documentaries (standard), short documentaries (standard) and international features"
   },
   {
    "festival": "bronzelens",
@@ -12920,7 +12920,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Feature: Georgia Production, Short Film: Georgia Production, Short Film: Student, Documentary: Georgia Production, Short Documentary: Georgia Production"
+   "note": "For features (Georgia production), short films (Georgia production), short films (student), documentaries (Georgia production) and short documentaries (Georgia production)"
   },
   {
    "festival": "hollyshorts",
@@ -12942,7 +12942,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Live Action, Animation, Documentary, Student, Bollywood Shorts"
+   "note": "For short live action, animation, documentaries, student films and Bollywood shorts"
   },
   {
    "festival": "galway-fleadh",
@@ -13086,7 +13086,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Documentary"
+   "note": "For short documentaries"
   },
   {
    "festival": "run-shoot-filmworks",
@@ -13107,7 +13107,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "run-shoot-filmworks",
@@ -13127,7 +13127,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Film"
+   "note": "For short films"
   },
   {
    "festival": "run-shoot-filmworks",
@@ -13147,7 +13147,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Feature Film"
+   "note": "For feature films"
   },
   {
    "festival": "bronzelens",
@@ -13170,7 +13170,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Feature: Georgia Production, Short Film: Georgia Production, Short Film: Student, Documentary: Georgia Production, Short Documentary: Georgia Production"
+   "note": "For features (Georgia production), short films (Georgia production), short films (student), documentaries (Georgia production) and short documentaries (Georgia production)"
   },
   {
    "festival": "bronzelens",
@@ -13192,7 +13192,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Feature: Standard, Short Film: Standard, Documentary: Standard, Short Documentary: Standard, International Feature"
+   "note": "For features (standard), short films (standard), documentaries (standard), short documentaries (standard) and international features"
   },
   {
    "festival": "locarno",
@@ -13288,7 +13288,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: K-12 Student Short"
+   "note": "For K-12 student shorts"
   },
   {
    "festival": "sidewalk",
@@ -13309,7 +13309,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Collegiate+ Student Short"
+   "note": "For Collegiate+ student shorts"
   },
   {
    "festival": "sidewalk",
@@ -13331,7 +13331,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Feature, Documentary Feature, Animated Feature"
+   "note": "For narrative features, documentary features and animated features"
   },
   {
    "festival": "sidewalk",
@@ -13353,7 +13353,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "new-hampshire",
@@ -13436,7 +13436,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Live Action, Animation, Documentary, Student, Bollywood Shorts"
+   "note": "For short live action, animation, documentaries, student films and Bollywood shorts"
   },
   {
    "festival": "exit-6",
@@ -13505,7 +13505,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Special Student Deadline: K-12 Student Short"
+   "note": "For K-12 student shorts; the festival calls this its “Special Student Deadline”"
   },
   {
    "festival": "sidewalk",
@@ -13525,7 +13525,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Special Student Deadline: Collegiate+ Student Short"
+   "note": "For Collegiate+ student shorts; the festival calls this its “Special Student Deadline”"
   },
   {
    "festival": "tirana",
@@ -13602,7 +13602,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Short Live Action, Animation, Documentary, Student, Bollywood Shorts"
+   "note": "For short live action, animation, documentaries, student films and Bollywood shorts"
   },
   {
    "festival": "new-hampshire",
@@ -13771,7 +13771,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Regular Deadline (FilmFreeway), Jul 1, 2027"
+   "note": "Entries through FilmFreeway close July 1, 2027"
   },
   {
    "festival": "santa-fe",
@@ -14072,7 +14072,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Off the Screen Feature (Performance and Installation)"
+   "note": "For Off the Screen features (performance and installation)"
   },
   {
    "festival": "ann-arbor",
@@ -14095,7 +14095,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Experimental (Feature), Experimental Narrative (Feature), Experimental Documentary (Feature), Experimental Animation (Feature); early pricing limited to the first 800 submissions"
+   "note": "For experimental films (feature), experimental narratives (feature), experimental documentaries (feature) and experimental animation (feature); early pricing limited to the first 800 submissions"
   },
   {
    "festival": "ann-arbor",
@@ -14118,7 +14118,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Experimental (Short), Experimental Narrative (Short), Experimental Documentary (Short), Experimental Animation (Short); early pricing limited to the first 800 submissions"
+   "note": "For experimental films (short), experimental narratives (short), experimental documentaries (short) and experimental animation (short); early pricing limited to the first 800 submissions"
   },
   {
    "festival": "ann-arbor",
@@ -14138,7 +14138,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Off the Screen Short (Performance and Installation)"
+   "note": "For Off the Screen shorts (performance and installation)"
   },
   {
    "festival": "ann-arbor",
@@ -14161,7 +14161,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Experimental (Short), Experimental Narrative (Short), Experimental Documentary (Short), Experimental Animation (Short)"
+   "note": "For experimental films (short), experimental narratives (short), experimental documentaries (short) and experimental animation (short)"
   },
   {
    "festival": "ann-arbor",
@@ -14181,7 +14181,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Off the Screen Feature (Performance and Installation)"
+   "note": "For Off the Screen features (performance and installation)"
   },
   {
    "festival": "ann-arbor",
@@ -14201,7 +14201,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Off the Screen Short (Performance and Installation)"
+   "note": "For Off the Screen shorts (performance and installation)"
   },
   {
    "festival": "ann-arbor",
@@ -14224,7 +14224,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Experimental (Feature), Experimental Narrative (Feature), Experimental Documentary (Feature), Experimental Animation (Feature)"
+   "note": "For experimental films (feature), experimental narratives (feature), experimental documentaries (feature) and experimental animation (feature)"
   },
   {
    "festival": "ann-arbor",
@@ -14247,7 +14247,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Experimental (Short), Experimental Narrative (Short), Experimental Documentary (Short), Experimental Animation (Short)"
+   "note": "For experimental films (short), experimental narratives (short), experimental documentaries (short) and experimental animation (short)"
   },
   {
    "festival": "ann-arbor",
@@ -14270,7 +14270,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Experimental (Feature), Experimental Narrative (Feature), Experimental Documentary (Feature), Experimental Animation (Feature)"
+   "note": "For experimental films (feature), experimental narratives (feature), experimental documentaries (feature) and experimental animation (feature)"
   },
   {
    "festival": "ann-arbor",
@@ -14293,7 +14293,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Experimental (Feature), Experimental Narrative (Feature), Experimental Documentary (Feature), Experimental Animation (Feature)"
+   "note": "For experimental films (feature), experimental narratives (feature), experimental documentaries (feature) and experimental animation (feature)"
   },
   {
    "festival": "ann-arbor",
@@ -14316,7 +14316,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Experimental (Short), Experimental Narrative (Short), Experimental Documentary (Short), Experimental Animation (Short)"
+   "note": "For experimental films (short), experimental narratives (short), experimental documentaries (short) and experimental animation (short)"
   },
   {
    "festival": "aspen",
@@ -14338,7 +14338,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Animation, Documentary, Student"
+   "note": "For animation, documentaries and student films"
   },
   {
    "festival": "aspen",
@@ -14360,7 +14360,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Animation, Documentary, Student"
+   "note": "For animation, documentaries and student films"
   },
   {
    "festival": "aspen",
@@ -14382,7 +14382,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Animation, Documentary, Student"
+   "note": "For animation, documentaries and student films"
   },
   {
    "festival": "atlanta",
@@ -14403,7 +14403,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Hella Early Deadline: Experimental Short"
+   "note": "For experimental shorts; the festival calls this its “Hella Early Deadline”"
   },
   {
    "festival": "atlanta",
@@ -14424,7 +14424,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Hella Early Deadline: Narrative Short, Documentary Short"
+   "note": "For narrative shorts and documentary shorts; the festival calls this its “Hella Early Deadline”"
   },
   {
    "festival": "atlanta",
@@ -14445,7 +14445,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Hella Early Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features; the festival calls this its “Hella Early Deadline”"
   },
   {
    "festival": "atlanta",
@@ -14466,7 +14466,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Hella Early Deadline: Animated Short"
+   "note": "For animated shorts; the festival calls this its “Hella Early Deadline”"
   },
   {
    "festival": "atlanta",
@@ -14487,7 +14487,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Experimental Short"
+   "note": "For experimental shorts"
   },
   {
    "festival": "atlanta",
@@ -14507,7 +14507,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Narrative Short"
+   "note": "For narrative shorts"
   },
   {
    "festival": "atlanta",
@@ -14528,7 +14528,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Documentary Short"
+   "note": "For documentary shorts"
   },
   {
    "festival": "atlanta",
@@ -14549,7 +14549,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "atlanta",
@@ -14570,7 +14570,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Animated Short"
+   "note": "For animated shorts"
   },
   {
    "festival": "atlanta",
@@ -14590,7 +14590,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature"
+   "note": "For narrative features"
   },
   {
    "festival": "atlanta",
@@ -14610,7 +14610,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Short"
+   "note": "For narrative shorts"
   },
   {
    "festival": "atlanta",
@@ -14631,7 +14631,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Short"
+   "note": "For documentary shorts"
   },
   {
    "festival": "atlanta",
@@ -14652,7 +14652,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Experimental Short"
+   "note": "For experimental shorts"
   },
   {
    "festival": "atlanta",
@@ -14673,7 +14673,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "atlanta",
@@ -14694,7 +14694,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Animated Short"
+   "note": "For animated shorts"
   },
   {
    "festival": "atlanta",
@@ -14715,7 +14715,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "atlanta",
@@ -14735,7 +14735,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short"
+   "note": "For narrative shorts"
   },
   {
    "festival": "atlanta",
@@ -14755,7 +14755,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature"
+   "note": "For narrative features"
   },
   {
    "festival": "atlanta",
@@ -14776,7 +14776,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Experimental Short"
+   "note": "For experimental shorts"
   },
   {
    "festival": "atlanta",
@@ -14798,7 +14798,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Short, Animated Short"
+   "note": "For documentary shorts and animated shorts"
   },
   {
    "festival": "atlanta",
@@ -14812,7 +14812,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Extended Deadline"
+   "note": "Extended entries close"
   },
   {
    "festival": "austin",
@@ -14887,7 +14887,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "New Year Submissions: WTF Shorts Category"
+   "note": "For WTF shorts category; the festival calls this its “New Year Submissions”"
   },
   {
    "festival": "beirut",
@@ -14906,7 +14906,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "New Year Submissions: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs); the festival calls this its “New Year Submissions”"
   },
   {
    "festival": "beirut",
@@ -14928,7 +14928,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "New Year Submissions: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition; the festival calls this its “New Year Submissions”"
   },
   {
    "festival": "beirut",
@@ -14950,7 +14950,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "New Year Submissions: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition; the festival calls this its “New Year Submissions”"
   },
   {
    "festival": "beirut",
@@ -14970,7 +14970,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlier than an Earlybird: WTF Shorts Category"
+   "note": "For WTF shorts category; the festival calls this its “Earlier than an Earlybird”"
   },
   {
    "festival": "beirut",
@@ -14990,7 +14990,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlier than an Earlybird: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs); the festival calls this its “Earlier than an Earlybird”"
   },
   {
    "festival": "beirut",
@@ -15013,7 +15013,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlier than an Earlybird: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition; the festival calls this its “Earlier than an Earlybird”"
   },
   {
    "festival": "beirut",
@@ -15036,7 +15036,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlier than an Earlybird: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition; the festival calls this its “Earlier than an Earlybird”"
   },
   {
    "festival": "beirut",
@@ -15056,7 +15056,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Submissions: WTF Shorts Category"
+   "note": "For WTF shorts category"
   },
   {
    "festival": "beirut",
@@ -15076,7 +15076,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Submissions: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs)"
   },
   {
    "festival": "beirut",
@@ -15099,7 +15099,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Submissions: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition"
   },
   {
    "festival": "beirut",
@@ -15122,7 +15122,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Submissions: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition"
   },
   {
    "festival": "beirut",
@@ -15141,7 +15141,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Spring Submissions: WTF Shorts Category"
+   "note": "For WTF shorts category; the festival calls this its “Spring Submissions”"
   },
   {
    "festival": "beirut",
@@ -15160,7 +15160,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Spring Submissions: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs); the festival calls this its “Spring Submissions”"
   },
   {
    "festival": "beirut",
@@ -15182,7 +15182,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Spring Submissions: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition; the festival calls this its “Spring Submissions”"
   },
   {
    "festival": "beirut",
@@ -15204,7 +15204,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Spring Submissions: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition; the festival calls this its “Spring Submissions”"
   },
   {
    "festival": "beirut",
@@ -15223,7 +15223,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Active Submitters: WTF Shorts Category"
+   "note": "For WTF shorts category; the festival calls this its “Active Submitters”"
   },
   {
    "festival": "beirut",
@@ -15242,7 +15242,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Active Submitters: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs); the festival calls this its “Active Submitters”"
   },
   {
    "festival": "beirut",
@@ -15264,7 +15264,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Active Submitters: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition; the festival calls this its “Active Submitters”"
   },
   {
    "festival": "beirut",
@@ -15286,7 +15286,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Active Submitters: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition; the festival calls this its “Active Submitters”"
   },
   {
    "festival": "beirut",
@@ -15305,7 +15305,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Midway to the Festival Deadline: WTF Shorts Category"
+   "note": "For WTF shorts category; the festival calls this its “Midway to the Festival Deadline”"
   },
   {
    "festival": "beirut",
@@ -15324,7 +15324,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Midway to the Festival Deadline: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs); the festival calls this its “Midway to the Festival Deadline”"
   },
   {
    "festival": "beirut",
@@ -15346,7 +15346,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Midway to the Festival Deadline: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition; the festival calls this its “Midway to the Festival Deadline”"
   },
   {
    "festival": "beirut",
@@ -15368,7 +15368,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Midway to the Festival Deadline: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition; the festival calls this its “Midway to the Festival Deadline”"
   },
   {
    "festival": "beirut",
@@ -15388,7 +15388,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Summer Submissions: WTF Shorts Category"
+   "note": "For WTF shorts category; the festival calls this its “Summer Submissions”"
   },
   {
    "festival": "beirut",
@@ -15408,7 +15408,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Summer Submissions: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs); the festival calls this its “Summer Submissions”"
   },
   {
    "festival": "beirut",
@@ -15431,7 +15431,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Summer Submissions: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition; the festival calls this its “Summer Submissions”"
   },
   {
    "festival": "beirut",
@@ -15454,7 +15454,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Summer Submissions: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition; the festival calls this its “Summer Submissions”"
   },
   {
    "festival": "beirut",
@@ -15474,7 +15474,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs)"
   },
   {
    "festival": "beirut",
@@ -15494,7 +15494,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: WTF Shorts Category"
+   "note": "For WTF shorts category"
   },
   {
    "festival": "beirut",
@@ -15517,7 +15517,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition"
   },
   {
    "festival": "beirut",
@@ -15540,7 +15540,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition"
   },
   {
    "festival": "beirut",
@@ -15560,7 +15560,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: WTF Shorts Category"
+   "note": "For WTF shorts category"
   },
   {
    "festival": "beirut",
@@ -15580,7 +15580,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Beirut Seeds Competition - Lebanese Students and Amateurs"
+   "note": "For Beirut Seeds competition (Lebanese students and amateurs)"
   },
   {
    "festival": "beirut",
@@ -15603,7 +15603,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition"
   },
   {
    "festival": "beirut",
@@ -15626,7 +15626,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Lebanese Independent Short Live Action (Fiction) Film Competition, Lebanese Independent Short Documentary Competition, Lebanese Independent Short Animation Competition, Lebanese Independent Short Experimental Category, Lebanese Independent Short Web / New Media Competition"
+   "note": "For Lebanese independent short live action (fiction) film competition, Lebanese independent short documentary competition, Lebanese independent short animation competition, Lebanese independent short experimental category and Lebanese independent short web / new media competition"
   },
   {
    "festival": "beirut",
@@ -15646,7 +15646,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: WTF Shorts Category"
+   "note": "For WTF shorts category"
   },
   {
    "festival": "beirut",
@@ -15669,7 +15669,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: International Short Live Action (Fiction) Film Competition, International Short Documentary Competition, International Short Animation Competition, International Short Experimental Competition, International Short Web / New Media Competition"
+   "note": "For international short live action (fiction) film competition, international short documentary competition, international short animation competition, international short experimental competition and international short web / new media competition"
   },
   {
    "festival": "berlin-gate",
@@ -15872,7 +15872,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Short Films"
+   "note": "For short films"
   },
   {
    "festival": "chicago",
@@ -15894,7 +15894,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Feature Length Narratives (Student Fee), Feature Length Documentaries (Student Fee)"
+   "note": "For feature length narratives (student fee) and feature length documentaries (student fee)"
   },
   {
    "festival": "chicago",
@@ -15915,7 +15915,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Feature Length Narratives, Feature Length Documentaries"
+   "note": "For feature length narratives and feature length documentaries"
   },
   {
    "festival": "chicago",
@@ -15936,7 +15936,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Short Films (Student Fee)"
+   "note": "For short films (student fee)"
   },
   {
    "festival": "chicago",
@@ -15958,7 +15958,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Feature Length Narratives (Student Fee), Feature Length Documentaries (Student Fee)"
+   "note": "For feature length narratives (student fee) and feature length documentaries (student fee)"
   },
   {
    "festival": "chicago",
@@ -15978,7 +15978,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Films"
+   "note": "For short films"
   },
   {
    "festival": "chicago",
@@ -15999,7 +15999,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Feature Length Narratives, Feature Length Documentaries"
+   "note": "For feature length narratives and feature length documentaries"
   },
   {
    "festival": "chicago",
@@ -16020,7 +16020,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Films (Student Fee)"
+   "note": "For short films (student fee)"
   },
   {
    "festival": "chicago",
@@ -16043,7 +16043,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Feature Length Narratives (Student Fee), Feature Length Documentaries (Student Fee), Short Films"
+   "note": "For feature length narratives (student fee), feature length documentaries (student fee) and short films"
   },
   {
    "festival": "chicago",
@@ -16064,7 +16064,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Films (Student Fee)"
+   "note": "For short films (student fee)"
   },
   {
    "festival": "chicago",
@@ -16085,7 +16085,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Feature Length Narratives, Feature Length Documentaries"
+   "note": "For feature length narratives and feature length documentaries"
   },
   {
    "festival": "cinanima-animated-espinho",
@@ -16105,7 +16105,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Deadline: INTERNATIONAL COMPETITION - Short Films, INTERNATIONAL COMPETITION - Feature Films"
+   "note": "For international competition (short films) and international competition (feature films)"
   },
   {
    "festival": "cinequest",
@@ -16127,7 +16127,7 @@
     "note": "college students; high school students $25"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: College Student Shorts and High School Student Shorts"
+   "note": "For college student shorts and high school student shorts"
   },
   {
    "festival": "cinequest",
@@ -16148,7 +16148,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+   "note": "For comedy, dramatic, thriller/fantasy/sci-fi/horror, New Visions, Global Landscapes and documentary feature competitions"
   },
   {
    "festival": "cinequest",
@@ -16170,7 +16170,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
+   "note": "For short film competition (general, comedy, dramatic, animation, thriller/fantasy/sci-fi/horror, documentary, Maverick) and films for families"
   },
   {
    "festival": "cinequest",
@@ -16192,7 +16192,7 @@
     "note": "college students; high school students $35"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: College Student Shorts and High School Student Shorts"
+   "note": "For college student shorts and high school student shorts"
   },
   {
    "festival": "cinequest",
@@ -16213,7 +16213,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+   "note": "For comedy, dramatic, thriller/fantasy/sci-fi/horror, New Visions, Global Landscapes and documentary feature competitions"
   },
   {
    "festival": "cinequest",
@@ -16235,7 +16235,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
+   "note": "For short film competition (general, comedy, dramatic, animation, thriller/fantasy/sci-fi/horror, documentary, Maverick) and films for families"
   },
   {
    "festival": "cinequest",
@@ -16257,7 +16257,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
+   "note": "For short film competition (general, comedy, dramatic, animation, thriller/fantasy/sci-fi/horror, documentary, Maverick) and films for families"
   },
   {
    "festival": "cinequest",
@@ -16279,7 +16279,7 @@
     "note": "college students; high school students $40"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: College Student Shorts and High School Student Shorts"
+   "note": "For college student shorts and high school student shorts"
   },
   {
    "festival": "cinequest",
@@ -16300,7 +16300,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+   "note": "For comedy, dramatic, thriller/fantasy/sci-fi/horror, New Visions, Global Landscapes and documentary feature competitions"
   },
   {
    "festival": "cinequest",
@@ -16322,7 +16322,7 @@
     "note": "college students; high school students $50"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: College Student Shorts and High School Student Shorts"
+   "note": "For college student shorts and high school student shorts"
   },
   {
    "festival": "cinequest",
@@ -16343,7 +16343,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Comedy, Dramatic, Thriller/Fantasy/Sci-Fi/Horror, New Visions, Global Landscapes and Documentary Feature Competitions"
+   "note": "For comedy, dramatic, thriller/fantasy/sci-fi/horror, New Visions, Global Landscapes and documentary feature competitions"
   },
   {
    "festival": "cinequest",
@@ -16365,7 +16365,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Short Film Competition (General, Comedy, Dramatic, Animation, Thriller/Fantasy/Sci-Fi/Horror, Documentary, Maverick) and Films for Families"
+   "note": "For short film competition (general, comedy, dramatic, animation, thriller/fantasy/sci-fi/horror, documentary, Maverick) and films for families"
   },
   {
    "festival": "clermont-ferrand",
@@ -16467,7 +16467,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Documentary Shorts, Narrative Shorts, Other Shorts"
+   "note": "For documentary shorts, narrative shorts and other shorts"
   },
   {
    "festival": "cucalorus",
@@ -16488,7 +16488,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Narrative Features, Documentary Features"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "cucalorus",
@@ -16509,7 +16509,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Shorts, Narrative Shorts, Other Shorts"
+   "note": "For documentary shorts, narrative shorts and other shorts"
   },
   {
    "festival": "cucalorus",
@@ -16530,7 +16530,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Features"
+   "note": "For documentary features"
   },
   {
    "festival": "cucalorus",
@@ -16550,7 +16550,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Features"
+   "note": "For narrative features"
   },
   {
    "festival": "cucalorus",
@@ -16571,7 +16571,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Documentary Shorts, Narrative Shorts, Other Shorts"
+   "note": "For documentary shorts, narrative shorts and other shorts"
   },
   {
    "festival": "cucalorus",
@@ -16592,7 +16592,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Documentary Features"
+   "note": "For documentary features"
   },
   {
    "festival": "cucalorus",
@@ -16612,7 +16612,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Features"
+   "note": "For narrative features"
   },
   {
    "festival": "dances-with-films-ny",
@@ -16850,7 +16850,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Shorts (Main Slate)"
+   "note": "For shorts (Main Slate)"
   },
   {
    "festival": "doc-nyc",
@@ -16871,7 +16871,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Features (Main Slate)"
+   "note": "For features (Main Slate)"
   },
   {
    "festival": "doc-nyc",
@@ -16892,7 +16892,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Spring Deadline: Shorts (Main Slate)"
+   "note": "For shorts (Main Slate); the festival calls this its “Spring Deadline”"
   },
   {
    "festival": "doc-nyc",
@@ -16913,7 +16913,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Spring Deadline: Features (Main Slate)"
+   "note": "For features (Main Slate); the festival calls this its “Spring Deadline”"
   },
   {
    "festival": "doc-nyc",
@@ -16934,7 +16934,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Features (Main Slate)"
+   "note": "For features (Main Slate)"
   },
   {
    "festival": "doc-nyc",
@@ -16955,7 +16955,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Shorts (Main Slate)"
+   "note": "For shorts (Main Slate)"
   },
   {
    "festival": "doc-nyc",
@@ -16976,7 +16976,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "FINAL DEADLINE: Shorts (Main Slate)"
+   "note": "For shorts (Main Slate)"
   },
   {
    "festival": "doc-nyc",
@@ -16997,7 +16997,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "FINAL DEADLINE: Features (Main Slate)"
+   "note": "For features (Main Slate)"
   },
   {
    "festival": "doc-nyc",
@@ -17017,7 +17017,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short List: Shorts"
+   "note": "For Short List (shorts)"
   },
   {
    "festival": "doc-nyc",
@@ -17038,7 +17038,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short List: Features, Winner's Circle (Features Only)"
+   "note": "For Short List (features) and Winner's Circle (features only)"
   },
   {
    "festival": "doclisboa",
@@ -17176,7 +17176,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Short Films"
+   "note": "For short films"
   },
   {
    "festival": "downtown-nyc",
@@ -17196,7 +17196,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Feature Films"
+   "note": "For feature films"
   },
   {
    "festival": "downtown-nyc",
@@ -17216,7 +17216,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Feature Films"
+   "note": "For feature films"
   },
   {
    "festival": "downtown-nyc",
@@ -17236,7 +17236,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Short Films"
+   "note": "For short films"
   },
   {
    "festival": "downtown-nyc",
@@ -17256,7 +17256,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Short Films"
+   "note": "For short films"
   },
   {
    "festival": "downtown-nyc",
@@ -17276,7 +17276,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Feature Films"
+   "note": "For feature films"
   },
   {
    "festival": "drama",
@@ -17348,7 +17348,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird (features, over 30 minutes)"
+   "note": "For features, over 30 minutes"
   },
   {
    "festival": "edinburgh",
@@ -17368,7 +17368,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird (shorts, 30 minutes or under)"
+   "note": "For shorts, 30 minutes or under"
   },
   {
    "festival": "edinburgh",
@@ -17388,7 +17388,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular (features, over 30 minutes)"
+   "note": "For features, over 30 minutes"
   },
   {
    "festival": "edinburgh",
@@ -17408,7 +17408,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular (shorts, 30 minutes or under)"
+   "note": "For shorts, 30 minutes or under"
   },
   {
    "festival": "edinburgh",
@@ -17428,7 +17428,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late (shorts, 30 minutes or under)"
+   "note": "For shorts, 30 minutes or under"
   },
   {
    "festival": "edinburgh",
@@ -17448,7 +17448,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late (features, over 30 minutes)"
+   "note": "For features, over 30 minutes"
   },
   {
    "festival": "edinburgh",
@@ -17468,7 +17468,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended (features, over 30 minutes)"
+   "note": "For features, over 30 minutes"
   },
   {
    "festival": "edinburgh",
@@ -17488,7 +17488,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended (shorts, 30 minutes or under)"
+   "note": "For shorts, 30 minutes or under"
   },
   {
    "festival": "energacamerimage",
@@ -18675,7 +18675,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: UK short films, International Short Films, Student Short Films, Sports short films"
+   "note": "For UK short films, international short films, student short films and sports short films"
   },
   {
    "festival": "hollyshorts-london",
@@ -18697,7 +18697,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: UK short films, International Short Films, Student Short Films, Sports short films"
+   "note": "For UK short films, international short films, student short films and sports short films"
   },
   {
    "festival": "hollyshorts-london",
@@ -18719,7 +18719,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: UK short films, International Short Films, Student Short Films, Sports short films"
+   "note": "For UK short films, international short films, student short films and sports short films"
   },
   {
    "festival": "hollyshorts-london",
@@ -18741,7 +18741,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: UK short films, International Short Films, Student Short Films, Sports short films"
+   "note": "For UK short films, international short films, student short films and sports short films"
   },
   {
    "festival": "hot-springs-documentary",
@@ -19228,7 +19228,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: European Competition: ANIMATION, European Competition: DOCUMENTARY"
+   "note": "For European competition (animation) and European competition (documentary)"
   },
   {
    "festival": "leuven",
@@ -19249,7 +19249,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "International Deadline: European Competition: ANIMATION, European Competition: DOCUMENTARY"
+   "note": "For European competition (animation) and European competition (documentary); the festival calls this its “International Deadline”"
   },
   {
    "festival": "leuven",
@@ -19271,7 +19271,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Late (European) Deadline: European Competition: ANIMATION, European Competition: DOCUMENTARY"
+   "note": "For European competition (animation) and European competition (documentary); the festival calls this its “Late (European) Deadline”"
   },
   {
    "festival": "manchester-film-festival",
@@ -19414,7 +19414,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Documentary Feature (40 min or longer)"
+   "note": "For documentary features (40 min or longer)"
   },
   {
    "festival": "new-orleans",
@@ -19435,7 +19435,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Documentary Short (under 40 min)"
+   "note": "For documentary shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19455,7 +19455,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Short (under 40 min)"
+   "note": "For narrative shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19476,7 +19476,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Experimental Short (30 min or less)"
+   "note": "For experimental shorts (30 min or less)"
   },
   {
    "festival": "new-orleans",
@@ -19497,7 +19497,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Animated Short (under 40 min)"
+   "note": "For animated shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19517,7 +19517,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Feature (40 min or longer)"
+   "note": "For narrative features (40 min or longer)"
   },
   {
    "festival": "new-orleans",
@@ -19537,7 +19537,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Short (under 40 min)"
+   "note": "For narrative shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19558,7 +19558,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Experimental Short (30 min or less)"
+   "note": "For experimental shorts (30 min or less)"
   },
   {
    "festival": "new-orleans",
@@ -19579,7 +19579,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Short (under 40 min)"
+   "note": "For documentary shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19599,7 +19599,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature (40 min or longer)"
+   "note": "For narrative features (40 min or longer)"
   },
   {
    "festival": "new-orleans",
@@ -19620,7 +19620,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Animated Short (under 40 min)"
+   "note": "For animated shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19641,7 +19641,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Feature (40 min or longer)"
+   "note": "For documentary features (40 min or longer)"
   },
   {
    "festival": "new-orleans",
@@ -19661,7 +19661,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short (under 40 min)"
+   "note": "For narrative shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19682,7 +19682,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Experimental Short (30 min or less)"
+   "note": "For experimental shorts (30 min or less)"
   },
   {
    "festival": "new-orleans",
@@ -19703,7 +19703,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Short (under 40 min)"
+   "note": "For documentary shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19723,7 +19723,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature (40 min or longer)"
+   "note": "For narrative features (40 min or longer)"
   },
   {
    "festival": "new-orleans",
@@ -19744,7 +19744,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Animated Short (under 40 min)"
+   "note": "For animated shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19765,7 +19765,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature (40 min or longer)"
+   "note": "For documentary features (40 min or longer)"
   },
   {
    "festival": "new-orleans",
@@ -19786,7 +19786,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Documentary Short (under 40 min)"
+   "note": "For documentary shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19806,7 +19806,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Short (under 40 min)"
+   "note": "For narrative shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19827,7 +19827,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Experimental Short (30 min or less)"
+   "note": "For experimental shorts (30 min or less)"
   },
   {
    "festival": "new-orleans",
@@ -19848,7 +19848,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Animated Short (under 40 min)"
+   "note": "For animated shorts (under 40 min)"
   },
   {
    "festival": "new-orleans",
@@ -19868,7 +19868,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Feature (40 min or longer)"
+   "note": "For narrative features (40 min or longer)"
   },
   {
    "festival": "new-orleans",
@@ -19889,7 +19889,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Documentary Feature (40 min or longer)"
+   "note": "For documentary features (40 min or longer)"
   },
   {
    "festival": "norwich",
@@ -19966,7 +19966,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline (Gold USD 35)"
+   "note": "Earlybird entries close (Gold USD 35)"
   },
   {
    "festival": "nouveau-cinema",
@@ -19987,7 +19987,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline (FilmFreeway Gold USD 40)"
+   "note": "Earlybird entries close (FilmFreeway Gold USD 40)"
   },
   {
    "festival": "nouveau-cinema",
@@ -20008,7 +20008,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline (Gold USD 40)"
+   "note": "Regular entries close (Gold USD 40)"
   },
   {
    "festival": "nouveau-cinema",
@@ -20029,7 +20029,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline (Gold USD 45)"
+   "note": "Regular entries close (Gold USD 45)"
   },
   {
    "festival": "nouveau-cinema",
@@ -20050,7 +20050,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Last minute Deadline (Gold USD 49.50)"
+   "note": "The festival calls this its “Last minute Deadline” (Gold USD 49.50)"
   },
   {
    "festival": "nouveau-cinema",
@@ -20071,7 +20071,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Last minute Deadline (Gold USD 54)"
+   "note": "The festival calls this its “Last minute Deadline” (Gold USD 54)"
   },
   {
    "festival": "nouveau-cinema",
@@ -20092,7 +20092,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline (Gold USD 54)"
+   "note": "Extended entries close (Gold USD 54)"
   },
   {
    "festival": "nouveau-cinema",
@@ -20113,7 +20113,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline (Gold USD 58)"
+   "note": "Extended entries close (Gold USD 58)"
   },
   {
    "festival": "ojai",
@@ -20134,7 +20134,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "ojai",
@@ -20156,7 +20156,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Narrative Short, Documentary Short, Animation"
+   "note": "For narrative shorts, documentary shorts and animation"
   },
   {
    "festival": "ojai",
@@ -20177,7 +20177,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "ojai",
@@ -20199,7 +20199,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Short, Documentary Short, Animation"
+   "note": "For narrative shorts, documentary shorts and animation"
   },
   {
    "festival": "ojai",
@@ -20220,7 +20220,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "ojai",
@@ -20242,7 +20242,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short, Documentary Short, Animation"
+   "note": "For narrative shorts, documentary shorts and animation"
   },
   {
    "festival": "ojai",
@@ -20264,7 +20264,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Short, Documentary Short, Animation"
+   "note": "For narrative shorts, documentary shorts and animation"
   },
   {
    "festival": "ojai",
@@ -20285,7 +20285,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Feature, Documentary Feature"
+   "note": "For narrative features and documentary features"
   },
   {
    "festival": "oldenburg",
@@ -20475,7 +20475,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi) and experimental films (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20495,7 +20495,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20516,7 +20516,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Short Films, STUDENT PROJECTS - Feature Films"
+   "note": "For international (short films) and student projects (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20535,7 +20535,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Feature Films"
+   "note": "For international (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20554,7 +20554,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Feature Films"
+   "note": "For Oregon-made films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20576,7 +20576,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20597,7 +20597,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: FEATURE FILMS, ANIMATION - Short Films, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films, animation (short films) and online film festival (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20616,7 +20616,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: SHORT FILMS, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films and online film festival (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20636,7 +20636,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*EARLY BIRD DEADLINE*: FEATURE FILMS, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films and online film festival (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -20656,7 +20656,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*EARLY BIRD DEADLINE*: INTERNATIONAL - Feature Films"
+   "note": "For international (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -20679,7 +20679,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*EARLY BIRD DEADLINE*: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -20700,7 +20700,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*EARLY BIRD DEADLINE*: ANIMATION - Short Films"
+   "note": "For animation (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -20722,7 +20722,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*EARLY BIRD DEADLINE*: DOCUMENTARY - Short Films, INTERNATIONAL - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films), international (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi) and experimental films (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -20743,7 +20743,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*EARLY BIRD DEADLINE*: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -20765,7 +20765,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*EARLY BIRD DEADLINE*: SHORT FILMS, OREGON-MADE FILMS - Feature Films, STUDENT PROJECTS - Feature Films, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films, Oregon-made films (feature films), student projects (feature films) and online film festival (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -20786,7 +20786,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi) and experimental films (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20806,7 +20806,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20827,7 +20827,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Short Films, STUDENT PROJECTS - Feature Films"
+   "note": "For international (short films) and student projects (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20846,7 +20846,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Feature Films"
+   "note": "For international (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20865,7 +20865,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Feature Films"
+   "note": "For Oregon-made films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20887,7 +20887,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20908,7 +20908,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: FEATURE FILMS, ANIMATION - Short Films, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films, animation (short films) and online film festival (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20927,7 +20927,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: SHORT FILMS, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films and online film festival (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -20947,7 +20947,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SUBMISSION DEADLINE*: OREGON-MADE FILMS - Feature Films, STUDENT PROJECTS - Feature Films"
+   "note": "For Oregon-made films (feature films) and student projects (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -20967,7 +20967,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SUBMISSION DEADLINE*: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -20986,7 +20986,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SUBMISSION DEADLINE*: FEATURE FILMS, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films and online film festival (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21008,7 +21008,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SUBMISSION DEADLINE*: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, INTERNATIONAL - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), international (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21030,7 +21030,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SUBMISSION DEADLINE*: SHORT FILMS, DOCUMENTARY - Short Films, ANIMATION - Short Films, INTERNATIONAL - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films, documentaries (short films), animation (short films), international (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi), experimental films (short films) and online film festival (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -21051,7 +21051,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi) and experimental films (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21071,7 +21071,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21092,7 +21092,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Short Films, STUDENT PROJECTS - Feature Films"
+   "note": "For international (short films) and student projects (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21111,7 +21111,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Feature Films"
+   "note": "For international (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21130,7 +21130,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Feature Films"
+   "note": "For Oregon-made films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21152,7 +21152,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21173,7 +21173,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: FEATURE FILMS, ANIMATION - Short Films, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films, animation (short films) and online film festival (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21192,7 +21192,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: SHORT FILMS, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films and online film festival (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21212,7 +21212,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SPRING EXTENSION DEADLINE*: EXPERIMENTAL FILMS - Short Films"
+   "note": "For experimental films (short films); the festival calls this its “Spring Extension Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21232,7 +21232,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SPRING EXTENSION DEADLINE*: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films); the festival calls this its “Spring Extension Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21251,7 +21251,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SPRING EXTENSION DEADLINE*: FEATURE FILMS, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films and online film festival (feature films); the festival calls this its “Spring Extension Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21273,7 +21273,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SPRING EXTENSION DEADLINE*: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, INTERNATIONAL - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), international (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films); the festival calls this its “Spring Extension Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21296,7 +21296,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*SPRING EXTENSION DEADLINE*: SHORT FILMS, DOCUMENTARY - Short Films, ANIMATION - Short Films, INTERNATIONAL - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, OREGON-MADE FILMS - Feature Films, STUDENT PROJECTS - Feature Films, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films, documentaries (short films), animation (short films), international (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi), Oregon-made films (feature films), student projects (feature films) and online film festival (short films); the festival calls this its “Spring Extension Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21317,7 +21317,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi) and experimental films (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21337,7 +21337,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21358,7 +21358,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Short Films, STUDENT PROJECTS - Feature Films"
+   "note": "For international (short films) and student projects (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21377,7 +21377,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Feature Films"
+   "note": "For international (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21396,7 +21396,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Feature Films"
+   "note": "For Oregon-made films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21418,7 +21418,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21439,7 +21439,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: FEATURE FILMS, ANIMATION - Short Films, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films, animation (short films) and online film festival (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21458,7 +21458,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: SHORT FILMS, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films and online film festival (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21481,7 +21481,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*LATE SUBMISSION DEADLINE: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, INTERNATIONAL - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), international (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21504,7 +21504,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*LATE SUBMISSION DEADLINE: DOCUMENTARY - Short Films, ANIMATION - Short Films, INTERNATIONAL - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films), animation (short films), international (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi) and experimental films (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -21524,7 +21524,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*LATE SUBMISSION DEADLINE: SHORT FILMS, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films and online film festival (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -21545,7 +21545,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*LATE SUBMISSION DEADLINE: OREGON-MADE FILMS - Feature Films, STUDENT PROJECTS - Feature Films"
+   "note": "For Oregon-made films (feature films) and student projects (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21566,7 +21566,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*LATE SUBMISSION DEADLINE: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -21586,7 +21586,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*LATE SUBMISSION DEADLINE: FEATURE FILMS, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films and online film festival (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21607,7 +21607,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films), drama (short films), comedy (short films), genre short films (horror/sci-fi) and experimental films (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21627,7 +21627,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21648,7 +21648,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Short Films, STUDENT PROJECTS - Feature Films"
+   "note": "For international (short films) and student projects (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21667,7 +21667,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: INTERNATIONAL - Feature Films"
+   "note": "For international (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21686,7 +21686,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: OREGON-MADE FILMS - Feature Films"
+   "note": "For Oregon-made films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21708,7 +21708,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, DRAMA - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), drama (feature films), comedy (feature films), genre feature films (horror/sci-fi) and experimental films (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21729,7 +21729,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: FEATURE FILMS, ANIMATION - Short Films, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films, animation (short films) and online film festival (feature films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21748,7 +21748,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "CALL TO ENTRY: Discount Deadline: SHORT FILMS, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films and online film festival (short films); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "oregon-independent",
@@ -21769,7 +21769,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: OREGON-MADE FILMS - Feature Films, STUDENT PROJECTS - Feature Films"
+   "note": "For Oregon-made films (feature films) and student projects (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21790,7 +21790,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: ANIMATION - Short Films, INTERNATIONAL - Short Films, DRAMA - Short Films, COMEDY - Short Films, GENRE (Horror/SciFi) - Short Films"
+   "note": "For animation (short films), international (short films), drama (short films), comedy (short films) and genre short films (horror/sci-fi)"
   },
   {
    "festival": "oregon-independent",
@@ -21811,7 +21811,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: DRAMA - Feature Films, EXPERIMENTAL FILMS - Feature Films"
+   "note": "For drama (feature films) and experimental films (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21831,7 +21831,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: SHORT FILMS, ONLINE FILM FESTIVAL - SHORT FILMS"
+   "note": "For short films and online film festival (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -21853,7 +21853,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: DOCUMENTARY - Short Films, EXPERIMENTAL FILMS - Short Films"
+   "note": "For documentaries (short films) and experimental films (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -21873,7 +21873,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: FEATURE FILMS, ONLINE FILM FESTIVAL - FEATURE FILMS"
+   "note": "For feature films and online film festival (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21893,7 +21893,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: INTERNATIONAL - Feature Films"
+   "note": "For international (feature films)"
   },
   {
    "festival": "oregon-independent",
@@ -21914,7 +21914,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: OREGON-MADE FILMS - Short Films, STUDENT PROJECTS - Short Films"
+   "note": "For Oregon-made films (short films) and student projects (short films)"
   },
   {
    "festival": "oregon-independent",
@@ -21936,7 +21936,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "*FINAL DEADLINE*: DOCUMENTARY - Feature Films, ANIMATION - Feature Films, COMEDY - Feature Films, GENRE (Horror/SciFi) - Feature Films"
+   "note": "For documentaries (feature films), animation (feature films), comedy (feature films) and genre feature films (horror/sci-fi)"
   },
   {
    "festival": "pan-african-arts",
@@ -21956,7 +21956,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early (April 15-May 14): Featurettes"
+   "note": "For featurettes (April 15-May 14)"
   },
   {
    "festival": "pan-african-arts",
@@ -21976,7 +21976,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early (April 15-May 14): Features"
+   "note": "For features (April 15-May 14)"
   },
   {
    "festival": "pan-african-arts",
@@ -21996,7 +21996,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular (May 15-July 16): Featurettes"
+   "note": "For featurettes (May 15-July 16)"
   },
   {
    "festival": "pan-african-arts",
@@ -22016,7 +22016,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular (May 15-July 16): Features"
+   "note": "For features (May 15-July 16)"
   },
   {
    "festival": "pan-african-arts",
@@ -22036,7 +22036,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late (July 17-August 16): Featurettes"
+   "note": "For featurettes (July 17-August 16)"
   },
   {
    "festival": "pan-african-arts",
@@ -22056,7 +22056,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late (July 17-August 16): Features"
+   "note": "For features (July 17-August 16)"
   },
   {
    "festival": "pan-african-arts",
@@ -22076,7 +22076,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended (August 17-Sept 16): Features"
+   "note": "For features (August 17-Sept 16)"
   },
   {
    "festival": "pan-african-arts",
@@ -22095,7 +22095,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Blk Health Comp (*Cancer only*): BLACK HEALTH IN FOCUS Short Film Competition (*CANCER FOCUSED ONLY*)"
+   "note": "For the Black Health in Focus short film competition (films about cancer only)"
   },
   {
    "festival": "poff-tallinn-black-nights",
@@ -22115,7 +22115,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Regular deadline, competitive and non-competitive feature film programmes (USD 85)"
+   "note": "For competitive and non-competitive feature film programmes (USD 85)"
   },
   {
    "festival": "poff-tallinn-black-nights",
@@ -22135,7 +22135,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Extended deadline, competitive and non-competitive feature film programmes (USD 100)"
+   "note": "For competitive and non-competitive feature film programmes (USD 100)"
   },
   {
    "festival": "poff-tallinn-black-nights",
@@ -22155,7 +22155,7 @@
     "currency": "EUR"
    },
    "fee_unknown": false,
-   "note": "Final deadline, competitive and non-competitive feature film programmes (USD 120)"
+   "note": "For competitive and non-competitive feature film programmes (USD 120)"
   },
   {
    "festival": "portland",
@@ -22174,7 +22174,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Starting Deadline: Micro Shorts (1-5m)"
+   "note": "For micro shorts (1-5m); the festival calls this its “Starting Deadline”"
   },
   {
    "festival": "portland",
@@ -22195,7 +22195,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Starting Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts; the festival calls this its “Starting Deadline”"
   },
   {
    "festival": "portland",
@@ -22217,7 +22217,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Starting Deadline: Narrative Feature, Documentary Feature, Animated Feature, Student"
+   "note": "For narrative features, documentary features, animated features and student films; the festival calls this its “Starting Deadline”"
   },
   {
    "festival": "portland",
@@ -22237,7 +22237,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Micro Shorts (1-5m)"
+   "note": "For micro shorts (1-5m)"
   },
   {
    "festival": "portland",
@@ -22259,7 +22259,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Narrative Short, Documentary Short, Animated Short"
+   "note": "For narrative shorts, documentary shorts and animated shorts"
   },
   {
    "festival": "portland",
@@ -22282,7 +22282,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline: Narrative Feature, Documentary Feature, Animated Feature, Student"
+   "note": "For narrative features, documentary features, animated features and student films"
   },
   {
    "festival": "portland",
@@ -22303,7 +22303,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Discount Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+   "note": "For narrative shorts, documentary shorts and micro shorts (1-5m); the festival calls this its “Early Discount Deadline”"
   },
   {
    "festival": "portland",
@@ -22327,7 +22327,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Discount Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+   "note": "For narrative features, documentary features, animated features, animated shorts and student films; the festival calls this its “Early Discount Deadline”"
   },
   {
    "festival": "portland",
@@ -22347,7 +22347,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Discount Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+   "note": "For narrative shorts, documentary shorts and micro shorts (1-5m); the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "portland",
@@ -22370,7 +22370,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Discount Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+   "note": "For narrative features, documentary features, animated features, animated shorts and student films; the festival calls this its “Discount Deadline”"
   },
   {
    "festival": "portland",
@@ -22391,7 +22391,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+   "note": "For narrative shorts, documentary shorts and micro shorts (1-5m)"
   },
   {
    "festival": "portland",
@@ -22415,7 +22415,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+   "note": "For narrative features, documentary features, animated features, animated shorts and student films"
   },
   {
    "festival": "portland",
@@ -22435,7 +22435,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Advance Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+   "note": "For narrative shorts, documentary shorts and micro shorts (1-5m); the festival calls this its “Advance Deadline”"
   },
   {
    "festival": "portland",
@@ -22458,7 +22458,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Advance Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+   "note": "For narrative features, documentary features, animated features, animated shorts and student films; the festival calls this its “Advance Deadline”"
   },
   {
    "festival": "portland",
@@ -22479,7 +22479,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+   "note": "For narrative shorts, documentary shorts and micro shorts (1-5m)"
   },
   {
    "festival": "portland",
@@ -22503,7 +22503,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+   "note": "For narrative features, documentary features, animated features, animated shorts and student films"
   },
   {
    "festival": "portland",
@@ -22524,7 +22524,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+   "note": "For narrative shorts, documentary shorts and micro shorts (1-5m)"
   },
   {
    "festival": "portland",
@@ -22548,7 +22548,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+   "note": "For narrative features, documentary features, animated features, animated shorts and student films"
   },
   {
    "festival": "portland",
@@ -22569,7 +22569,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Short, Documentary Short, Micro Shorts (1-5m)"
+   "note": "For narrative shorts, documentary shorts and micro shorts (1-5m)"
   },
   {
    "festival": "portland",
@@ -22593,7 +22593,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Feature, Documentary Feature, Animated Feature, Animated Short, Student"
+   "note": "For narrative features, documentary features, animated features, animated shorts and student films"
   },
   {
    "festival": "portland",
@@ -22614,7 +22614,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Narrative Short, Documentary Short"
+   "note": "For narrative shorts and documentary shorts"
   },
   {
    "festival": "portland",
@@ -22636,7 +22636,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Narrative Feature, Documentary Feature, Micro Shorts (1-5m)"
+   "note": "For narrative features, documentary features and micro shorts (1-5m)"
   },
   {
    "festival": "portland",
@@ -22659,7 +22659,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Animated Feature, Animated Short, Student"
+   "note": "For animated features, animated shorts and student films"
   },
   {
    "festival": "pov",
@@ -22676,7 +22676,7 @@
     "approximate": false
    },
    "fee_unknown": false,
-   "note": "2027 broadcast season cutoff: SHORT (40 minutes or less)"
+   "note": "For shorts (40 minutes or less); the festival calls this its “2027 broadcast season cutoff”"
   },
   {
    "festival": "pov",
@@ -22693,7 +22693,7 @@
     "approximate": false
    },
    "fee_unknown": false,
-   "note": "2027 broadcast season cutoff: STANDARD (completed films & fine cuts)"
+   "note": "For standard (completed films & fine cuts); the festival calls this its “2027 broadcast season cutoff”"
   },
   {
    "festival": "punto-de-vista",
@@ -22912,7 +22912,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "sebastopol-documentary",
@@ -22932,7 +22932,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Documentary Mini- Doc"
+   "note": "For documentary mini-docs"
   },
   {
    "festival": "sebastopol-documentary",
@@ -22953,7 +22953,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Documentary Short"
+   "note": "For documentary shorts"
   },
   {
    "festival": "sebastopol-documentary",
@@ -22974,7 +22974,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "sebastopol-documentary",
@@ -22995,7 +22995,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Short"
+   "note": "For documentary shorts"
   },
   {
    "festival": "sebastopol-documentary",
@@ -23015,7 +23015,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Documentary Mini- Doc"
+   "note": "For documentary mini-docs"
   },
   {
    "festival": "sebastopol-documentary",
@@ -23036,7 +23036,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Short"
+   "note": "For documentary shorts"
   },
   {
    "festival": "sebastopol-documentary",
@@ -23056,7 +23056,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Mini- Doc"
+   "note": "For documentary mini-docs"
   },
   {
    "festival": "sebastopol-documentary",
@@ -23077,7 +23077,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Documentary Feature"
+   "note": "For documentary features"
   },
   {
    "festival": "sedona",
@@ -23236,7 +23236,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: First Narrative Features, First Documentary Features, Breakouts (not First Features) - Narrative and Documentary, Unstoppable Features"
+   "note": "For first narrative features, first documentary features, Breakouts, narrative and documentary (not first features) and Unstoppable features"
   },
   {
    "festival": "slamdance",
@@ -23259,7 +23259,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Narrative Shorts, Documentary Shorts, Animation Shorts, Experimental Shorts, Unstoppable Shorts"
+   "note": "For narrative shorts, documentary shorts, animation shorts, experimental shorts and Unstoppable shorts"
   },
   {
    "festival": "slamdance",
@@ -23280,7 +23280,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: First Narrative Features, First Documentary Features, Breakouts (not First Features) - Narrative and Documentary, Unstoppable Features"
+   "note": "For first narrative features, first documentary features, Breakouts, narrative and documentary (not first features) and Unstoppable features"
   },
   {
    "festival": "slamdance",
@@ -23303,7 +23303,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Narrative Shorts, Documentary Shorts, Animation Shorts, Experimental Shorts, Unstoppable Shorts"
+   "note": "For narrative shorts, documentary shorts, animation shorts, experimental shorts and Unstoppable shorts"
   },
   {
    "festival": "slamdance",
@@ -23324,7 +23324,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: First Narrative Features, First Documentary Features, Breakouts (not First Features) - Narrative and Documentary, Unstoppable Features"
+   "note": "For first narrative features, first documentary features, Breakouts, narrative and documentary (not first features) and Unstoppable features"
   },
   {
    "festival": "slamdance",
@@ -23347,7 +23347,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Narrative Shorts, Documentary Shorts, Animation Shorts, Experimental Shorts, Unstoppable Shorts"
+   "note": "For narrative shorts, documentary shorts, animation shorts, experimental shorts and Unstoppable shorts"
   },
   {
    "festival": "slamdance",
@@ -23368,7 +23368,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: First Narrative Features, First Documentary Features, Breakouts (not First Features) - Narrative and Documentary, Unstoppable Features"
+   "note": "For first narrative features, first documentary features, Breakouts, narrative and documentary (not first features) and Unstoppable features"
   },
   {
    "festival": "slamdance",
@@ -23391,7 +23391,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Deadline: Narrative Shorts, Documentary Shorts, Animation Shorts, Experimental Shorts, Unstoppable Shorts"
+   "note": "For narrative shorts, documentary shorts, animation shorts, experimental shorts and Unstoppable shorts"
   },
   {
    "festival": "sofia",
@@ -23455,7 +23455,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Submission Deadline: Animated Student Films"
+   "note": "For animated student films"
   },
   {
    "festival": "spark-animation",
@@ -23474,7 +23474,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Submission Deadline: Animated Short Films, Animated Commissioned Works, VFX Short Narrative"
+   "note": "For animated short films, animated commissioned works and VFX short narratives"
   },
   {
    "festival": "spark-animation",
@@ -23494,7 +23494,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Submission Deadline: Animated Feature Films"
+   "note": "For animated feature films"
   },
   {
    "festival": "stockholm",
@@ -23570,7 +23570,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline Shorts: U.S. Short Films, International Short Films"
+   "note": "For U.S. short films and international short films"
   },
   {
    "festival": "sundance",
@@ -23591,7 +23591,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Deadline Features: U.S. Narrative Feature Films, U.S. Documentary Feature Films, International Narrative Feature Films, International Documentary Feature Films"
+   "note": "For U.S. narrative feature films, U.S. documentary feature films, international narrative feature films and international documentary feature films"
   },
   {
    "festival": "sundance",
@@ -23611,7 +23611,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Official Deadline Shorts: U.S. Short Films, International Short Films"
+   "note": "For U.S. short films and international short films; the festival calls this its “Official Deadline”"
   },
   {
    "festival": "sundance",
@@ -23632,7 +23632,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Official Deadline Features: U.S. Narrative Feature Films, U.S. Documentary Feature Films, International Narrative Feature Films, International Documentary Feature Films"
+   "note": "For U.S. narrative feature films, U.S. documentary feature films, international narrative feature films and international documentary feature films; the festival calls this its “Official Deadline”"
   },
   {
    "festival": "sundance",
@@ -23652,7 +23652,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline Shorts: U.S. Short Films, International Short Films"
+   "note": "For U.S. short films and international short films"
   },
   {
    "festival": "sundance",
@@ -23673,7 +23673,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline Features: U.S. Narrative Feature Films, U.S. Documentary Feature Films, International Narrative Feature Films, International Documentary Feature Films"
+   "note": "For U.S. narrative feature films, U.S. documentary feature films, international narrative feature films and international documentary feature films"
   },
   {
    "festival": "superfest",
@@ -23954,7 +23954,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Student Animation, Student Documentary, Student Experimental, Student Narrative"
+   "note": "For student animation, student documentaries, student experimental films and student narratives"
   },
   {
    "festival": "thomas-edison",
@@ -23977,7 +23977,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Animation (under 15 minutes), Documentary (under 15 minutes), Experimental (under 15 minutes)"
+   "note": "For animation (under 15 minutes), documentaries (under 15 minutes) and experimental films (under 15 minutes)"
   },
   {
    "festival": "thomas-edison",
@@ -24000,7 +24000,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Animation (15+ - 30 minutes), Documentary (15+ - 30 minutes), Experimental (15+ - 30 minutes)"
+   "note": "For animation (15+ - 30 minutes), documentaries (15+ - 30 minutes) and experimental films (15+ - 30 minutes)"
   },
   {
    "festival": "thomas-edison",
@@ -24023,7 +24023,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Early Bird Deadline: Animation (30+ - 45 minutes), Documentary (30+ - 45 minutes), Experimental (30+ - 45 minutes)"
+   "note": "For animation (30+ - 45 minutes), documentaries (30+ - 45 minutes) and experimental films (30+ - 45 minutes)"
   },
   {
    "festival": "thomas-edison",
@@ -24046,7 +24046,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Animation (under 15 minutes), Documentary (under 15 minutes), Experimental (under 15 minutes)"
+   "note": "For animation (under 15 minutes), documentaries (under 15 minutes) and experimental films (under 15 minutes)"
   },
   {
    "festival": "thomas-edison",
@@ -24069,7 +24069,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Animation (15+ - 30 minutes), Documentary (15+ - 30 minutes), Experimental (15+ - 30 minutes)"
+   "note": "For animation (15+ - 30 minutes), documentaries (15+ - 30 minutes) and experimental films (15+ - 30 minutes)"
   },
   {
    "festival": "thomas-edison",
@@ -24092,7 +24092,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Animation (30+ - 45 minutes), Documentary (30+ - 45 minutes), Experimental (30+ - 45 minutes)"
+   "note": "For animation (30+ - 45 minutes), documentaries (30+ - 45 minutes) and experimental films (30+ - 45 minutes)"
   },
   {
    "festival": "thomas-edison",
@@ -24116,7 +24116,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Final Deadline: Student Animation, Student Documentary, Student Experimental, Student Narrative"
+   "note": "For student animation, student documentaries, student experimental films and student narratives"
   },
   {
    "festival": "tiff",
@@ -24242,7 +24242,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: U.S. & World Narrative Feature Films, U.S. & World Documentary Feature Films"
+   "note": "For U.S. & World narrative feature films and U.S. & World documentary feature films"
   },
   {
    "festival": "urbanworld",
@@ -24264,7 +24264,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: U.S. & World Narrative Short Films, U.S. & World Documentary Short Films, Experimental Films"
+   "note": "For U.S. & World narrative short films, U.S. & World documentary short films and experimental films"
   },
   {
    "festival": "urbanworld",
@@ -24285,7 +24285,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird Deadline: Animation"
+   "note": "For animation"
   },
   {
    "festival": "urbanworld",
@@ -24307,7 +24307,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: U.S. & World Narrative Short Films, U.S. & World Documentary Short Films, Experimental Films"
+   "note": "For U.S. & World narrative short films, U.S. & World documentary short films and experimental films"
   },
   {
    "festival": "urbanworld",
@@ -24328,7 +24328,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: U.S. & World Narrative Feature Films, U.S. & World Documentary Feature Films"
+   "note": "For U.S. & World narrative feature films and U.S. & World documentary feature films"
   },
   {
    "festival": "urbanworld",
@@ -24349,7 +24349,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Regular Deadline: Animation"
+   "note": "For animation"
   },
   {
    "festival": "urbanworld",
@@ -24371,7 +24371,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: U.S. & World Narrative Short Films, U.S. & World Documentary Short Films, Experimental Films"
+   "note": "For U.S. & World narrative short films, U.S. & World documentary short films and experimental films"
   },
   {
    "festival": "urbanworld",
@@ -24392,7 +24392,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: U.S. & World Narrative Feature Films, U.S. & World Documentary Feature Films"
+   "note": "For U.S. & World narrative feature films and U.S. & World documentary feature films"
   },
   {
    "festival": "urbanworld",
@@ -24413,7 +24413,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Late Deadline: Animation"
+   "note": "For animation"
   },
   {
    "festival": "urbanworld",
@@ -24435,7 +24435,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Final Deadline: U.S. & World Narrative Short Films, U.S. & World Documentary Short Films, Experimental Films"
+   "note": "For U.S. & World narrative short films, U.S. & World documentary short films and experimental films; the festival calls this its “Extended Final Deadline”"
   },
   {
    "festival": "urbanworld",
@@ -24456,7 +24456,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Final Deadline: U.S. & World Narrative Feature Films, U.S. & World Documentary Feature Films"
+   "note": "For U.S. & World narrative feature films and U.S. & World documentary feature films; the festival calls this its “Extended Final Deadline”"
   },
   {
    "festival": "urbanworld",
@@ -24477,7 +24477,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Extended Final Deadline: Animation"
+   "note": "For animation; the festival calls this its “Extended Final Deadline”"
   },
   {
    "festival": "venice",
