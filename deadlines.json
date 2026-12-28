@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-27",
+ "generated_on": "2026-12-28",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -6072,7 +6072,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-21"
+   "verified_on": "2026-12-28"
   },
   {
    "festival": "fid-marseille",
@@ -6252,7 +6252,7 @@
   {
    "festival": "indielisboa",
    "cycle": 2027,
-   "verified_on": "2026-12-21"
+   "verified_on": "2026-12-28"
   },
   {
    "festival": "indy-presented-by",
@@ -6552,11 +6552,6 @@
    "festival": "off-odense",
    "cycle": 2027,
    "verified_on": "2026-12-07"
-  },
-  {
-   "festival": "open-city-docs",
-   "cycle": 2026,
-   "verified_on": "2026-11-19"
   },
   {
    "festival": "oska-bright",
@@ -6867,34 +6862,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "open-city-docs",
-   "cycle": 2026,
-   "tier": "final",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-27",
-    "to": "2026-11-27",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "and the final deadline"
-  },
-  {
-   "festival": "overlook",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-27",
-    "to": "2026-11-27",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular (Un)Deadline"
-  },
   {
    "festival": "ficci-cartagena",
    "cycle": 2027,
@@ -20454,6 +20421,34 @@
    },
    "fee_unknown": true,
    "note": "Short Films – Late Deadline"
+  },
+  {
+   "festival": "open-city-docs",
+   "cycle": 2026,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-25",
+    "to": "2026-09-25",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "The early deadline for entries"
+  },
+  {
+   "festival": "open-city-docs",
+   "cycle": 2026,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-27",
+    "to": "2026-11-27",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "and the final deadline"
   },
   {
    "festival": "oregon-independent",
