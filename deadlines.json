@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-28",
+ "generated_on": "2026-12-29",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5670,7 +5670,7 @@
     "to": "2027-03-21",
     "approximate": false
    },
-   "verified_on": "2026-12-14"
+   "verified_on": "2026-12-29"
   },
   {
    "festival": "american-black",
@@ -5731,7 +5731,7 @@
     "to": "2027-07-11",
     "approximate": false
    },
-   "verified_on": "2026-12-14"
+   "verified_on": "2026-12-29"
   },
   {
    "festival": "animayo-summit-animation",
@@ -6405,7 +6405,7 @@
     "to": "2027-05-30",
     "approximate": false
    },
-   "verified_on": "2026-12-14"
+   "verified_on": "2026-12-29"
   },
   {
    "festival": "manchester-animation",
@@ -6595,7 +6595,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-21"
+   "verified_on": "2026-12-29"
   },
   {
    "festival": "premi-david-donatello",
