@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-29",
+ "generated_on": "2026-12-30",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5866,7 +5866,7 @@
     "to": "2027-05-02",
     "approximate": false
    },
-   "verified_on": "2026-12-15"
+   "verified_on": "2026-12-30"
   },
   {
    "festival": "busan-10",
@@ -6016,7 +6016,7 @@
     "to": "2027-06-14",
     "approximate": false
    },
-   "verified_on": "2026-11-20"
+   "verified_on": "2026-12-30"
   },
   {
    "festival": "durban",
@@ -6062,17 +6062,6 @@
     "approximate": false
    },
    "verified_on": "2026-12-27"
-  },
-  {
-   "festival": "ficci-cartagena",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-04-06",
-    "to": "2027-04-11",
-    "approximate": false
-   },
-   "verified_on": "2026-12-28"
   },
   {
    "festival": "fid-marseille",
@@ -6121,7 +6110,7 @@
     "to": "2027-06-02",
     "approximate": false
    },
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-30"
   },
   {
    "festival": "galway-fleadh",
@@ -6155,7 +6144,7 @@
     "to": "2027-04-11",
     "approximate": false
    },
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-30"
   },
   {
    "festival": "heartland",
@@ -6264,6 +6253,11 @@
     "approximate": false
    },
    "verified_on": "2026-12-08"
+  },
+  {
+   "festival": "interfilm-berlin",
+   "cycle": 2027,
+   "verified_on": "2026-12-30"
   },
   {
    "festival": "istanbul",
@@ -6869,62 +6863,6 @@
  ],
  "deadlines": [
   {
-   "festival": "ficci-cartagena",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-29",
-    "to": "2026-11-29",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Nov 29, 2026"
-  },
-  {
-   "festival": "indy-presented-by",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-29",
-    "to": "2026-11-29",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 45,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "For narrative shorts, documentary shorts and animated shorts"
-  },
-  {
-   "festival": "indy-presented-by",
-   "cycle": 2027,
-   "tier": "early",
-   "categories": [
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-11-29",
-    "to": "2026-11-29",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 20,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "For horror shorts, Indiana Spotlight narrative shorts, Indiana Spotlight documentary shorts and Indiana Spotlight animated shorts"
-  },
-  {
    "festival": "anca-animation",
    "cycle": 2027,
    "tier": "early",
@@ -7386,6 +7324,34 @@
    },
    "fee_unknown": true,
    "note": "Shorts & Music Videos Official Deadline"
+  },
+  {
+   "festival": "brussels",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-03",
+    "to": "2026-12-03",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "International Competition – films completed in November–December 2025"
+  },
+  {
+   "festival": "brussels",
+   "cycle": 2027,
+   "categories": [
+    "student"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-03",
+    "to": "2026-12-03",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Next Generation – International Competition (school films) – films completed in November–December 2025"
   },
   {
    "festival": "london-independent",
@@ -13474,6 +13440,19 @@
    "note": "Submission deadline"
   },
   {
+   "festival": "interfilm-berlin",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-05-17",
+    "to": "2027-05-17",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Submission deadline"
+  },
+  {
    "festival": "bendfilm",
    "cycle": 2027,
    "tier": "extended",
@@ -17608,6 +17587,34 @@
    "note": "Official selection, all categories; 32,798 FCFA"
   },
   {
+   "festival": "ficci-cartagena",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "16% fee discount if submitted by this date"
+  },
+  {
+   "festival": "ficci-cartagena",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-29",
+    "to": "2026-11-29",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Nov 29, 2026"
+  },
+  {
    "festival": "ficvaldivia",
    "cycle": 2026,
    "tier": "final",
@@ -19123,19 +19130,6 @@
    },
    "fee_unknown": true,
    "note": "DEADLINE"
-  },
-  {
-   "festival": "interfilm-berlin",
-   "cycle": 2026,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-05-29",
-    "to": "2026-05-29",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Submission deadline"
   },
   {
    "festival": "internacional-cine-lebu",
