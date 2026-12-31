@@ -8221,7 +8221,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Regular. FilmFreeway fees range USD 10-20 by category and tier"
+   "note": "Regular. Online entry fees range USD 10-20 by category and tier"
   },
   {
    "festival": "rooftop-films",
@@ -10503,7 +10503,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Late. FilmFreeway fees range USD 10-20 by category and tier"
+   "note": "Late. Online entry fees range USD 10-20 by category and tier"
   },
   {
    "festival": "san-francisco-jewish",
@@ -11754,7 +11754,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Extended. Festival site: \"Final deadline being confirmed\". FilmFreeway fees range USD 10-20 by category and tier"
+   "note": "Extended. Festival site: \"Final deadline being confirmed\". Online entry fees range USD 10-20 by category and tier"
   },
   {
    "festival": "oberhausen",
@@ -13750,7 +13750,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Entries through FilmFreeway close July 1, 2027"
+   "note": "Online entries close July 1, 2027"
   },
   {
    "festival": "santa-fe",
@@ -15663,7 +15663,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Super Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+   "note": "Super Earlybird. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); other entry sites charge their own fees"
   },
   {
    "festival": "berlin-gate",
@@ -15678,7 +15678,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Earlybird (FilmFreeway). Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+   "note": "Earlybird. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); other entry sites charge their own fees"
   },
   {
    "festival": "berlin-gate",
@@ -15693,7 +15693,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Regular Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+   "note": "Regular Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); other entry sites charge their own fees"
   },
   {
    "festival": "berlin-gate",
@@ -15708,7 +15708,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Late Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); FilmFreeway charges its own fees"
+   "note": "Late Deadline. Free via Festhome (bgiff.com FAQ: \"free for this edition\"); other entry sites charge their own fees"
   },
   {
    "festival": "berlin-gate",
@@ -15723,7 +15723,7 @@
     "approximate": false
    },
    "fee_unknown": true,
-   "note": "Registration closes: last day to register films, screenplays and stage plays on FilmFreeway or Festhome (bgiff.com/key-dates)"
+   "note": "Registration closes: last day to register films, screenplays and stage plays online (bgiff.com/key-dates)"
   },
   {
    "festival": "berlinale",
@@ -19981,7 +19981,7 @@
     "currency": "USD"
    },
    "fee_unknown": false,
-   "note": "Earlybird entries close (FilmFreeway Gold USD 40)"
+   "note": "Earlybird entries close (Gold USD 40)"
   },
   {
    "festival": "nouveau-cinema",
