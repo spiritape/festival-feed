@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -5667,16 +5667,9 @@
    "verified_on": "2026-11-18"
   },
   {
-   "festival": "ashland-independent",
+   "festival": "austin",
    "cycle": 2027,
-   "ordinal": 26,
-   "runs": {
-    "precision": "day",
-    "from": "2027-04-15",
-    "to": "2027-04-18",
-    "approximate": false
-   },
-   "verified_on": "2026-11-23"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "bafici",
@@ -5870,7 +5863,7 @@
     "to": "2027-07-18",
     "approximate": false
    },
-   "verified_on": "2026-10-30"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "da-barcelona",
@@ -5982,7 +5975,7 @@
     "to": "2027-07-11",
     "approximate": false
    },
-   "verified_on": "2026-12-02"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "flatpack",
@@ -6225,7 +6218,7 @@
     "to": "2027-06-06",
     "approximate": false
    },
-   "verified_on": "2026-12-08"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "la-shorts-internatio",
@@ -6263,7 +6256,7 @@
   {
    "festival": "lower-east-side",
    "cycle": 2027,
-   "verified_on": "2026-12-17"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "malaga",
@@ -6302,7 +6295,7 @@
   {
    "festival": "maryland",
    "cycle": 2027,
-   "verified_on": "2026-12-17"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "media-city",
@@ -6362,7 +6355,7 @@
     "to": "2027-08-10",
     "approximate": false
    },
-   "verified_on": "2026-12-03"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "new-hampshire",
@@ -6379,11 +6372,6 @@
     "approximate": false
    },
    "verified_on": "2026-11-22"
-  },
-  {
-   "festival": "new-york-childrens",
-   "cycle": 2027,
-   "verified_on": "2026-12-27"
   },
   {
    "festival": "new-york-screening",
@@ -6569,7 +6557,7 @@
     "to": "2027-08-01",
     "approximate": false
    },
-   "verified_on": "2026-11-01"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "san-jose",
@@ -6669,7 +6657,7 @@
     "to": "2027-06-13",
     "approximate": false
    },
-   "verified_on": "2026-12-17"
+   "verified_on": "2027-01-01"
   },
   {
    "festival": "stuttgart-animated",
@@ -6685,17 +6673,6 @@
   {
    "festival": "sydney",
    "cycle": 2027,
-   "verified_on": "2026-12-08"
-  },
-  {
-   "festival": "tampere",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-03-10",
-    "to": "2027-03-14",
-    "approximate": false
-   },
    "verified_on": "2026-12-08"
   },
   {
@@ -6744,47 +6721,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "ashland-independent",
-   "cycle": 2027,
-   "ordinal": 26,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-01",
-    "to": "2026-12-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "The festival calls this its “Local Lens Deadline”"
-  },
-  {
-   "festival": "new-york-childrens",
-   "cycle": 2027,
-   "tier": "extended",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-01",
-    "to": "2026-12-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Extended Deadline"
-  },
-  {
-   "festival": "tampere",
-   "cycle": 2027,
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-01",
-    "to": "2026-12-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "National Competition"
-  },
   {
    "festival": "malaga",
    "cycle": 2027,
@@ -12238,6 +12174,20 @@
    "note": "Late deadline"
   },
   {
+   "festival": "austin",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-03-19",
+    "to": "2027-03-19",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early Deadline"
+  },
+  {
    "festival": "shanghai",
    "cycle": 2027,
    "ordinal": 29,
@@ -12584,6 +12534,20 @@
    "note": "Film submission deadline"
   },
   {
+   "festival": "curtas-vila-doconde",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-04-15",
+    "to": "2027-04-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Prazo Final – Competição Curtinhas"
+  },
+  {
    "festival": "golden-apricot",
    "cycle": 2027,
    "categories": [],
@@ -12779,20 +12743,6 @@
    "note": "Late"
   },
   {
-   "festival": "curtas-vila-doconde",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2027-04-30",
-    "to": "2027-04-30",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Final deadline"
-  },
-  {
    "festival": "san-jose",
    "cycle": 2027,
    "tier": "regular",
@@ -12980,6 +12930,20 @@
    },
    "fee_unknown": false,
    "note": "For short live action, animation, documentaries, student films and Bollywood shorts"
+  },
+  {
+   "festival": "austin",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-05-12",
+    "to": "2027-05-12",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Deadline"
   },
   {
    "festival": "exit-6",
@@ -13237,6 +13201,20 @@
    "note": "final deadline for entries shall be Midnight GMT"
   },
   {
+   "festival": "austin",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-06-16",
+    "to": "2027-06-16",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Deadline"
+  },
+  {
    "festival": "exit-6",
    "cycle": 2027,
    "tier": "late",
@@ -13300,6 +13278,20 @@
    },
    "fee_unknown": true,
    "note": "Regular Deadline"
+  },
+  {
+   "festival": "austin",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2027-07-01",
+    "to": "2027-07-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended Deadline"
   },
   {
    "festival": "new-hampshire",
@@ -13875,6 +13867,152 @@
    "note": "For experimental films (short), experimental narratives (short), experimental documentaries (short) and experimental animation (short)"
   },
   {
+   "festival": "ashland-independent",
+   "cycle": 2027,
+   "ordinal": 26,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-01",
+    "to": "2026-10-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For documentaries (feature length) and narratives (feature length)"
+  },
+  {
+   "festival": "ashland-independent",
+   "cycle": 2027,
+   "ordinal": 26,
+   "tier": "early",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-01",
+    "to": "2026-10-01",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 35,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For documentaries (short subject) and narratives (short subject)"
+  },
+  {
+   "festival": "ashland-independent",
+   "cycle": 2027,
+   "ordinal": 26,
+   "tier": "regular",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-19",
+    "to": "2026-10-19",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For documentaries (feature length) and narratives (feature length)"
+  },
+  {
+   "festival": "ashland-independent",
+   "cycle": 2027,
+   "ordinal": 26,
+   "tier": "regular",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-19",
+    "to": "2026-10-19",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 45,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For documentaries (short subject) and narratives (short subject)"
+  },
+  {
+   "festival": "ashland-independent",
+   "cycle": 2027,
+   "ordinal": 26,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-23",
+    "to": "2026-11-23",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For documentaries (feature length) and narratives (feature length)"
+  },
+  {
+   "festival": "ashland-independent",
+   "cycle": 2027,
+   "ordinal": 26,
+   "tier": "late",
+   "categories": [
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-23",
+    "to": "2026-11-23",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For documentaries (short subject) and narratives (short subject)"
+  },
+  {
+   "festival": "ashland-independent",
+   "cycle": 2027,
+   "ordinal": 26,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-01",
+    "to": "2026-12-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "The festival calls this its “Local Lens Deadline”"
+  },
+  {
    "festival": "aspen",
    "cycle": 2027,
    "tier": "early",
@@ -14369,62 +14507,6 @@
    },
    "fee_unknown": true,
    "note": "Extended entries close"
-  },
-  {
-   "festival": "austin",
-   "cycle": 2026,
-   "tier": "early",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-03-27",
-    "to": "2026-03-27",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Fees by tier: features $65-95, shorts $60-90. Ranges, so no single amount recorded."
-  },
-  {
-   "festival": "austin",
-   "cycle": 2026,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-05-20",
-    "to": "2026-05-20",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Fees by tier: features $65-95, shorts $60-90. Ranges, so no single amount recorded."
-  },
-  {
-   "festival": "austin",
-   "cycle": 2026,
-   "tier": "late",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-06-19",
-    "to": "2026-06-19",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Fees by tier: features $65-95, shorts $60-90. Ranges, so no single amount recorded."
-  },
-  {
-   "festival": "austin",
-   "cycle": 2026,
-   "tier": "extended",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-07-01",
-    "to": "2026-07-01",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Online extended deadline. Fees by tier: features $65-95, shorts $60-90. Ranges, so no single amount recorded."
   },
   {
    "festival": "beirut",
@@ -19507,6 +19589,62 @@
    "note": "For documentary features (40 min or longer)"
   },
   {
+   "festival": "new-york-childrens",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-06-15",
+    "to": "2026-06-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Early Deadline"
+  },
+  {
+   "festival": "new-york-childrens",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-15",
+    "to": "2026-10-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Regular Deadline"
+  },
+  {
+   "festival": "new-york-childrens",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-15",
+    "to": "2026-11-15",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Late Deadline"
+  },
+  {
+   "festival": "new-york-childrens",
+   "cycle": 2027,
+   "tier": "extended",
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-01",
+    "to": "2026-12-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Extended Deadline"
+  },
+  {
    "festival": "norwich",
    "cycle": 2026,
    "tier": "early",
@@ -23511,6 +23649,45 @@
    },
    "fee_unknown": true,
    "note": "Feature fiction, documentary and animation submissions"
+  },
+  {
+   "festival": "tampere",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-03",
+    "to": "2026-11-03",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "International Competition"
+  },
+  {
+   "festival": "tampere",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-03",
+    "to": "2026-11-03",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "Genre Competition"
+  },
+  {
+   "festival": "tampere",
+   "cycle": 2027,
+   "categories": [],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-01",
+    "to": "2026-12-01",
+    "approximate": false
+   },
+   "fee_unknown": true,
+   "note": "National Competition"
   },
   {
    "festival": "tauron-american-in-poland",
