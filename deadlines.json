@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_on": "2027-01-01",
+ "generated_on": "2027-01-02",
  "festivals": [
   {
    "id": "25fps-zagreb",
@@ -6259,18 +6259,6 @@
    "verified_on": "2027-01-01"
   },
   {
-   "festival": "malaga",
-   "cycle": 2027,
-   "ordinal": 30,
-   "runs": {
-    "precision": "day",
-    "from": "2027-02-26",
-    "to": "2027-03-07",
-    "approximate": false
-   },
-   "verified_on": "2026-11-18"
-  },
-  {
    "festival": "mammoth-lakes",
    "cycle": 2027,
    "runs": {
@@ -6571,17 +6559,6 @@
    "verified_on": "2026-12-21"
   },
   {
-   "festival": "santa-barbara",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-02-03",
-    "to": "2027-02-13",
-    "approximate": false
-   },
-   "verified_on": "2026-12-31"
-  },
-  {
    "festival": "santa-fe",
    "cycle": 2027,
    "runs": {
@@ -6613,17 +6590,6 @@
     "approximate": false
    },
    "verified_on": "2026-12-21"
-  },
-  {
-   "festival": "sffilm",
-   "cycle": 2027,
-   "runs": {
-    "precision": "day",
-    "from": "2027-04-22",
-    "to": "2027-05-02",
-    "approximate": false
-   },
-   "verified_on": "2026-10-11"
   },
   {
    "festival": "shanghai",
@@ -6721,123 +6687,6 @@
   }
  ],
  "deadlines": [
-  {
-   "festival": "malaga",
-   "cycle": 2027,
-   "ordinal": 30,
-   "tier": "regular",
-   "categories": [
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-02",
-    "to": "2026-12-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 80,
-    "currency": "EUR"
-   },
-   "fee_unknown": false,
-   "note": "Tarifa Regular/Late: fiction features (Official Section, ZonaZine)"
-  },
-  {
-   "festival": "mammoth-lakes",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-02",
-    "to": "2026-12-02",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Regular Deadline"
-  },
-  {
-   "festival": "santa-barbara",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "animation",
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-02",
-    "to": "2026-12-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 125,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "For features (fiction), features (documentary), features (animation) and features (Santa Barbara filmmaker)"
-  },
-  {
-   "festival": "santa-barbara",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "animation",
-    "documentary",
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-02",
-    "to": "2026-12-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 80,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "For shorts (fiction), shorts (documentary), shorts (animation), shorts (nature) and shorts (Santa Barbara filmmaker)"
-  },
-  {
-   "festival": "sffilm",
-   "cycle": 2027,
-   "tier": "final",
-   "categories": [
-    "animation",
-    "documentary",
-    "feature"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-02",
-    "to": "2026-12-02",
-    "approximate": false
-   },
-   "fee": {
-    "amount": 100,
-    "currency": "USD"
-   },
-   "fee_unknown": false,
-   "note": "Features only, no shorts; closes the feature, mid-length and youth sections"
-  },
-  {
-   "festival": "tribeca",
-   "cycle": 2027,
-   "tier": "regular",
-   "categories": [
-    "short"
-   ],
-   "closes": {
-    "precision": "day",
-    "from": "2026-12-02",
-    "to": "2026-12-02",
-    "approximate": false
-   },
-   "fee_unknown": true,
-   "note": "Shorts & Music Videos Official Deadline"
-  },
   {
    "festival": "brussels",
    "cycle": 2027,
@@ -9517,7 +9366,12 @@
     "to": "2027-01-18",
     "approximate": false
    },
-   "fee_unknown": true,
+   "fee": {
+    "amount": 0,
+    "currency": "EUR",
+    "note": "first five films; €20 each from the sixth"
+   },
+   "fee_unknown": false,
    "note": "All competitions"
   },
   {
@@ -11279,7 +11133,12 @@
     "to": "2027-02-22",
     "approximate": false
    },
-   "fee_unknown": true,
+   "fee": {
+    "amount": 0,
+    "currency": "EUR",
+    "note": "first five films; €20 each from the sixth"
+   },
+   "fee_unknown": false,
    "note": "MuVi (music videos)"
   },
   {
@@ -18971,6 +18830,134 @@
    "note": "For European competition (animation) and European competition (documentary); the festival calls this its “Late (European) Deadline”"
   },
   {
+   "festival": "malaga",
+   "cycle": 2027,
+   "ordinal": 30,
+   "tier": "early",
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-08",
+    "to": "2026-10-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 20,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Tarifa Early: documentary features"
+  },
+  {
+   "festival": "malaga",
+   "cycle": 2027,
+   "ordinal": 30,
+   "tier": "early",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-08",
+    "to": "2026-10-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 15,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Tarifa Early: fiction and documentary shorts"
+  },
+  {
+   "festival": "malaga",
+   "cycle": 2027,
+   "ordinal": 30,
+   "tier": "early",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Tarifa Early: fiction features"
+  },
+  {
+   "festival": "malaga",
+   "cycle": 2027,
+   "ordinal": 30,
+   "tier": "regular",
+   "categories": [
+    "feature",
+    "documentary"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-08",
+    "to": "2026-11-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 40,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Tarifa Regular/Late: documentary features"
+  },
+  {
+   "festival": "malaga",
+   "cycle": 2027,
+   "ordinal": 30,
+   "tier": "regular",
+   "categories": [
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-08",
+    "to": "2026-11-08",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 30,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Tarifa Regular/Late: fiction, animation and documentary shorts"
+  },
+  {
+   "festival": "malaga",
+   "cycle": 2027,
+   "ordinal": 30,
+   "tier": "regular",
+   "categories": [
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-02",
+    "to": "2026-12-02",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 80,
+    "currency": "EUR"
+   },
+   "fee_unknown": false,
+   "note": "Tarifa Regular/Late: fiction features (Official Section, ZonaZine)"
+  },
+  {
    "festival": "manchester-film-festival",
    "cycle": 2027,
    "categories": [],
@@ -22608,6 +22595,182 @@
    "note": "Preselection: Jun 16, 2026 (passed)"
   },
   {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-07",
+    "to": "2026-08-07",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 50,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For shorts (fiction), shorts (documentary), shorts (animation), shorts (nature) and shorts (Santa Barbara filmmaker)"
+  },
+  {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-08-07",
+    "to": "2026-08-07",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For features (fiction), features (documentary), features (animation) and features (Santa Barbara filmmaker)"
+  },
+  {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-18",
+    "to": "2026-09-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 60,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For shorts (fiction), shorts (documentary), shorts (animation), shorts (nature) and shorts (Santa Barbara filmmaker); the festival calls this its “Official Deadline”"
+  },
+  {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-18",
+    "to": "2026-09-18",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 90,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For features (fiction), features (documentary), features (animation) and features (Santa Barbara filmmaker); the festival calls this its “Official Deadline”"
+  },
+  {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-30",
+    "to": "2026-10-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For shorts (fiction), shorts (documentary), shorts (animation), shorts (nature) and shorts (Santa Barbara filmmaker)"
+  },
+  {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "late",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-10-30",
+    "to": "2026-10-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 115,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For features (fiction), features (documentary), features (animation) and features (Santa Barbara filmmaker)"
+  },
+  {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-02",
+    "to": "2026-12-02",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 125,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For features (fiction), features (documentary), features (animation) and features (Santa Barbara filmmaker)"
+  },
+  {
+   "festival": "santa-barbara",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-02",
+    "to": "2026-12-02",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 80,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For shorts (fiction), shorts (documentary), shorts (animation), shorts (nature) and shorts (Santa Barbara filmmaker)"
+  },
+  {
    "festival": "sarajevo",
    "cycle": 2026,
    "ordinal": 32,
@@ -22948,6 +23111,116 @@
    },
    "fee_unknown": false,
    "note": "Feature films (over 59 minutes); EUR 150 excluding VAT"
+  },
+  {
+   "festival": "sffilm",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-30",
+    "to": "2026-09-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 55,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For shorts; the festival calls this its “EARLY - All films”"
+  },
+  {
+   "festival": "sffilm",
+   "cycle": 2027,
+   "tier": "early",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-09-30",
+    "to": "2026-09-30",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For features; the festival calls this its “EARLY - All films”"
+  },
+  {
+   "festival": "sffilm",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "animation",
+    "documentary",
+    "short"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-11",
+    "to": "2026-11-11",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 70,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For the final date a short can enter; the festival calls this its “REGULAR - Last Deadline”"
+  },
+  {
+   "festival": "sffilm",
+   "cycle": 2027,
+   "tier": "regular",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-11-11",
+    "to": "2026-11-11",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 85,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "For features; the festival calls this its “REGULAR - All”"
+  },
+  {
+   "festival": "sffilm",
+   "cycle": 2027,
+   "tier": "final",
+   "categories": [
+    "animation",
+    "documentary",
+    "feature"
+   ],
+   "closes": {
+    "precision": "day",
+    "from": "2026-12-02",
+    "to": "2026-12-02",
+    "approximate": false
+   },
+   "fee": {
+    "amount": 100,
+    "currency": "USD"
+   },
+   "fee_unknown": false,
+   "note": "Features only, no shorts; closes the feature, mid-length and youth sections"
   },
   {
    "festival": "show-me",
